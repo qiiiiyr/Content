@@ -13,7 +13,7 @@
     "minAgeDays": 7
   },
   "lessons": [
-    "Topic = a hidden feature of a real, named product people know, with the mechanism as the payoff (scroll.engineer's named-product posts reach up to 187x its median). English: famous global cars and bikes. Indonesian: what Indonesians ride (Beat, Vario, Scoopy, NMAX, Avanza, Xpander, Innova). Every claim about the product needs 2 sources, the maker's own first.",
+    "Proven on our channels: named-product Reels (W50-W51: Honda idle stop, Honda offset cylinder, Mazda Skyactiv-X, Mercedes PRE-SAFE) got 1,200-4,200 Instagram views each, against about 140 for generic mechanism topics. Keep every episode in this format: a hidden feature of a real, named product people know, brand and model in the title and in frame 1, the mechanism as the payoff. English: famous global cars and bikes. Indonesian: what Indonesians ride (Beat, Vario, Scoopy, NMAX, Avanza, Xpander, Innova). Every product claim needs 2 sources, the maker's own first.",
     "Title = brand + surprising capability + one emoji (👀 🤯 😳), under 70 characters, never 'how X works' ('Honda scooters switch off their engine at every red light 🤯').",
     "Frame 1 is already moving: a cold open mid-action or the part flying together (<Engine explode>), with the hook's key number or words on screen; never a slow push-in on an empty shot.",
     "Animation language (docs/styles.md): 2-3 shots per scene (cut: true), X-ray focus and a <Callout> on the part the narration names, one slow-motion moment with <TimeTag> on the moment the episode is about.",

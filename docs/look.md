@@ -18,7 +18,9 @@ GitHub servers, Instagram works).
 - [x] **Live readouts (W49, `Readout` in `src/stage.tsx`, with an optional red "SLOW MOTION" style tag):** a number that counts with the animation (rpm, bar, °C, km/h) next to the part, big, with a
   small unit line under it.
 - [x] **HUD lines (W51, `HudLine` + `ringPath` in `src/stage.tsx`):** thin glowing lines on the 3D: contact-patch ring, force arrows, flow paths, in one accent colour.
-- [ ] **Grade and depth:** stronger warm grade, darker foreground, a vignette, background haze; keep it fast (no extra
-  render passes beyond about 10% time).
+- [x] **Grade and depth (2 Dec):** backgrounds pre-blurred in their textures (blueprint wall, golden hills) as a fake
+  depth of field, darker foreground and a vignette on both looks, soft 2048 shadows, brushed-metal roughness and stronger
+  reflections on metal parts, a soft halo on HUD lines, a cool rim light on the blueprint set. No extra render pass:
+  60 frames took 45 s against 46 s before.
 - [ ] **Out of the workshop:** for grip, braking and speed topics, a full-bleed road or track scene with the vehicle
   already moving in frame 1, instead of the bench. Changes the series look, so propose it in the report and wait for the human's OK.

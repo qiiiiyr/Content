@@ -70,12 +70,14 @@ const Look = () => {
 		gl.toneMappingExposure = 1.05;
 		return t;
 	}, [gl]);
+	const brushed = useMemo(brushedTexture, []);
 	useFrame(() =>
 		scene.traverse((o) => {
 			const m = (o as THREE.Mesh).material as THREE.MeshStandardMaterial | undefined;
 			if (m?.isMeshStandardMaterial && m.metalness > 0.5 && m.envMap !== env) {
 				m.envMap = env;
-				m.envMapIntensity = 0.75;
+				m.envMapIntensity = 1.0;
+				m.roughnessMap ??= brushed;
 				m.needsUpdate = true;
 			}
 		}),
@@ -172,7 +174,7 @@ const blueprintTexture = () =>
 export const Stage = ({cam, children}: {cam: CamKey[]; children: ReactNode}) => {
 	const look = useContext(LookContext);
 	return (
-		<ThreeCanvas width={1080} height={1920} shadows camera={{fov: 32, near: 0.1, far: 200}} style={{background: LOOK_BG[look]}}>
+		<ThreeCanvas width={1080} height={1920} shadows="soft" camera={{fov: 32, near: 0.1, far: 200}} style={{background: LOOK_BG[look]}}>
 			<Camera keys={cam} />
 			<Look />
 			{look === 'golden' ? <GoldenSet /> : look === 'editorial' ? <EditorialSet /> : look === 'blueprint' ? <BlueprintSet /> : <WorkshopSet />}
@@ -242,6 +244,22 @@ const WorkshopSet = () => {
 	);
 };
 
+/** Fine brushed streaks for metal roughness (linear data, not colour): breaks up the flat CG sheen in close-ups. */
+const brushedTexture = () => {
+	const t = canvasTexture(256, 256, (c) => {
+		const r = rnd(21);
+		c.fillStyle = 'rgb(225,225,225)';
+		c.fillRect(0, 0, 256, 256);
+		for (let i = 0; i < 900; i++) {
+			const v = 170 + Math.floor(r() * 85);
+			c.fillStyle = `rgba(${v},${v},${v},${0.25 + r() * 0.35})`;
+			c.fillRect(r() * 256, r() * 256, 20 + r() * 120, 1);
+		}
+	}, [2, 2]);
+	t.colorSpace = THREE.NoColorSpace;
+	return t;
+};
+
 const gradientTexture = (stops: [number, string][], h = 512) =>
 	canvasTexture(4, h, (c) => {
 		const g = c.createLinearGradient(0, 0, 0, h);
@@ -275,6 +293,7 @@ const skyTexture = () =>
 const hillsTexture = () =>
 	canvasTexture(1024, 256, (c) => {
 		const r = rnd(5);
+		c.filter = 'blur(5px)'; // far away: out of focus, so the part stays the sharpest thing in frame
 		for (const [y0, col] of [[150, '#5a2c16'], [185, '#2b140b']] as [number, string][]) {
 			c.fillStyle = col;
 			c.beginPath();
@@ -296,10 +315,13 @@ const asphaltTexture = () =>
 		}
 	}, [12, 12]);
 
-const gridTexture = () =>
+/** The blueprint grid. `soft` (the back wall): blurred and dimmer, a fake depth of field baked into the texture so the
+ * part stands out at no cost per frame. */
+const gridTexture = (soft = false) =>
 	canvasTexture(512, 512, (c) => {
 		c.fillStyle = '#071a33';
 		c.fillRect(0, 0, 512, 512);
+		if (soft) (c.filter = 'blur(3px)', (c.globalAlpha = 0.6));
 		c.strokeStyle = 'rgba(80,170,255,.16)';
 		c.lineWidth = 1;
 		for (let i = 0; i <= 512; i += 32) (c.beginPath(), c.moveTo(i, 0), c.lineTo(i, 512), c.stroke(), c.beginPath(), c.moveTo(0, i), c.lineTo(512, i), c.stroke());
@@ -348,7 +370,7 @@ const GoldenSet = () => {
 			<ambientLight intensity={0.25} />
 			<hemisphereLight args={['#ffb070', '#20120a', 0.55]} />
 			{/* low sun behind and to the left: the parts get glowing edges */}
-			<directionalLight position={[-9, 5, -14]} intensity={4.2} color="#ffae55" castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.0004} shadow-normalBias={0.03} shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-6} />
+			<directionalLight position={[-9, 5, -14]} intensity={4.2} color="#ffae55" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.03} shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-6} />
 			<pointLight position={[6, 7, 10]} intensity={28} color="#ffd2a0" />
 			<pointLight position={[-6, 3, 8]} intensity={10} color="#7fb6ff" />
 			<FloorRing color="#5ee1ff" />
@@ -379,14 +401,15 @@ const EditorialSet = () => {
 };
 
 const BlueprintSet = () => {
-	const grid = useMemo(gridTexture, []);
+	const grid = useMemo(() => gridTexture(), []);
+	const wall = useMemo(() => gridTexture(true), []);
 	return (
 		<>
 			<color attach="background" args={['#071a33']} />
 			<fog attach="fog" args={['#071a33', 24, 70]} />
 			<mesh position={[0, 12, -14]}>
 				<planeGeometry args={[80, 40]} />
-				<meshBasicMaterial map={grid} fog={false} />
+				<meshBasicMaterial map={wall} fog={false} />
 			</mesh>
 			<mesh position={[0, 0, 0]} rotation={[-Math.PI / 2, 0, 0]} receiveShadow>
 				<planeGeometry args={[120, 120]} />
@@ -394,8 +417,10 @@ const BlueprintSet = () => {
 			</mesh>
 			<ambientLight intensity={0.35} />
 			<hemisphereLight args={['#cfe9ff', '#071a33', 0.7]} />
-			<directionalLight position={[6, 14, 10]} intensity={2.2} color="#e6f4ff" castShadow shadow-mapSize={[1024, 1024]} shadow-bias={-0.0004} shadow-normalBias={0.03} shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-6} />
+			<directionalLight position={[6, 14, 10]} intensity={2.2} color="#e6f4ff" castShadow shadow-mapSize={[2048, 2048]} shadow-bias={-0.0004} shadow-normalBias={0.03} shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-6} />
 			<pointLight position={[-7, 5, 6]} intensity={40} color="#4fc3ff" />
+			{/* cool rim from behind: separates the parts from the dark grid */}
+			<directionalLight position={[-6, 9, -12]} intensity={2.4} color="#8fd0ff" />
 			<FloorRing color="#7fd6ff" r={4} />
 		</>
 	);
@@ -1273,10 +1298,11 @@ export const HudLine = ({path, grow = 1, arrow = false, closed = false, r = 0.05
 	const key = JSON.stringify(path);
 	const curve = useMemo(() => new THREE.CatmullRomCurve3(path.map((v) => new THREE.Vector3(...v)), closed, 'catmullrom', 0), [key, closed]);
 	const geo = useMemo(() => new THREE.TubeGeometry(curve, 96, r, 8, closed), [curve, r, closed]);
-	useEffect(() => () => geo.dispose(), [geo]); // moving lines rebuild every frame: free the old one
+	const halo = useMemo(() => new THREE.TubeGeometry(curve, 96, r * 2.6, 8, closed), [curve, r, closed]);
+	useEffect(() => () => (geo.dispose(), halo.dispose()), [geo, halo]); // moving lines rebuild every frame: free the old ones
 	const g = Math.min(1, Math.max(0, grow));
 	if (g <= 0.001) return null;
-	geo.setDrawRange(0, Math.floor((geo.index?.count ?? 0) * g / 6) * 6);
+	for (const t of [geo, halo]) t.setDrawRange(0, Math.floor((t.index?.count ?? 0) * g / 6) * 6);
 	const tip = curve.getPointAt(g);
 	const dir = curve.getTangentAt(g);
 	const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir);
@@ -1284,6 +1310,9 @@ export const HudLine = ({path, grow = 1, arrow = false, closed = false, r = 0.05
 		<group>
 			<mesh geometry={geo} renderOrder={3}>
 				<meshBasicMaterial color={accent} toneMapped={false} transparent opacity={0.95} depthWrite={false} />
+			</mesh>
+			<mesh geometry={halo} renderOrder={3}>
+				<meshBasicMaterial color={accent} toneMapped={false} transparent opacity={0.16} depthWrite={false} blending={THREE.AdditiveBlending} />
 			</mesh>
 			{arrow && (
 				<mesh position={tip} quaternion={q} renderOrder={3}>

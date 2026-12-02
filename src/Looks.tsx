@@ -48,6 +48,8 @@ const Golden = ({i, n, k, lang}: {i: number; n: number; k: string; lang: Lang}) 
 	return (
 		<AbsoluteFill style={{pointerEvents: 'none'}}>
 			<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 45%, rgba(10,4,0,.55) 100%)'}} />
+			{/* darker foreground: settles the bench and lifts the captions */}
+			<AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(12,5,0,.38) 100%)'}} />
 			<div style={{position: 'absolute', left: 64, top: 110, transform: `translateX(${(1 - enter) * -60}px)`, opacity: enter}}>
 				<svg width={140} height={140} viewBox="-70 -70 140 140">
 					<circle r={R} fill="rgba(0,0,0,.28)" stroke="rgba(94,225,255,.55)" strokeWidth={2} />
@@ -112,6 +114,8 @@ const Blueprint = ({i, k}: {i: number; k: string}) => {
 	const W = 952;
 	return (
 		<AbsoluteFill style={{pointerEvents: 'none'}}>
+			<AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 50%, rgba(2,8,20,.6) 100%)'}} />
+			<AbsoluteFill style={{background: 'linear-gradient(to bottom, rgba(0,0,0,0) 55%, rgba(2,8,20,.35) 100%)'}} />
 			<div style={{position: 'absolute', left: 64, top: 112, transform: `translateX(${(1 - enter) * -50}px)`, opacity: enter, fontFamily: MONO, color: '#dff4ff'}}>
 				<div style={{fontWeight: 700, fontSize: 32, letterSpacing: '.06em'}}>
 					<span style={{color: '#5ee1ff'}}>FIG. {i + 1}</span>
