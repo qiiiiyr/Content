@@ -6,11 +6,12 @@ import {LOOK_ACCENT, LOOK_BG, LookContext} from './kit';
 import {applyFocus} from './focus';
 import type {Look as LookName} from './types';
 import {ThreeCanvas} from '@remotion/three';
-import {useFrame, useThree} from '@react-three/fiber';
-import {Easing, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
+import {useFrame, useLoader, useThree} from '@react-three/fiber';
+import {Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import * as THREE from 'three';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 
 type V3 = [number, number, number];
 export type CamKey = {t: number; pos: V3; look: V3; cut?: boolean}; // t = 0..1 progress through the scene, so the move always fits the narration
@@ -821,6 +822,76 @@ export const Pulley = ({r, angle = 0, rollers, xray = false, position = [0, 0, 0
 					</group>
 				)}
 			</group>
+		</group>
+	);
+};
+
+/** Image-to-3D models keep the photo's floor as a flat slab under the object. Finds it (a big up-facing plane in the
+ * lower part of the model) and deletes the slab's triangles, so the object stands on our own floor. */
+const removeFloor = (root: THREE.Object3D) => {
+	root.updateMatrixWorld(true);
+	root.traverse((o) => {
+		const mesh = o as THREE.Mesh;
+		const g = mesh.geometry as THREE.BufferGeometry | undefined;
+		if (!mesh.isMesh || !g?.index) return;
+		const pos = g.attributes.position, idx = g.index;
+		const v = (i: number) => new THREE.Vector3().fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+		const tris = Array.from({length: idx.count / 3}, (_, t) => {
+			const [a, b, c] = [v(idx.getX(t * 3)), v(idx.getX(t * 3 + 1)), v(idx.getX(t * 3 + 2))];
+			const n = new THREE.Vector3().crossVectors(b.clone().sub(a), c.clone().sub(a));
+			return {t, y: (a.y + b.y + c.y) / 3, top: Math.max(a.y, b.y, c.y), area: n.length() / 2, up: n.length() > 0 ? Math.abs(n.y) / n.length() : 0};
+		});
+		const lo = Math.min(...tris.map((q) => q.y)), hi = Math.max(...tris.map((q) => q.y)), H = hi - lo;
+		const flat = tris.filter((q) => q.up > 0.97 && q.y < lo + H * 0.25);
+		const bin = (q: {y: number}) => Math.floor(((q.y - lo) / H) * 100);
+		const area = new Map<number, number>();
+		for (const q of flat) area.set(bin(q), (area.get(bin(q)) ?? 0) + q.area);
+		const [peak, a] = [...area.entries()].sort((x, y) => y[1] - x[1])[0] ?? [0, 0];
+		if (a < 0.1 * tris.reduce((t, q) => t + q.area, 0)) return; // no slab: leave the model alone
+		const slab = flat.filter((q) => Math.abs(bin(q) - peak) <= 1);
+		const top = slab.reduce((t, q) => t + q.y, 0) / slab.length + H * 0.012;
+		const keep = tris.filter((q) => q.top > top).flatMap((q) => [idx.getX(q.t * 3), idx.getX(q.t * 3 + 1), idx.getX(q.t * 3 + 2)]);
+		g.setIndex(keep);
+		g.computeBoundingBox();
+	});
+};
+
+/** A generated 3D model (public/models/<name>.glb, made by scripts/gen3d.py): its photo floor removed, scaled to
+ * `height`, centred on x/z and set on the floor. `opacity` below 1 turns it into glass for x-ray shots: put an
+ * <Engine> or other part inside as children (placed in the same units, tune the position with one still). Tagged
+ * 'model' for focus.
+ * shortcut: one pose, no moving parts; the hand-built models stay for anything that must animate. */
+export const GlbModel = ({url, height = 5, opacity = 1, position = [0, 0, 0], rotation = [0, 0, 0], children}: {url: string; height?: number; opacity?: number; position?: V3; rotation?: V3; children?: ReactNode}) => {
+	// useLoader suspends until the file is in; Remotion's 3D canvas holds the frame while it does
+	const gltf = useLoader(GLTFLoader, staticFile(url));
+	const obj = useMemo(() => {
+		const root = gltf.scene.clone(true);
+		root.traverse((o) => {
+			const m = o as THREE.Mesh;
+			if (m.isMesh) m.geometry = m.geometry.clone(); // the loader's copy is shared: never edit it
+		});
+		removeFloor(root);
+		root.updateMatrixWorld(true);
+		const box = new THREE.Box3().setFromObject(root);
+		const k = height / box.getSize(new THREE.Vector3()).y;
+		const c = box.getCenter(new THREE.Vector3());
+		root.scale.setScalar(k);
+		root.position.set(-c.x * k, -box.min.y * k, -c.z * k);
+		root.traverse((o) => {
+			const m = o as THREE.Mesh;
+			if (!m.isMesh) return;
+			m.castShadow = m.receiveShadow = opacity >= 1;
+			if (opacity < 1) {
+				m.material = (m.material as THREE.MeshStandardMaterial).clone();
+				Object.assign(m.material, {transparent: true, opacity, depthWrite: false});
+			}
+		});
+		return root;
+	}, [gltf, height, opacity]);
+	return (
+		<group position={position} rotation={rotation} userData={{part: 'model'}}>
+			<primitive object={obj} />
+			{children}
 		</group>
 	);
 };

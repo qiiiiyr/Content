@@ -94,9 +94,13 @@ write is for `N`. Posting goes oldest first, so batches simply queue up behind e
   with fixed seconds: scene length follows the narration. Show cause and effect (what moves, what burns, what flows), keep
   the subject in the upper two thirds (captions sit at y=1130-1390 of 1920, platform UI below) and keep the framing
   portrait (about 0.32 x distance wide at the subject). Show the vehicle, not only the part: open on or cut to the whole
-  bike or car with the part glowing inside it (`<Scooter xray>` with an `<Engine scale={0.22}>` as children), then go in.
-  Reuse the parts in `src/stage.tsx` (Engine, Gear, Wheel, Scooter, Turbo, Clutch, Differential, SparkPlug, BrakeDisc,
-  Damper, Wankel, Catalyst); build a new one there the first time you need it; `Engine` and `cycleState` show the pattern.
+  bike or car with the part glowing inside it, then go in. For scooters use the realistic generated model:
+  `<GlbModel url="models/scooter.glb" height={5.5} />`, or `opacity={0.22}` as glass with the animated
+  `<group position={[0, 1.5, -1.2]} scale={0.3}><Engine .../></group>` as its children (a first guess for the engine's place: tune it with one
+  `remotion still`). For cars use `<Car xray>`. More generated models go in `public/models/` with
+  `python3 scripts/gen3d.py <name> "<what it is>"` (needs the `HF_TOKEN` variable; about one a day), and are used the same way.
+  Reuse the parts in `src/stage.tsx` (Engine, Gear, Wheel, GlbModel, Scooter, Pulley, Turbo, Clutch, Differential, SparkPlug,
+  BrakeDisc, Damper, Wankel, Catalyst); build a new one there the first time you need it; `Engine` and `cycleState` show the pattern.
   Use `colors`/materials from the kit; no images, emoji or fonts from the internet. Last scene ends on `<PaperTag>`
   (`src/Tag.tsx`), the brand's hanging tag, with the series name and episode number.
 - **Captions:** wrap the 1-3 key words of each scene in `*asterisks*` in `meta.json` (numbers, the term being defined): they
