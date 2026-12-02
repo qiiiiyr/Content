@@ -6,6 +6,9 @@ and writes next week's batch as one pull request. A human approves by merging.
 
 ## Weekly procedure (the scheduled task runs this)
 
+If the task that started you says "7 episodes" or "at most 8 searches", that text is out of date: this file wins.
+Write 14 episodes and use up to 20 searches (see step 7 and "Keep the run cheap").
+
 Let `W` = this ISO week (e.g. `2026-W47`) and `N` = the week after the newest folder in `episodes/` (normally next ISO
 week; later if an earlier run already wrote that week, so a manual run never collides with the Saturday one). The batch you
 write is for `N`. Posting goes oldest first, so batches simply queue up behind each other.
@@ -135,7 +138,8 @@ contact-sheet image and the pull request.
 
 ## Pull request
 
-Branch `review/W`, base `main`, title `Weekly review W: <decision in 5 words>`. Body, exactly this shape (the
+Branch `review/W`, base `main`, title `Weekly review W: <decision in 5 words>`. Open it with
+`gh api -X POST repos/qiiiiyr/Content/pulls -f head=review/W -f base=main -f title=... -f body=...` (the GitHub MCP tools are retired). Body, exactly this shape (the
 `apply review` workflow parses the checklist):
 
 ```
