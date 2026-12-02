@@ -20,7 +20,15 @@ def client(src):
 
 def main(name, what, seed=7):
     os.makedirs("public/models", exist_ok=True)
-    img, _ = client(FLUX).predict(prompt=what + LOOK, seed=seed, randomize_seed=False, width=1024, height=1024, num_inference_steps=4, api_name="/infer")
+    # FLUX's image download sometimes answers 403 for one image; a new seed gives a new image and usually gets through
+    for attempt in range(3):
+        try:
+            img, _ = client(FLUX).predict(prompt=what + LOOK, seed=seed + attempt, randomize_seed=False, width=1024, height=1024, num_inference_steps=4, api_name="/infer")
+            break
+        except Exception as e:
+            if attempt == 2:
+                raise
+            print(f"FLUX try {attempt + 1} failed ({str(e)[:120]}); trying another seed", file=sys.stderr)
     ref = f"public/models/{name}.png"
     shutil.copy(img["path"] if isinstance(img, dict) else img, ref)
     t = client(TRELLIS)
