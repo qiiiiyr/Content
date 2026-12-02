@@ -1,6 +1,6 @@
 // Usage: node scripts/build.ts <episode id> [en|id ...]  ->  out/<week>__<slug>.<lang>.mp4
 import {execFileSync} from 'node:child_process';
-import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {mkdirSync, readFileSync, renameSync, writeFileSync} from 'node:fs';
 import {LANGS, readJson, readMeta} from './lib.ts';
 import {LOOKS, type Lang, type Look, type RenderProps} from '../src/types.ts';
 
@@ -21,6 +21,15 @@ const seconds = (file: string) => Number(execFileSync('ffprobe', ['-v', 'error',
 
 /** Where a render of this episode and language lands, also the asset name in the `videos` release. */
 export const videoFile = (id: string, lang: Lang) => `out/${id.replace('/', '__')}.${lang}.mp4`;
+
+/** One pass over the mixed sound (voice, bed, effects): gentle compression so the voice sits on top, then a steady
+ * -14 LUFS, the loudness YouTube and Instagram play at. The picture is copied untouched. */
+export const MASTER = 'highpass=f=60,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=150:makeup=1.5,loudnorm=I=-14:TP=-1.5:LRA=11';
+const master = (file: string) => {
+	const tmp = file.replace(/\.mp4$/, '.master.mp4');
+	execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', file, '-c:v', 'copy', '-af', MASTER, '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', tmp]);
+	renameSync(tmp, file);
+};
 
 /** look: render in another style than the episode's own (samples); the file name then carries the look. */
 export const build = (id: string, lang: Lang, look?: Look): string => {
@@ -46,6 +55,7 @@ export const build = (id: string, lang: Lang, look?: Look): string => {
 	writeFileSync(`${name}.props.json`, JSON.stringify(props));
 	const browser = process.env.REMOTION_BROWSER ? [`--browser-executable=${process.env.REMOTION_BROWSER}`] : [];
 	execFileSync('npx', ['remotion', 'render', 'src/index.ts', 'Episode', `${name}.mp4`, `--props=${name}.props.json`, '--gl=swangle', '--scale=0.6666666666666666', ...browser], {stdio: 'inherit'});
+	master(`${name}.mp4`);
 	return `${name}.mp4`;
 };
 

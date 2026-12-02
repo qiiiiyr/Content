@@ -49,7 +49,15 @@ write is for `N`. Posting goes oldest first, so batches simply queue up behind e
    each one short and actionable ("first scene must show the object, not a title card"). If `decision.action` is
    `switch`, set `currentTheme` to `decision.to` and `themeSince` to the Monday of week N+1 (the switch starts the
    week after this batch). Never edit `thresholds` unless the human asked.
-6. **Write 14 episodes in `episodes/N/`**, never fewer (each platform posts 14 a week; a short batch empties the queue), folders `1-<slug>` … `14-<slug>`, posted in that order:
+6. **Writers' room (the AI team).** Before writing each episode, hold its meeting in one pass, playing each role in
+   turn (no subagents), and save it as `episodes/N/<n>-<slug>/room.json`, one short string per role:
+   `strategist` (who watches and the insight: why they care), `creativeDirector` (frame 1 shows the named vehicle with
+   the part glowing; the one slow-motion moment; the last frame), `artDirector` (what glows and what is in focus in
+   each act), `copywriter` (hook line, title, closing line), `storyboard` (an array: one line per scene with the camera
+   move, the part and the callout), `producer` (parts reused from `src/stage.tsx`, any new part, anything that would
+   slow the render) and `intern` (the meeting notes: what was decided and why, in 1-2 sentences). Write `meta.json`
+   and `Scenes.tsx` from it. `npm test` checks the file; the dashboard shows the meeting in its office view.
+7. **Write 14 episodes in `episodes/N/`**, never fewer (each platform posts 14 a week; a short batch empties the queue), folders `1-<slug>` … `14-<slug>`, posted in that order:
    - 10 on `currentTheme` (`"test": false`) and 4 on `testTheme` (`"test": true`) in slots 3, 6, 10 and 13.
    - Instagram and YouTube both post all 14 (twice a day each); leave `"youtube"` out of `meta.json`.
    - Topic priority: follow-ups of `followups`, then topics suggested by competitor hits (rewritten in our own
@@ -66,7 +74,7 @@ write is for `N`. Posting goes oldest first, so batches simply queue up behind e
      titles ending in ` #shorts`, description, 4-6 hashtags, at least 2 sources) and `Scenes.tsx` (one component
      per scene, built from `src/stage.tsx`). For the new animation language copy
      `episodes/2026-W47/1-four-stroke/` (cuts, focus, callouts, slow motion) and read `docs/styles.md`.
-7. **Verify, then open the pull request** (see below). `npm test` must pass.
+8. **Verify, then open the pull request** (see below). `npm test` must pass.
 
 ## Episode rules
 

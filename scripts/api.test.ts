@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {competitorYoutube} from './stats/youtube.ts';
-import {checkMeta, sceneCount} from './check.ts';
+import {checkMeta, sceneCount, checkRoom} from './check.ts';
 import {readMeta} from './lib.ts';
 import {youtubeClient} from './post/youtube.ts';
 import {igUser, instagramCopy, publish, uploadInstagram} from './post/instagram.ts';
@@ -156,4 +156,11 @@ test('Instagram publish is sent once; a lost answer after it went out still find
 	} finally {
 		globalThis.fetch = real;
 	}
+});
+
+test("writers' room notes: every role filled, one storyboard line per scene", () => {
+	const room = {strategist: 's', creativeDirector: 'c', artDirector: 'a', copywriter: 'w', storyboard: ['1', '2', '3'], producer: 'p', intern: 'n'};
+	assert.deepEqual(checkRoom(room, 3), []);
+	assert.deepEqual(checkRoom({...room, intern: ' '}, 3), ['room.json: "intern" is missing']);
+	assert.deepEqual(checkRoom({...room, storyboard: ['1']}, 3), ['room.json: "storyboard" needs one line per scene (3)']);
 });

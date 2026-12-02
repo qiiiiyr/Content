@@ -5,6 +5,16 @@ import type {Meta} from '../src/types.ts';
 
 const WORDS = {en: [80, 160], id: [70, 160]}; // narration length that lands around 35-60 s
 
+/** The writers' room notes (CLAUDE.md step 6): every role has its say, the storyboard has one line per scene. */
+export const ROOM_ROLES = ['strategist', 'creativeDirector', 'artDirector', 'copywriter', 'storyboard', 'producer', 'intern'] as const;
+export const checkRoom = (room: Record<string, unknown>, sceneCount: number): string[] => {
+	const errors = ROOM_ROLES.filter((r) => r !== 'storyboard' && !(typeof room[r] === 'string' && (room[r] as string).trim())).map((r) => `room.json: "${r}" is missing`);
+	const board = room.storyboard;
+	if (!Array.isArray(board) || board.length !== sceneCount) errors.push(`room.json: "storyboard" needs one line per scene (${sceneCount})`);
+	return errors;
+};
+const ROOM_FROM = '2026-W52'; // batches written before the writers' room have no notes
+
 export const checkMeta = (m: Meta, sceneCount: number, themes: string[]): string[] => {
 	const errors: string[] = [];
 	if (!themes.includes(m.theme)) errors.push(`theme "${m.theme}" is not in themes.json`);
@@ -31,7 +41,11 @@ if (import.meta.main) {
 	let bad = 0;
 	for (const id of listEpisodes()) {
 		const tsx = `episodes/${id}/Scenes.tsx`;
-		const errors = existsSync(tsx) ? checkMeta(readMeta(id), sceneCount(readFileSync(tsx, 'utf8')), themes) : ['Scenes.tsx is missing'];
+		const n = existsSync(tsx) ? sceneCount(readFileSync(tsx, 'utf8')) : 0;
+		const errors = existsSync(tsx) ? checkMeta(readMeta(id), n, themes) : ['Scenes.tsx is missing'];
+		const room = `episodes/${id}/room.json`;
+		if (existsSync(room)) errors.push(...checkRoom(JSON.parse(readFileSync(room, 'utf8')), n));
+		else if (id >= ROOM_FROM) errors.push('room.json is missing (the writers\' room notes, CLAUDE.md step 6)');
 		for (const e of errors) console.error(`${id}: ${e}`);
 		bad += errors.length;
 	}
