@@ -106,7 +106,7 @@ write is for `N`. Posting goes oldest first, so batches simply queue up behind e
   retro scooter like the Scoopy. If a product has no matching model yet, never label a different-looking vehicle with
   its name: open on the part close-up instead. Use a model as `<GlbModel url="models/<slug>.glb" height={5.5} />`, or `opacity={0.22}` as glass with the animated
   `<group position={[0, 1.5, -1.2]} scale={0.3}><Engine .../></group>` as its children (a first guess for the engine's place: tune it with one
-  `remotion still`). For cars use `<Car xray>`. More generated models go in `public/models/` with
+  `remotion still`). The same goes for cars and big bikes: `<Car>` and the hand-built bikes are generic, so use them only where no product is named (a matching generated model, or the part close-up, otherwise). More generated models go in `public/models/` with
   `python3 scripts/gen3d.py <name> "<what it is>"` (needs the `HF_TOKEN` variable; about one a day), and are used the same way.
   Reuse the parts in `src/stage.tsx` (Engine, Gear, Wheel, GlbModel, Scooter, Pulley, Turbo, Clutch, Differential, SparkPlug,
   BrakeDisc, Damper, Wankel, Catalyst); build a new one there the first time you need it; `Engine` and `cycleState` show the pattern.
