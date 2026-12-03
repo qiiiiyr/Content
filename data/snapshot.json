@@ -1,37 +1,37 @@
 {
- "at": "2026-12-01T21:51:57.728Z",
+ "at": "2026-12-03T03:06:14.273Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
-   "followers": 15,
-   "views": 21939,
-   "posts": 21
+   "followers": 16,
+   "views": 25626,
+   "posts": 24
   },
   {
    "lang": "en",
    "platform": "instagram",
    "name": "@cutawayen",
    "followers": 4,
-   "views": 11938,
-   "posts": 27
+   "views": 15458,
+   "posts": 30
   },
   {
    "lang": "id",
    "platform": "youtube",
    "name": "CutawayID",
    "followers": 9,
-   "views": 23403,
-   "posts": 21
+   "views": 24945,
+   "posts": 23
   },
   {
    "lang": "id",
    "platform": "instagram",
    "name": "@cutawayid",
-   "followers": 4,
-   "views": 11391,
-   "posts": 26
+   "followers": 5,
+   "views": 14360,
+   "posts": 28
   }
  ],
  "posts": [
@@ -163,7 +163,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/qYB8-n9eqqU",
    "postedAt": "2026-11-26T23:11:45.114Z",
-   "views": 1267,
+   "views": 1266,
    "likes": 30,
    "comments": 0
   },
@@ -174,7 +174,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/mxtiPylZxbk",
    "postedAt": "2026-11-27T18:11:52.178Z",
-   "views": 1277,
+   "views": 1275,
    "likes": 19,
    "comments": 0
   },
@@ -196,7 +196,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/CB7ZWNi6G9o",
    "postedAt": "2026-11-28T18:11:40.920Z",
-   "views": 1247,
+   "views": 1250,
    "likes": 13,
    "comments": 0
   },
@@ -207,7 +207,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/2NQbeIsoODc",
    "postedAt": "2026-11-28T23:11:40.169Z",
-   "views": 1362,
+   "views": 1365,
    "likes": 20,
    "comments": 0
   },
@@ -218,7 +218,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/_3ciP8RbPw8",
    "postedAt": "2026-11-29T18:11:46.666Z",
-   "views": 1261,
+   "views": 1266,
    "likes": 15,
    "comments": 0
   },
@@ -229,7 +229,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/bozqLeFhCyg",
    "postedAt": "2026-11-29T23:11:45.115Z",
-   "views": 1259,
+   "views": 1272,
    "likes": 22,
    "comments": 0
   },
@@ -240,7 +240,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/B4X-Lw3h3Ig",
    "postedAt": "2026-11-30T18:13:36.301Z",
-   "views": 1267,
+   "views": 1282,
    "likes": 20,
    "comments": 0
   },
@@ -251,7 +251,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/XaLVVOXJIUc",
    "postedAt": "2026-11-30T23:11:37.004Z",
-   "views": 5,
+   "views": 12,
    "likes": 0,
    "comments": 0
   },
@@ -262,8 +262,41 @@
    "platform": "youtube",
    "url": "https://youtu.be/mL2YYrtKmow",
    "postedAt": "2026-12-01T18:15:14.846Z",
-   "views": 84,
-   "likes": 1,
+   "views": 294,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "id": "2026-W49/14-thermostat",
+   "title": "Your engine wants to be hot",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/7vleKA3I7Cc",
+   "postedAt": "2026-12-01T23:12:03.883Z",
+   "views": 1341,
+   "likes": 22,
+   "comments": 0
+  },
+  {
+   "id": "2026-W50/1-honda-idle-stop",
+   "title": "Honda scooters switch off their engine at every red light 🤯",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/ahlSSvDza8Q",
+   "postedAt": "2026-12-02T18:12:03.609Z",
+   "views": 1039,
+   "likes": 18,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/1-mazda-skyactiv-x",
+   "title": "Mazda built a petrol engine that ignites like a diesel 🤯",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/K0lyjj1mhJU",
+   "postedAt": "2026-12-02T23:11:39.648Z",
+   "views": 1054,
+   "likes": 29,
    "comments": 0
   },
   {
@@ -581,11 +614,11 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgVccaHOlBq/",
    "postedAt": "2026-11-29T18:11:51.503Z",
-   "views": 1642,
-   "likes": 37,
+   "views": 1645,
+   "likes": 38,
    "comments": 1,
-   "reach": 1353,
-   "saves": 0,
+   "reach": 1357,
+   "saves": 1,
    "shares": 2
   },
   {
@@ -595,7 +628,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgV-xjFgHUH/",
    "postedAt": "2026-11-29T23:11:49.662Z",
-   "views": 1493,
+   "views": 1494,
    "likes": 24,
    "comments": 0,
    "reach": 1166,
@@ -609,11 +642,11 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYBcnNJ0Yc/",
    "postedAt": "2026-11-30T18:13:40.740Z",
-   "views": 1661,
-   "likes": 37,
+   "views": 1702,
+   "likes": 39,
    "comments": 0,
-   "reach": 1392,
-   "saves": 4,
+   "reach": 1430,
+   "saves": 5,
    "shares": 4
   },
   {
@@ -623,12 +656,12 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYjjJqgrc7/",
    "postedAt": "2026-11-30T23:11:40.416Z",
-   "views": 1439,
+   "views": 1453,
    "likes": 26,
    "comments": 0,
-   "reach": 1205,
+   "reach": 1212,
    "saves": 1,
-   "shares": 6
+   "shares": 7
   },
   {
    "id": "2026-W51/4-yamaha-nmax-diasil",
@@ -637,12 +670,54 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgambjthUGX/",
    "postedAt": "2026-12-01T18:15:18.597Z",
-   "views": 1217,
-   "likes": 6,
-   "comments": 1,
-   "reach": 857,
+   "views": 2019,
+   "likes": 33,
+   "comments": 2,
+   "reach": 1704,
+   "saves": 6,
+   "shares": 19
+  },
+  {
+   "id": "2026-W51/5-honda-goldwing-airbag",
+   "title": "Honda's Gold Wing has an airbag, like a car 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgbIZYuxLsy/",
+   "postedAt": "2026-12-01T23:12:08.176Z",
+   "views": 1314,
+   "likes": 24,
+   "comments": 0,
+   "reach": 1085,
+   "saves": 1,
+   "shares": 2
+  },
+  {
+   "id": "2026-W51/6-ducati-desmo",
+   "title": "Ducati pulls its engine valves shut instead of trusting a spring 😳",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgdK3QwvmA0/",
+   "postedAt": "2026-12-02T18:12:08.125Z",
+   "views": 1344,
+   "likes": 18,
+   "comments": 0,
+   "reach": 1117,
+   "saves": 2,
+   "shares": 3
+  },
+  {
+   "id": "2026-W51/7-koenigsegg-freevalve",
+   "title": "Koenigsegg's 600 hp three-cylinder has no camshaft 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgdtJddhsGX/",
+   "postedAt": "2026-12-02T23:11:44.388Z",
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "reach": 0,
    "saves": 0,
-   "shares": 1
+   "shares": 0
   },
   {
    "id": "2026-W47/1-four-stroke",
@@ -695,7 +770,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/nGP-bFscOZY",
    "postedAt": "2026-11-22T14:36:28.716Z",
-   "views": 1345,
+   "views": 1346,
    "likes": 12,
    "comments": 0
   },
@@ -706,7 +781,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vLJZM9Pw8Fw",
    "postedAt": "2026-11-23T13:17:41.526Z",
-   "views": 1497,
+   "views": 1500,
    "likes": 15,
    "comments": 0
   },
@@ -717,7 +792,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/gQkbLdyj7lk",
    "postedAt": "2026-11-24T13:20:46.793Z",
-   "views": 1354,
+   "views": 1355,
    "likes": 10,
    "comments": 0
   },
@@ -728,7 +803,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/cnQEtLNVzvs",
    "postedAt": "2026-11-25T13:11:50.227Z",
-   "views": 1341,
+   "views": 1344,
    "likes": 14,
    "comments": 0
   },
@@ -739,7 +814,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/1AVVoY0_WXU",
    "postedAt": "2026-11-25T13:27:18.555Z",
-   "views": 1351,
+   "views": 1352,
    "likes": 12,
    "comments": 0
   },
@@ -750,7 +825,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/-JeXo3cn4m4",
    "postedAt": "2026-11-26T05:12:11.002Z",
-   "views": 1316,
+   "views": 1317,
    "likes": 13,
    "comments": 0
   },
@@ -761,7 +836,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Fz-gReyMo4k",
    "postedAt": "2026-11-26T13:11:49.303Z",
-   "views": 1349,
+   "views": 1350,
    "likes": 8,
    "comments": 0
   },
@@ -772,7 +847,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Ht4yz6Wisuw",
    "postedAt": "2026-11-27T05:11:34.752Z",
-   "views": 1273,
+   "views": 1274,
    "likes": 16,
    "comments": 0
   },
@@ -783,7 +858,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/asTXas7dRnY",
    "postedAt": "2026-11-27T13:11:34.813Z",
-   "views": 1499,
+   "views": 1500,
    "likes": 14,
    "comments": 0
   },
@@ -794,7 +869,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/xF62JQDvPzs",
    "postedAt": "2026-11-28T05:11:40.836Z",
-   "views": 1320,
+   "views": 1322,
    "likes": 9,
    "comments": 0
   },
@@ -805,7 +880,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/p6UOeHc2UG8",
    "postedAt": "2026-11-28T13:12:03.913Z",
-   "views": 1272,
+   "views": 1283,
    "likes": 9,
    "comments": 0
   },
@@ -816,8 +891,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/vTzN60jwHaU",
    "postedAt": "2026-11-29T05:11:36.629Z",
-   "views": 1556,
-   "likes": 15,
+   "views": 1596,
+   "likes": 16,
    "comments": 0
   },
   {
@@ -827,7 +902,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/36gOVHJX9WM",
    "postedAt": "2026-11-29T13:12:16.621Z",
-   "views": 1210,
+   "views": 1226,
    "likes": 12,
    "comments": 0
   },
@@ -838,7 +913,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jhAJxEP5HkY",
    "postedAt": "2026-11-30T05:11:47.644Z",
-   "views": 1377,
+   "views": 1415,
    "likes": 11,
    "comments": 0
   },
@@ -849,7 +924,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/mLsZBn27-Ag",
    "postedAt": "2026-11-30T13:11:39.832Z",
-   "views": 1119,
+   "views": 1135,
    "likes": 9,
    "comments": 0
   },
@@ -860,8 +935,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/qNfpqTJaxDI",
    "postedAt": "2026-12-01T05:11:36.662Z",
-   "views": 1206,
-   "likes": 12,
+   "views": 1217,
+   "likes": 13,
    "comments": 0
   },
   {
@@ -871,8 +946,30 @@
    "platform": "youtube",
    "url": "https://youtu.be/4Bags3VUj7g",
    "postedAt": "2026-12-01T13:11:39.924Z",
-   "views": 778,
-   "likes": 4,
+   "views": 982,
+   "likes": 5,
+   "comments": 0
+  },
+  {
+   "id": "2026-W49/14-thermostat",
+   "title": "Mesinmu justru ingin panas",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/gj8O56kKf90",
+   "postedAt": "2026-12-02T05:11:44.571Z",
+   "views": 1189,
+   "likes": 7,
+   "comments": 0
+  },
+  {
+   "id": "2026-W50/1-honda-idle-stop",
+   "title": "Skutik Honda matiin mesinnya sendiri di lampu merah 🤯",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/jou_c4sMbwI",
+   "postedAt": "2026-12-02T13:13:08.057Z",
+   "views": 2,
+   "likes": 0,
    "comments": 0
   },
   {
@@ -896,10 +993,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Df48Jr0hpqG/",
    "postedAt": "2026-11-18T16:30:57.137Z",
-   "views": 152,
+   "views": 153,
    "likes": 5,
    "comments": 0,
-   "reach": 131,
+   "reach": 132,
    "saves": 0,
    "shares": 0
   },
@@ -910,10 +1007,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Df48styKJDQ/",
    "postedAt": "2026-11-18T16:35:43.386Z",
-   "views": 141,
+   "views": 143,
    "likes": 0,
    "comments": 0,
-   "reach": 132,
+   "reach": 133,
    "saves": 0,
    "shares": 0
   },
@@ -924,10 +1021,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Df8aWrjPYQJ/",
    "postedAt": "2026-11-20T00:52:36.152Z",
-   "views": 138,
+   "views": 140,
    "likes": 1,
    "comments": 0,
-   "reach": 132,
+   "reach": 133,
    "saves": 0,
    "shares": 0
   },
@@ -938,10 +1035,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Df9rNjPBpLm/",
    "postedAt": "2026-11-20T12:38:33.244Z",
-   "views": 130,
+   "views": 133,
    "likes": 0,
    "comments": 0,
-   "reach": 123,
+   "reach": 124,
    "saves": 0,
    "shares": 0
   },
@@ -952,10 +1049,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgAJnNaI4nF/",
    "postedAt": "2026-11-21T11:43:10.476Z",
-   "views": 118,
+   "views": 119,
    "likes": 1,
    "comments": 0,
-   "reach": 108,
+   "reach": 109,
    "saves": 1,
    "shares": 0
   },
@@ -1008,10 +1105,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgFeFVrOYRg/",
    "postedAt": "2026-11-23T13:17:45.185Z",
-   "views": 135,
+   "views": 136,
    "likes": 3,
    "comments": 0,
-   "reach": 124,
+   "reach": 125,
    "saves": 0,
    "shares": 0
   },
@@ -1022,10 +1119,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgHLNJuCtO0/",
    "postedAt": "2026-11-24T05:11:48.580Z",
-   "views": 120,
+   "views": 121,
    "likes": 0,
    "comments": 0,
-   "reach": 113,
+   "reach": 114,
    "saves": 1,
    "shares": 0
   },
@@ -1036,10 +1133,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgIDKwjBxm2/",
    "postedAt": "2026-11-24T13:20:51.734Z",
-   "views": 141,
+   "views": 142,
    "likes": 0,
    "comments": 0,
-   "reach": 117,
+   "reach": 118,
    "saves": 0,
    "shares": 0
   },
@@ -1050,10 +1147,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgJwBdgSl9M/",
    "postedAt": "2026-11-25T05:12:02.119Z",
-   "views": 128,
+   "views": 130,
    "likes": 0,
    "comments": 0,
-   "reach": 108,
+   "reach": 109,
    "saves": 1,
    "shares": 0
   },
@@ -1078,10 +1175,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgMU7zPBCr-/",
    "postedAt": "2026-11-26T05:12:15.007Z",
-   "views": 142,
+   "views": 143,
    "likes": 1,
    "comments": 0,
-   "reach": 131,
+   "reach": 132,
    "saves": 0,
    "shares": 0
   },
@@ -1092,10 +1189,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgNLu3wPYMW/",
    "postedAt": "2026-11-26T13:11:53.923Z",
-   "views": 176,
+   "views": 178,
    "likes": 5,
    "comments": 0,
-   "reach": 143,
+   "reach": 144,
    "saves": 0,
    "shares": 0
   },
@@ -1120,10 +1217,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgPwk6VN--u/",
    "postedAt": "2026-11-27T13:11:40.579Z",
-   "views": 132,
+   "views": 134,
    "likes": 0,
    "comments": 0,
-   "reach": 119,
+   "reach": 120,
    "saves": 0,
    "shares": 0
   },
@@ -1134,10 +1231,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgReXw8sJ8d/",
    "postedAt": "2026-11-28T05:11:44.219Z",
-   "views": 149,
+   "views": 150,
    "likes": 2,
    "comments": 0,
-   "reach": 132,
+   "reach": 133,
    "saves": 0,
    "shares": 0
   },
@@ -1148,10 +1245,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgSVWKATZqf/",
    "postedAt": "2026-11-28T13:12:06.688Z",
-   "views": 172,
+   "views": 177,
    "likes": 3,
    "comments": 0,
-   "reach": 155,
+   "reach": 157,
    "saves": 0,
    "shares": 0
   },
@@ -1162,10 +1259,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgUDKRJAvFg/",
    "postedAt": "2026-11-29T05:11:40.747Z",
-   "views": 138,
+   "views": 143,
    "likes": 1,
    "comments": 0,
-   "reach": 128,
+   "reach": 130,
    "saves": 0,
    "shares": 0
   },
@@ -1176,10 +1273,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgU6K9coVmi/",
    "postedAt": "2026-11-29T13:12:20.994Z",
-   "views": 145,
+   "views": 150,
    "likes": 1,
    "comments": 0,
-   "reach": 125,
+   "reach": 127,
    "saves": 0,
    "shares": 0
   },
@@ -1190,10 +1287,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgWn-vzqQb1/",
    "postedAt": "2026-11-30T05:11:50.865Z",
-   "views": 1485,
+   "views": 1506,
    "likes": 29,
    "comments": 0,
-   "reach": 1131,
+   "reach": 1145,
    "saves": 2,
    "shares": 1
   },
@@ -1204,10 +1301,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgXe5duihqF/",
    "postedAt": "2026-11-30T13:11:43.028Z",
-   "views": 140,
+   "views": 144,
    "likes": 3,
    "comments": 0,
-   "reach": 119,
+   "reach": 121,
    "saves": 0,
    "shares": 0
   },
@@ -1218,12 +1315,12 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgZMwC6hlFT/",
    "postedAt": "2026-12-01T05:11:40.501Z",
-   "views": 4232,
-   "likes": 99,
+   "views": 5323,
+   "likes": 120,
    "comments": 2,
-   "reach": 3154,
-   "saves": 17,
-   "shares": 2
+   "reach": 3989,
+   "saves": 20,
+   "shares": 5
   },
   {
    "id": "2026-W51/3-mercedes-presafe-sound",
@@ -1232,11 +1329,39 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgaDsAWAYoW/",
    "postedAt": "2026-12-01T13:11:43.317Z",
-   "views": 1404,
+   "views": 1445,
    "likes": 33,
    "comments": 0,
-   "reach": 1151,
+   "reach": 1186,
    "saves": 1,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/4-yamaha-nmax-diasil",
+   "title": "Silinder Yamaha NMAX nggak pakai liner besi 😳",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgbxj6MRlY7/",
+   "postedAt": "2026-12-02T05:11:48.589Z",
+   "views": 1641,
+   "likes": 33,
+   "comments": 2,
+   "reach": 1307,
+   "saves": 2,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/5-honda-goldwing-airbag",
+   "title": "Honda Gold Wing punya airbag kayak mobil 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgcoykghMZG/",
+   "postedAt": "2026-12-02T13:13:12.172Z",
+   "views": 136,
+   "likes": 0,
+   "comments": 0,
+   "reach": 125,
+   "saves": 0,
    "shares": 0
   }
  ],
@@ -1632,6 +1757,34 @@
    "platform": "instagram",
    "followers": 4,
    "views": 11391
+  },
+  {
+   "date": "2026-12-03",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 16,
+   "views": 25626
+  },
+  {
+   "date": "2026-12-03",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 4,
+   "views": 15458
+  },
+  {
+   "date": "2026-12-03",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 9,
+   "views": 24945
+  },
+  {
+   "date": "2026-12-03",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 5,
+   "views": 14360
   }
  ]
 }
