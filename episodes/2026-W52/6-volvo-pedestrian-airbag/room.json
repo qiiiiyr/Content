@@ -1,0 +1,17 @@
+{
+  "strategist": "Everyone has crossed a road carelessly or nearly hit someone. An airbag that protects the other person is a surprise with a person to tag, which is what lifts sends.",
+  "creativeDirector": "Frame 1: the car rolling, label 'Volvo V40'; cut to the airbag already bursting over the windscreen. Slow motion as the bag unfolds over the pillars. Last frame: the car with the bag out, tag No. 042.",
+  "artDirector": "Bumper sensors glow cyan, then the bonnet lifts in focus, then the white bag in focus. The pedestrian stays a plain grey figure: no injury shown.",
+  "copywriter": "Hook: 'The Volvo V40 has an airbag that isn't for you. It's for the person you hit.' Title: 'Volvo built an airbag for the person outside the car 😳'. Close (send): 'Send this to the friend who never looks before crossing.'",
+  "storyboard": [
+    "Car whole, label Volvo V40; cut close as the airbag bursts out, label Airbag for pedestrians",
+    "Bumper sensors in focus, a ring where the legs touch, labels 7 bumper sensors and Contact!",
+    "Car rolling with a speed arrow, readout 20 to 50 km/h",
+    "Bonnet rear edge lifts in focus, label Bonnet lifts",
+    "Slow motion: bag unfolds over the windscreen base and pillars, labels Windscreen base and A-pillar",
+    "Whole sequence fast with a readout to 100 ms; cut wide",
+    "Car from the other side with the bag out, paper tag No. 042"
+  ],
+  "producer": "Reuses Car, HudLine, ringPath, Readout. Local bonnet panel, airbag capsules and a capsule pedestrian; no new lights.",
+  "intern": "Test episode for car-safety-tech. All numbers (7 sensors, 20-50 km/h, under 100 ms) from Volvo's own release and paper; we kept the impact abstract."
+}

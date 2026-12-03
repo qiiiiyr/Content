@@ -1,0 +1,17 @@
+{
+  "strategist": "Superbike fans in both countries know the H2 as the bike with a supercharger, but few know it is gear-driven, not a turbo. A supercar-level number on a bike people can name is share bait for riders.",
+  "creativeDirector": "Frame 1: a glass sport bike with the engine running inside, label 'Kawasaki Ninja H2'. Slow motion as the impeller winds up to 130,000 rpm. Last frame: the bike with paper tag No. 038.",
+  "artDirector": "Act 1 the impeller glows inside its glass scroll. Act 2 the crank gear, then the planetary gears glow. Act 3 the air path lights up as a HUD line into the engine.",
+  "copywriter": "Hook: 'Most bikes just suck air in. Kawasaki's Ninja H2 force-feeds it.' Title: 'Kawasaki's Ninja H2 doesn't breathe. It force-feeds 😳'. Close (send): 'Send this to the friend who dreams of an H2.'",
+  "storyboard": [
+    "Glass bike, push-in, label Kawasaki Ninja H2; cut to the impeller spinning, label Air, force-fed",
+    "Scroll in focus from above, cut low to the impeller, label 69 mm",
+    "HUD line from the crank gear to the impeller, labels Not exhaust-driven and Crankshaft",
+    "Planetary gears in focus, labels Planetary gears and 9.2 x engine speed",
+    "Slow motion: impeller winds up, rpm readout counts to 130,000",
+    "Air flow path through the scroll into the engine, label +1.4 bar; cut to the whole bike",
+    "Bike from the other side, paper tag No. 038"
+  ],
+  "producer": "Reuses Engine, Gear, HudLine, Stream, Readout. New shared part Motorcycle (generic sport bike) in src/stage.tsx; local Impeller and gear train. No new lights.",
+  "intern": "Chose the H2 because it is the one production bike with a supercharger and the gear drive flips the 'it's a turbo' belief. Send line because H2 fans tag each other."
+}

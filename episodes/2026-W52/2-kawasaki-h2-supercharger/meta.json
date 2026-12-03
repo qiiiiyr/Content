@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Kawasaki's Ninja H2 doesn't breathe. It force-feeds 😳 #shorts",
+    "id": "Kawasaki Ninja H2 nggak cuma napas, udaranya dipaksa masuk 😳 #shorts"
+  },
+  "description": {
+    "en": "The Kawasaki Ninja H2 has a supercharger driven straight from the crankshaft through planetary gears at 9.2 times engine speed, so its 69 mm impeller nears 130,000 rpm and packs air in at up to about 1.4 bar of boost.",
+    "id": "Kawasaki Ninja H2 punya supercharger yang diputar langsung dari kruk as lewat gigi planet, 9,2 kali putaran mesin. Impeller 69 mm-nya mendekati 130.000 rpm dan memadatkan udara sampai sekitar 1,4 bar."
+  },
+  "hashtags": [
+    "kawasaki",
+    "ninjah2",
+    "supercharger",
+    "motorcycle",
+    "engineering"
+  ],
+  "sources": [
+    "https://global.kawasaki.com/en/corp/rd/magazine/180/pdf/n180en04.pdf",
+    "https://ridermagazine.com/2014/11/05/2015-kawasaki-ninja-h2-first-look-review/",
+    "https://www.motorcycle.com/manufacturer/kawasaki/2015-kawasaki-ninja-h2-first-ride-review.html"
+  ],
+  "scenes": [
+    {
+      "en": "Most bikes just suck air in. Kawasaki's *Ninja H2* *force-feeds* it.",
+      "id": "Kebanyakan motor cuma nyedot udara. *Ninja H2* dari Kawasaki *memaksa* udara masuk."
+    },
+    {
+      "en": "Behind the fairing sits a *supercharger*: a tiny aluminium *impeller*, just 69 millimetres across.",
+      "id": "Di balik fairing ada *supercharger*: *impeller* aluminium kecil, cuma 69 milimeter."
+    },
+    {
+      "en": "Unlike a turbo, it isn't spun by exhaust. Gears drive it straight from the *crankshaft*.",
+      "id": "Beda sama turbo, dia nggak diputar gas buang. Gigi memutarnya langsung dari *kruk as*."
+    },
+    {
+      "en": "A set of *planetary gears* makes it spin *9.2 times* faster than the engine.",
+      "id": "Satu set *gigi planet* bikin dia berputar *9,2 kali* lebih cepat dari mesin."
+    },
+    {
+      "en": "At the engine's 14,000 rpm limit, the impeller nears *130,000 rpm*.",
+      "id": "Di batas 14.000 rpm mesin, impeller-nya mendekati *130.000 rpm*."
+    },
+    {
+      "en": "It flings air outward and packs it in at up to *1.4 bar* of extra pressure. More air, more fuel, more *power*.",
+      "id": "Udara dilempar keluar dan dipadatkan sampai *1,4 bar* tekanan ekstra. Udara lebih banyak, tenaga *lebih besar*."
+    },
+    {
+      "en": "Send this to the friend who dreams of an *H2*.",
+      "id": "Kirim ini ke temanmu yang mimpi punya *H2*."
+    }
+  ]
+}

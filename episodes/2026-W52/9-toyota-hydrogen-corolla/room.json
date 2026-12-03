@@ -1,0 +1,17 @@
+{
+  "strategist": "Everyone assumes the future is batteries; a Toyota that keeps the piston engine and changes only the fuel splits opinion. The Corolla name is familiar in both countries.",
+  "creativeDirector": "Frame 1: the glass Corolla with its three cylinders firing, label 'Toyota GR Corolla H2'; cut into a cylinder with a blue hydrogen jet. Slow motion on the spark and the push. Last frame: the car with tag No. 045.",
+  "artDirector": "Hydrogen in pale blue, fire in the usual orange, the exhaust as white vapour. The tank in the back glows frosty blue in the liquid-hydrogen act.",
+  "copywriter": "Hook: 'Toyota races a Corolla that burns hydrogen in a normal piston engine. No battery, no fuel cell.' Title: 'Toyota races a Corolla whose engine burns hydrogen 🤯'. Close (question): 'Hydrogen engine or battery car: which would you pick?'",
+  "storyboard": [
+    "Glass Corolla, label Toyota GR Corolla H2; cut to a cylinder with a blue jet, label Burns hydrogen",
+    "The 3-cylinder bank, label 1.6 L 3-cylinder turbo; cut, injector side in focus",
+    "Blue jet into the cylinder, labels Hydrogen injector and Straight into the cylinder",
+    "Slow motion: spark, fire, piston pushed down",
+    "Exhaust valve opens, white vapour streams out, labels No carbon and Water vapour",
+    "Frosty tank, readout -253 °C, HUD line to the engine; cut to the whole car",
+    "Car from the other side, paper tag No. 045"
+  ],
+  "producer": "Reuses Car, Engine, the new EngineBank (3 inline), Stream, HudLine, Readout. Local glass tank. Render cost similar to a single-engine episode.",
+  "intern": "It is a race and test car, so the narration says 'races' and makes no claim about a road car. The -253 degrees is hydrogen's boiling point, the reason it must be that cold."
+}

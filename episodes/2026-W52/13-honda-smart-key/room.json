@@ -1,0 +1,17 @@
+{
+  "strategist": "Motorcycle theft is a daily worry in Indonesia, and Vario 160 and PCX 160 owners carry this key without knowing why it protects them. Trust in keyless keys is a natural argument for comments.",
+  "creativeDirector": "Frame 1: the realistic scooter as glass, label 'Honda Vario 160', engine dark; cut to the engine computer, label 'Engine refuses'. Slow motion as the code matches and the computer turns green. Last frame: scooter running, tag No. 049.",
+  "artDirector": "The key's gold chip glows; radio rings travel from the scooter to the key and back; the control unit glows cyan and the engine computer green when the code matches; a red key for the wrong-key act.",
+  "copywriter": "Hook: 'Without its key nearby, a Honda Vario 160 simply refuses to start.' Title: 'Honda's Vario 160 won't start without a secret code from its key 👀'. Close (question): 'Smart key or old metal key: which do you trust more?'",
+  "storyboard": [
+    "Glass scooter, engine dark, label Honda Vario 160; cut to the engine computer, label Engine refuses",
+    "The key fob close, label Smart Key; cut as its chip lights, label Secret ID code",
+    "Radio ring from the control unit to the key and back, labels Smart Control Unit and The key answers",
+    "Slow motion: code matches, HUD line to the engine computer which turns green, engine starts",
+    "A red wrong key, ring goes out, no answer, label Engine stays dead",
+    "Wide: scooter flashes, sound rings spread, labels Answer Back and Not GPS",
+    "Scooter running from the other side, paper tag No. 049"
+  ],
+  "producer": "Reuses GlbModel scooter, Engine, HudLine, ringPath. Local key fob and two control boxes; two flashing point lights only in scene 6.",
+  "intern": "Test episode for car-safety-tech (anti-theft counts as safety tech). Kept to the manual's wording: shared ID between key, control unit and engine computer."
+}

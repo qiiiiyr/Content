@@ -1464,3 +1464,90 @@ export const Car = ({position = [0, 0, 0], rotation = [0, 0, 0], wheel = 0, xray
 		</group>
 	);
 };
+
+// ---- look upgrade (W52): multi-cylinder engines ---------------------------------------------------------------------
+/** One cylinder that is switched off: valves shut, no fire, dark cold gas. */
+const offState = (crank: number): EngineState => ({crank, gas: '#3a4150', gasGlow: 0});
+
+/**
+ * A row of cut-away cylinders on one crank (along z), or two rows in a V (`vee` = angle between the banks in degrees).
+ * `crank` = crank angle in degrees, `sec` = seconds (for the gas flow). Cylinder i fires `offsets[i]` degrees after the
+ * first (default: evenly spread over 720). `active[i] = false` shuts a cylinder (valves closed, no fire), for cylinder
+ * deactivation. Cylinders run along z: in a V, bank A (even i) leans to -x, bank B (odd i) to +x. Parts per cylinder
+ * as in <Engine>; `focus` works the same. Length along z is about n / (vee ? 2 : 1) x spacing x scale.
+ */
+export const EngineBank = ({n = 4, vee = 0, crank, sec, active, offsets, spacing = 2.8, scale = 0.6, focus, position = [0, 0, 0], valves = true}: {n?: number; vee?: number; crank: number; sec: number; active?: boolean[]; offsets?: number[]; spacing?: number; scale?: number; focus?: string[]; position?: V3; valves?: boolean}) => {
+	const per = vee ? Math.ceil(n / 2) : n;
+	return (
+		<group position={position}>
+			{Array.from({length: n}, (_, i) => {
+				const row = vee ? Math.floor(i / 2) : i;
+				const z = (row - (per - 1) / 2) * spacing * scale;
+				const lean = vee ? ((i % 2 ? -1 : 1) * vee * Math.PI) / 360 : 0;
+				const deg = crank + (offsets?.[i] ?? (i * 720) / n);
+				const s = active?.[i] === false ? offState(deg) : cycleState(deg, sec);
+				return (
+					<group key={i} position={[0, 1.2 * scale, z]} rotation={[0, 0, lean]}>
+						<group position={[0, -1.2 * scale, 0]}>
+							<Engine s={s} scale={scale} valves={valves} focus={focus} />
+						</group>
+					</group>
+				);
+			})}
+		</group>
+	);
+};
+
+/** A generic sport motorcycle with a full fairing (no maker's styling or logo), front toward +x, wheels on the floor,
+ * about 8 long and 4.6 tall. Pass the engine as children: it sits low in the middle (an <Engine scale={0.3}> fits).
+ * With xray the fairing is tinted glass so the engine shows. wheel: wheel turn in radians. Body tagged 'bike'. */
+export const Motorcycle = ({position = [0, 0, 0], rotation = [0, 0, 0], wheel = 0, xray = false, color = '#1f5e3a', children}: {position?: V3; rotation?: V3; wheel?: number; xray?: boolean; color?: string; children?: ReactNode}) => {
+	const fairing = useMemo(() => new RoundedBoxGeometry(3.4, 1.9, 1.3, 4, 0.5), []);
+	const tank = useMemo(() => new RoundedBoxGeometry(2.0, 0.9, 1.2, 4, 0.4), []);
+	const tail = useMemo(() => new RoundedBoxGeometry(2.4, 0.6, 0.9, 4, 0.25), []);
+	const paint = {color, metalness: 0.4, roughness: 0.3, clearcoat: 1, clearcoatRoughness: 0.15};
+	const skin = xray ? <meshPhysicalMaterial color={color} transparent opacity={0.3} roughness={0.15} clearcoat={1} depthWrite={false} /> : <meshPhysicalMaterial {...paint} />;
+	return (
+		<group position={position} rotation={rotation}>
+			<Wheel r={1.2} angle={-wheel} position={[2.9, 1.2, 0]} />
+			<Wheel r={1.2} angle={-wheel} position={[-2.8, 1.2, 0]} />
+			<group userData={{part: 'bike'}}>
+				{/* fork, swingarm, frame spar */}
+				<Rod from={[2.9, 1.2, 0.35]} to={[2.2, 3.9, 0.35]} r={0.1} material={mat.brass} />
+				<Rod from={[2.9, 1.2, -0.35]} to={[2.2, 3.9, -0.35]} r={0.1} material={mat.brass} />
+				<Rod from={[-2.8, 1.2, 0.3]} to={[-0.3, 1.9, 0.3]} r={0.12} material={mat.dark} />
+				<Rod from={[-2.8, 1.2, -0.3]} to={[-0.3, 1.9, -0.3]} r={0.12} material={mat.dark} />
+				<Rod from={[2.1, 3.7, 0]} to={[-0.6, 2.4, 0]} r={0.16} material={mat.steel} />
+				<mesh geometry={fairing} position={[1.6, 2.9, 0]} rotation={[0, 0, -0.35]} castShadow={!xray}>
+					{skin}
+				</mesh>
+				<mesh geometry={tank} position={[0.3, 3.6, 0]} castShadow={!xray}>
+					{skin}
+				</mesh>
+				<mesh geometry={tail} position={[-1.9, 3.5, 0]} rotation={[0, 0, 0.18]} castShadow={!xray}>
+					{skin}
+				</mesh>
+				<mesh position={[-1.0, 3.75, 0]} castShadow>
+					<boxGeometry args={[1.3, 0.25, 0.8]} />
+					<meshStandardMaterial color="#1f2124" roughness={0.7} />
+				</mesh>
+				<mesh position={[2.55, 3.6, 0]} rotation={[0, 0, -0.9]}>
+					<boxGeometry args={[0.9, 0.05, 1.0]} />
+					<meshPhysicalMaterial color="#d6ecf0" transparent opacity={0.35} roughness={0.05} depthWrite={false} />
+				</mesh>
+				<mesh position={[3.05, 2.85, 0]}>
+					<boxGeometry args={[0.12, 0.25, 0.7]} />
+					<meshStandardMaterial color="#fff6dc" emissive="#fff1c4" emissiveIntensity={1.2} />
+				</mesh>
+				<mesh position={[-3.1, 3.65, 0]}>
+					<boxGeometry args={[0.1, 0.18, 0.5]} />
+					<meshStandardMaterial color="#c0392b" emissive="#ff3b30" emissiveIntensity={1.5} />
+				</mesh>
+			</group>
+			{/* the engine sits low in the middle, under the tank */}
+			<group position={[0.2, 0.75, 0]} scale={0.3}>
+				{children}
+			</group>
+		</group>
+	);
+};

@@ -1,0 +1,17 @@
+{
+  "strategist": "Viewers can test the trick on themselves (close one eye, then the other), which makes the mechanism stick. It turns a radar-like gadget into something human, and the close is a dare to tag a friend.",
+  "creativeDirector": "Frame 1: our car behind another, label 'Subaru EyeSight'; cut to the two glowing cameras with sight lines. Slow motion as the car ahead closes in and the two pictures drift apart. Last frame: both cars, tag No. 046.",
+  "artDirector": "The cameras glow cyan with two HUD sight lines to the car ahead. Two small camera pictures on screen show the red car shifting; they sit above the caption band.",
+  "copywriter": "Hook: 'Subaru's EyeSight judges distance the way you do: with two eyes.' Title: 'Subaru's EyeSight sees in 3D with two eyes, like you 👀'. Close (send): 'Send this to someone who says they don't need driver assists.'",
+  "storyboard": [
+    "Two cars on the road, label Subaru EyeSight; cut to the two cameras, sight lines, label Two eyes",
+    "Cameras close, label Behind the windscreen; top view with a gap arrow, label ≈ 30 cm",
+    "Far car then near car, the two pictures show a small then a big jump",
+    "Top view as the gap closes, the pictures drift, label Measures the shift",
+    "Slow motion: gap closes, distance line, pictures drift apart",
+    "Brake lights, labels Warning! and Brakes by itself; cut wide",
+    "Both cars from the other side, paper tag No. 046"
+  ],
+  "producer": "Reuses Car twice, HudLine, TimeTag. Local camera bar; the two pictures are a light HTML overlay, no 3D cost.",
+  "intern": "Test episode for car-safety-tech. Facts from Subaru's own releases (stereo cameras, distance from the difference between images, warning and braking); the 30 cm is 'about a foot' in the sources."
+}

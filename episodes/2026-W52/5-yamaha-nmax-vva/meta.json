@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Yamaha's NMAX swaps to a wilder camshaft at 6,000 rpm 👀 #shorts",
+    "id": "Yamaha NMAX ganti 'karakter' mesin di 6.000 rpm 👀 #shorts"
+  },
+  "description": {
+    "en": "Yamaha's NMAX has VVA (Variable Valve Actuation): two intake cam lobes. Below about 6,000 rpm the gentle lobe works the intake valves; above it the engine switches to the tall lobe so they open wider. The VVA light shows it.",
+    "id": "Yamaha NMAX punya VVA (Variable Valve Actuation): dua bubungan klep isap. Di bawah sekitar 6.000 rpm pakai bubungan landai; di atasnya pindah ke bubungan tinggi supaya klep membuka lebih lebar. Lampu VVA jadi tandanya."
+  },
+  "hashtags": [
+    "yamahanmax",
+    "vva",
+    "nmax",
+    "matic",
+    "engineering"
+  ],
+  "sources": [
+    "https://cdn2.yamaha-motor.eu/prod/product-assets/2018/GPD155/Factsheets/2018-GPD155_en.pdf",
+    "https://global.yamaha-motor.com/jp/news/2025/0220/nmax.html",
+    "https://otomotifnet.gridoto.com/read/232769226/vva-yamaha-nmax-dan-r15-v3-beda-ini-penjelasan-dari-bengkel-resmi"
+  ],
+  "scenes": [
+    {
+      "en": "Yamaha's *NMAX* changes its engine's character at *6,000 rpm*. Here's the switch.",
+      "id": "*NMAX* dari Yamaha ganti karakter mesin di *6.000 rpm*. Ini saklarnya."
+    },
+    {
+      "en": "Its camshaft has *two lobes* for the intake valves: a *gentle* one and a *tall* one.",
+      "id": "Noken as-nya punya *dua bubungan* buat klep isap: yang *landai* dan yang *tinggi*."
+    },
+    {
+      "en": "At low revs, the rocker follows the gentle lobe. The valves open a little: good *pull* and low fuel use.",
+      "id": "Di putaran rendah, pelatuk ngikut bubungan landai. Klep buka sedikit: tarikan *enteng* dan irit."
+    },
+    {
+      "en": "At about 6,000 rpm, the engine switches the rocker over to the *tall lobe*.",
+      "id": "Di sekitar 6.000 rpm, mesin memindahkan pelatuk ke *bubungan tinggi*."
+    },
+    {
+      "en": "Now the intake valves open *wider*. More air rushes in, and the engine keeps pulling at high revs.",
+      "id": "Sekarang klep isap membuka *lebih lebar*. Udara lebih banyak masuk, tenaga tetap ngisi di putaran atas."
+    },
+    {
+      "en": "The exhaust side never changes. And the *VVA light* on the dash tells you it switched.",
+      "id": "Sisi klep buang nggak berubah. *Lampu VVA* di panel jadi tanda kalau sudah pindah."
+    },
+    {
+      "en": "Have you ever caught the VVA light on? *Yes or no*?",
+      "id": "Kamu pernah lihat lampu VVA nyala? *Iya atau nggak*?"
+    }
+  ]
+}
