@@ -58,7 +58,8 @@ test('YouTube client secrets: common paste mistakes are repaired', () => {
 	assert.ok(isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 400: {"error":{"type":"OAuthException","code":613}}')); // rate limit
 	assert.ok(!isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 400: {"error":{"type":"OAuthException","code":2207026}}')); // video format
 	assert.ok(isAuthError('PUT https://www.googleapis.com/upload/youtube/v3/videos -> 503: backendError')); // server hiccup: stay queued
-	assert.ok(isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 500: {"error":{"type":"OAuthException","code":2}}')); // Meta: retry later
+	assert.ok(isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 400: {"error":{"type":"OAuthException","code":2,"is_transient":true}}')); // Meta: retry later
+	assert.ok(!isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 400: {"error":{"type":"OAuthException","code":1,"is_transient":false}}')); // unknown error: skip, never block the queue
 	assert.ok(isAuthError('Instagram processing timed out after 10 minutes'));
 	assert.ok(!isAuthError('GET https://graph.facebook.com/v23.0/1 -> 400: {"error":{"code":100}}')); // wrong parameter: the request's fault
 	assert.ok(isAuthError('POST https://graph.facebook.com/v23.0/1/media -> network error: fetch failed (other side closed)')); // retried tomorrow
