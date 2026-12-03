@@ -97,8 +97,14 @@ write is for `N`. Posting goes oldest first, so batches simply queue up behind e
   with fixed seconds: scene length follows the narration. Show cause and effect (what moves, what burns, what flows), keep
   the subject in the upper two thirds (captions sit at y=1130-1390 of 1920, platform UI below) and keep the framing
   portrait (about 0.32 x distance wide at the subject). Show the vehicle, not only the part: open on or cut to the whole
-  bike or car with the part glowing inside it, then go in. For scooters use the realistic generated model:
-  `<GlbModel url="models/scooter.glb" height={5.5} />`, or `opacity={0.22}` as glass with the animated
+  bike or car with the part glowing inside it, then go in. **The vehicle must look like the named product**: a viewer who
+  owns a Vario must recognise its shape. Each named product gets its own generated model, made once and reused:
+  `python3 scripts/gen3d.py <product-slug> "<the product's shape and colours in plain words, e.g. a sporty automatic
+  scooter with sharp angular body panels, split LED headlight, black and red, no logos>"` -> `public/models/<product-slug>.glb`
+  (look at its reference PNG before using it; the free tier makes about one a day, so do the batch's most-shown product
+  first). `models/scooter.glb` is a generic retro scooter: use it only where the episode names no product, or for a
+  retro scooter like the Scoopy. If a product has no matching model yet, never label a different-looking vehicle with
+  its name: open on the part close-up instead. Use a model as `<GlbModel url="models/<slug>.glb" height={5.5} />`, or `opacity={0.22}` as glass with the animated
   `<group position={[0, 1.5, -1.2]} scale={0.3}><Engine .../></group>` as its children (a first guess for the engine's place: tune it with one
   `remotion still`). For cars use `<Car xray>`. More generated models go in `public/models/` with
   `python3 scripts/gen3d.py <name> "<what it is>"` (needs the `HF_TOKEN` variable; about one a day), and are used the same way.
