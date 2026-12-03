@@ -26,7 +26,8 @@ export const missingSecrets = (platforms: Platform[], lang: Lang, vars: Record<s
  * resets the next day. */
 // Meta labels almost every error OAuthException, so go by its code: token (190, 102), permission (10, 200-299) and
 // rate limit (4, 17, 32, 613) are setup or temporary problems, as is a network failure; anything else is the video's fault.
-export const isAuthError = (msg: string): boolean => /oauth2\.googleapis\.com\/token|"code":\s*(190|102|10|4|17|32|613|2\d\d)\b|missing secret|network error|fetch failed|rupload\.facebook\.com.*ProcessingFailedError|quotaExceeded|rateLimitExceeded/.test(msg);
+// Server errors (5xx), Meta's "temporary, retry later" codes 1 and 2, and slow processing are temporary too.
+export const isAuthError = (msg: string): boolean => /oauth2\.googleapis\.com\/token|"code":\s*(190|102|10|1|2|4|17|32|613|2\d\d)\b|-> 5\d\d:|processing timed out|missing secret|network error|fetch failed|rupload\.facebook\.com.*ProcessingFailedError|quotaExceeded|rateLimitExceeded/.test(msg);
 
 /** When each platform posts, per language, as UTC "HH:MM": Instagram twice a day, YouTube once. */
 export const SLOTS: Record<Lang, Record<Platform, string[]>> = {

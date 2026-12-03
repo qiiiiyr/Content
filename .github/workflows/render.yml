@@ -20,6 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       ids: ${{ steps.ids.outputs.ids }}
+      extra: ${{ steps.ids.outputs.extra }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,7 +31,14 @@ jobs:
         run: |
           changed=$(git diff --name-only "origin/$BASE_REF...HEAD")
           ids=$(echo "$changed" | grep '^episodes/' | cut -d/ -f2,3 | sort -u | while read -r id; do if [ -f "episodes/$id/meta.json" ]; then echo "$id"; fi; done)
-          if echo "$changed" | grep -q '^src/'; then ids=$(printf '%s\n%s\n' "$ids" "$(ls -d episodes/*/*/ | sed 's#^episodes/##; s#/$##' | tail -1)"); fi
+          extra=""
+          if echo "$changed" | grep -q '^src/'; then
+            newest=$(ls -d episodes/*/*/ | sed 's#^episodes/##; s#/$##' | sort -V | tail -1)
+            echo "$ids" | grep -qxF "$newest" || extra="$newest"
+            ids=$(printf '%s\n%s\n' "$ids" "$newest")
+          fi
+          # an episode rendered only to show a look change: preview it, never replace its reviewed video in `videos`
+          echo "extra=$extra" >> "$GITHUB_OUTPUT"
           echo "ids=$(echo "$ids" | grep . | sort -u | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
   test:
     if: github.event.pull_request.head.repo.full_name == github.repository
@@ -61,9 +69,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          ID: ${{ matrix.id }}
+          EXTRA: ${{ needs.plan.outputs.extra }}
         run: |
-          gh release view videos -R "$REPO" >/dev/null 2>&1 || gh release create videos -R "$REPO" --title "Rendered episodes" --notes "Renders from the weekly preview workflow. The daily post downloads its video from here." || true
-          gh release upload videos out/*.mp4 -R "$REPO" --clobber
+          if [ "$ID" != "$EXTRA" ]; then
+            gh release view videos -R "$REPO" >/dev/null 2>&1 || gh release create videos -R "$REPO" --title "Rendered episodes" --notes "Renders from the weekly preview workflow. The daily post downloads its video from here." || true
+            gh release upload videos out/*.mp4 -R "$REPO" --clobber
+          fi
           # A small copy (480 px, a few MB) for watching inside the dashboard review.
           mkdir -p out/small && for f in out/*.mp4; do ffmpeg -v error -y -i "$f" -vf scale=480:-2 -c:v libx264 -crf 30 -preset veryfast -c:a aac -b:a 64k -movflags +faststart "out/small/$(basename "$f")"; done
           gh release view previews -R "$REPO" >/dev/null 2>&1 || gh release create previews -R "$REPO" --title "Review previews" --notes "Small copies of the renders, shown in the dashboard review." || true

@@ -4,3 +4,4 @@ public/tts/
 .env
 __pycache__/
 graphify-out/
+office/rooms.json

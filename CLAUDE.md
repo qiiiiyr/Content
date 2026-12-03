@@ -83,7 +83,7 @@ write is for `N`. Posting goes oldest first, so batches simply queue up behind e
 
 - **Facts:** check every claim with web search; cite at least 2 sources, prefer primary ones (standards bodies,
   manufacturers, universities) over blogs. If unsure, leave the claim out. A wrong fact is worse than a weak video.
-- **Narration:** 6-8 scenes, 90-150 English words in total (`npm run check` enforces the range), and under 58 seconds
+- **Narration:** 6-8 scenes, 90-150 English words in total (`npm run check` rejects over 150), and under 58 seconds
   spoken in both languages: Indonesian runs about 20% longer, so write it tighter (our 56 s video was watched least: 35%). Scene 1 is a hook
   that works in under 2 seconds: a surprising fact or question, never "In this video". Last scene ends with a short
   follow line. Indonesian must sound natural and casual (use "kamu"), not a literal translation; keep tech terms

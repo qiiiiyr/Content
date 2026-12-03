@@ -3,7 +3,7 @@ import {existsSync, readFileSync} from 'node:fs';
 import {LANGS, listEpisodes, readJson, readMeta} from './lib.ts';
 import type {Meta} from '../src/types.ts';
 
-const WORDS = {en: [80, 160], id: [70, 160]}; // narration length that lands around 35-60 s
+const WORDS = {en: [80, 150], id: [70, 160]}; // narration length that lands around 35-58 s (CLAUDE.md: aim for 90-150 English words)
 
 /** The writers' room notes (CLAUDE.md step 6): every role has its say, the storyboard has one line per scene. */
 export const ROOM_ROLES = ['strategist', 'creativeDirector', 'artDirector', 'copywriter', 'storyboard', 'producer', 'intern'] as const;
