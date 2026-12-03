@@ -15,7 +15,7 @@ const TY = 3.2;
 const TURB: V3 = [-1.5, TY, 0];
 const TL: V3 = [-1.5, TY + 1.4, 0]; // aim above the turbo so it sits below the readout
 const WHOLE: V3 = [14.4, 6.2, 19.2];
-const ENGINE_AT: V3 = [-3.1, 2.2, 0];
+const ENGINE_AT: V3 = [-1.5, 5.4, 0];
 
 /** The guide vane ring around the turbine: `open` 0 = vanes nearly closed (lying around the ring), 1 = open (pointing
  * at the centre). `heat` reddens them. Part: vanes. */
@@ -56,12 +56,12 @@ const Jets = ({open, t}: {open: number; t: number}) => (
 	</>
 );
 
+/** No model of the 911 Turbo yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show the VTG turbo. */
 const P911 = ({sec}: {sec: number}) => (
-	<Car xray wheel={sec * 3} color="#c9ccd1">
-		<group position={[-17.2, 0, 0]}>
-			<Engine s={cycleState(sec * 900, sec)} valves={false} />
-		</group>
-	</Car>
+	<>
+		<Turbo spin={sec * 30} heat={0.6} position={[0, TY, 0]} />
+		<Vanes open={0.5} />
+	</>
 );
 
 const Hook = ({lang}: SceneProps) => {
@@ -83,7 +83,7 @@ const Hook = ({lang}: SceneProps) => {
 					</>
 				)}
 			</Stage>
-			<Callout cam={cam} at={ENGINE_AT} label="Porsche 911 Turbo · 2006" from={0.04} to={0.45} />
+			<Callout cam={cam} at={ENGINE_AT} label="Porsche 911 Turbo" from={0.04} to={0.45} side="right" />
 			<Callout cam={cam} at={[TURB[0], TY + 2.2, 0]} label={lang === 'id' ? 'Turbo berubah bentuk' : 'A shape-shifting turbo'} from={0.55} to={0.98} />
 		</>
 	);

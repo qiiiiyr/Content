@@ -11,7 +11,7 @@ type V3 = [number, number, number];
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 3.4);
 const WHOLE: V3 = [14.4, 6.2, 19.2];
-const ENGINE_AT: V3 = [3.1, 2.2, 0];
+const ENGINE_AT: V3 = [0, 3.2, 1.3];
 const V6 = {n: 6, vee: 120, scale: 0.55, spacing: 2.8} as const;
 const TURBOS: V3[] = [[0, 2.6, 1.3], [0, 2.6, -1.3]];
 
@@ -32,10 +32,12 @@ const pipes = (g: number) => [
 	<HudLine key="b" path={[[1.4, 2.2, -1.3], [0.8, 2.5, -1.3], [0.3, 2.6, -1.3]]} grow={g} arrow r={0.05} />,
 ];
 
+/** No model of the 296 GTB yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show its V6 with the turbos in the V. */
 const F296 = ({sec}: {sec: number}) => (
-	<Car xray wheel={sec * 3} color="#b3121f">
-		<EngineBank {...V6} crank={sec * 900} sec={sec} valves={false} scale={1} />
-	</Car>
+	<>
+		<EngineBank {...V6} crank={sec * 900} sec={sec} />
+		<Pair spin={1} t={sec} />
+	</>
 );
 
 const Hook = ({lang}: SceneProps) => {

@@ -80,7 +80,7 @@ const Hook = ({lang}: SceneProps) => {
 			<Stage cam={cam}>
 				<Road gap={14} sec={sec} rays={p > 0.48 ? 1 : 0} focus={p > 0.48 ? ['cameras'] : undefined} />
 			</Stage>
-			<Callout cam={cam} at={[0, 4.4, 0]} label="Subaru EyeSight" from={0.04} to={0.45} />
+			<Callout cam={cam} at={[1.7, 3.9, 0]} label="Subaru EyeSight" from={0.04} to={0.45} side="right" />
 			<Callout cam={cam} at={[1.85, 3.9, 0.45]} label={lang === 'id' ? 'Dua mata' : 'Two eyes'} from={0.55} to={0.98} />
 		</>
 	);

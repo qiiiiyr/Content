@@ -1,17 +1,17 @@
 {
   "strategist": "The Innova is Indonesia's family car and buyers argue hybrid vs petrol. A counter-intuitive reason the hybrid is efficient is useful to someone deciding, hence the send line.",
-  "creativeDirector": "Frame 1: the glass MPV, label 'Toyota Innova Zenix Hybrid'; cut to the cylinder with the intake valve still open as the piston rises. Slow motion on the full-length power stroke. Last frame: car with tag No. 048.",
+  "creativeDirector": "Frame 1: the engine and electric motor, label 'Toyota Innova Zenix Hybrid'; cut to the cylinder with the intake valve still open as the piston rises. Slow motion on the full-length power stroke. Last frame: car with tag No. 048. No generated model of this product yet, so per CLAUDE.md no generic vehicle carries its name: the product is named on the engine and electric motor.",
   "artDirector": "The intake valve glows while it stays open late; a HUD arrow shows mix pushed back out. The piston glows on the power stroke; copper windings glow for the motor.",
   "copywriter": "Hook: 'The Innova Zenix Hybrid's engine throws away compression on purpose. That's how it saves fuel.' Title: 'Toyota's Innova Zenix Hybrid wastes compression on purpose 🤯'. Close (send): 'Send this to someone choosing between the Zenix hybrid and the petrol one.'",
   "storyboard": [
-    "Glass MPV, label Toyota Innova Zenix Hybrid; cut to the open intake valve as the piston rises, label Wasted on purpose",
+    "The engine and electric motor, label Toyota Innova Zenix Hybrid; cut to the open intake valve as the piston rises, label Wasted on purpose",
     "Piston rising (focus piston), label Atkinson cycle; cut to the intake valve, label Intake closes late",
     "HUD arrow out of the intake, label Some pushed back out; cut, label Shorter squeeze",
     "Slow motion: fire pushes the piston the whole way down, label Full-length power stroke",
     "Engine running, efficiency readout counts to 41%",
-    "Electric motor glowing beside the engine, power beads, label Electric motor helps; cut to the car, label 186 PS",
-    "Car from the other side, paper tag No. 048"
+    "Electric motor glowing beside the engine, power beads, label Electric motor helps; cut wide to the engine and electric motor, label 186 PS",
+    "The engine and electric motor from the other side, paper tag No. 048"
   ],
-  "producer": "Reuses Car, Engine (with a late-closing intake state), HudLine, Stream, Readout. Local electric motor drum. Cheap.",
+  "producer": "Reuses Car, Engine (with a late-closing intake state), HudLine, Stream, Readout. Local electric motor drum. Cheap. The generic Car/Motorcycle no longer carries the product name (CLAUDE.md).",
   "intern": "Indonesian product with Indonesian sources (Auto2000 is Toyota's own dealer network). 41% and 186 PS are Toyota's figures as reported; the Atkinson mechanism is standard engineering."
 }

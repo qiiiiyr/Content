@@ -14,7 +14,7 @@ const TY = 3.2;
 const FIRST: V3[] = [[-2.5, TY, 1.6], [2.5, TY, 1.6]];
 const SECOND: V3[] = [[-2.5, TY, -1.6], [2.5, TY, -1.6]];
 const WHOLE: V3 = [14.4, 6.2, 19.2];
-const ENGINE_AT: V3 = [3.1, 2.2, 0];
+const ENGINE_AT: V3 = [2.5, 4.6, 1.6];
 
 /** The four turbos: `a` / `b` = spin speed 0..1 of the first and second pair, t = seconds. */
 const Rack = ({a, b, t}: {a: number; b: number; t: number}) => (
@@ -24,11 +24,8 @@ const Rack = ({a, b, t}: {a: number; b: number; t: number}) => (
 	</>
 );
 
-const Chiron = ({sec}: {sec: number}) => (
-	<Car xray wheel={sec * 3} color="#1d3557">
-		<EngineBank n={4} vee={60} crank={sec * 900} sec={sec} valves={false} scale={1} spacing={2.6} />
-	</Car>
-);
+/** No model of the Chiron yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show its four turbochargers. */
+const Chiron = ({sec}: {sec: number}) => <Rack a={1} b={(sec * 0.4) % 2 > 1 ? 1 : 0.2} t={sec} />;
 
 const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();

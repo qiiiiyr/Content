@@ -11,7 +11,7 @@ type V3 = [number, number, number];
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 2.3);
 const WHOLE: V3 = [14.4, 6.2, 19.2];
-const ENGINE_AT: V3 = [3.1, 2.2, 0];
+const ENGINE_AT: V3 = [1.6, 3.6, 0];
 const TANK: V3 = [-2.8, 2.2, 0];
 const H2 = '#7fc8ff';
 
@@ -34,11 +34,10 @@ const Tank = ({focus, frost = 0}: {focus?: string[]; frost?: number}) => {
 	);
 };
 
+/** No model of the GR Corolla H2 yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show its three-cylinder engine and hydrogen tank. */
 const Corolla = ({sec}: {sec: number}) => (
 	<>
-		<Car xray wheel={sec * 3} color="#e8e8ea">
-			<EngineBank n={3} crank={sec * 900} sec={sec} valves={false} scale={0.8} spacing={2.6} />
-		</Car>
+		<EngineBank n={3} crank={sec * 900} sec={sec} scale={0.6} spacing={2.6} position={[1.6, 0, 0]} />
 		<Tank />
 	</>
 );

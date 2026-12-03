@@ -85,8 +85,8 @@ const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();
 	const bag = interpolate(p, [0.55, 0.7], [0, 1], clamp);
 	const cam = pb([
-		{t: 0, pos: WHOLE, look: [1, 2.6, 0]},
-		{t: 0.45, pos: [14.4, 6.4, 16], look: [1, 2.6, 0]},
+		{t: 0, pos: [8, 5.6, 6.5], look: [3.2, 2.8, 0]},
+		{t: 0.45, pos: [7.4, 5.4, 6], look: [3.2, 2.8, 0]},
 		{t: 0.48, pos: [6.5, 6.5, 6.5], look: SCREEN, cut: true},
 		{t: 1, pos: [6, 6.2, 6], look: SCREEN},
 	]);
@@ -98,8 +98,8 @@ const Hook = ({lang}: SceneProps) => {
 				</V40>
 				{p > 0.48 && <Walker fall={bag * 0.6} />}
 			</Stage>
-			<Callout cam={cam} at={[0, 4, 0]} label="Volvo V40" from={0.04} to={0.45} />
-			<Callout cam={cam} at={[SCREEN[0], SCREEN[1] + 0.7, 1]} label={lang === 'id' ? 'Airbag untuk pejalan kaki' : 'Airbag for pedestrians'} from={0.62} to={0.98} />
+			<Callout cam={cam} at={[3.4, 2.95, 0.8]} label="Volvo V40" from={0.04} to={0.45} side="left" />
+			<Callout cam={cam} at={[SCREEN[0], SCREEN[1] + 0.7, 1]} label={lang === 'id' ? 'Untuk pejalan kaki' : 'For pedestrians'} from={0.62} to={0.98} />
 		</>
 	);
 };

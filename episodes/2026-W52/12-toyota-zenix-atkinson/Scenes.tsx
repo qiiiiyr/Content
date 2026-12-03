@@ -12,7 +12,7 @@ type V3 = [number, number, number];
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 2.3);
 const WHOLE: V3 = [14.4, 6.2, 19.2];
-const ENGINE_AT: V3 = [3.1, 2.2, 0];
+const ENGINE_AT: V3 = [0, 5.4, 0];
 const MOTOR: V3 = [3.6, 3.2, 0];
 
 /** Atkinson state: like the normal cycle, but the intake stays open until 250 degrees. */
@@ -44,10 +44,12 @@ const Motor = ({power, spin, focus}: {power: number; spin: number; focus?: strin
 	);
 };
 
+/** No model of the Innova Zenix yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show its engine and electric motor. */
 const Zenix = ({sec}: {sec: number}) => (
-	<Car xray wheel={sec * 3} color="#e8e8ea">
-		<Engine s={atkinson(sec * 900, sec)} valves={false} />
-	</Car>
+	<>
+		<Engine s={atkinson(sec * 900, sec)} />
+		<Motor power={0.6} spin={sec * 4} />
+	</>
 );
 
 const Hook = ({lang}: SceneProps) => {
@@ -61,7 +63,7 @@ const Hook = ({lang}: SceneProps) => {
 	return (
 		<>
 			<Stage cam={cam}>{p < 0.48 ? <Zenix sec={sec} /> : <Engine s={atkinson(200 + (p - 0.48) * 80, sec)} focus={['intake']} explode={interpolate(p, [0.48, 0.6], [0.4, 0], clamp)} />}</Stage>
-			<Callout cam={cam} at={ENGINE_AT} label="Toyota Innova Zenix Hybrid" from={0.04} to={0.45} />
+			<Callout cam={cam} at={ENGINE_AT} label="Innova Zenix" from={0.04} to={0.45} side="right" />
 			<Callout cam={cam} at={[-0.45, 5, 0]} label={lang === 'id' ? 'Sengaja dibuang' : 'Wasted on purpose'} from={0.55} to={0.98} />
 		</>
 	);

@@ -11,17 +11,14 @@ type V3 = [number, number, number];
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 2.9);
 const WHOLE: V3 = [14.4, 6.2, 19.2];
-const ENGINE_AT: V3 = [3.1, 2.2, 0];
+const ENGINE_AT: V3 = [0, 3.6, 0];
 const V8 = {n: 8, vee: 90, scale: 0.55, spacing: 2.8} as const;
 const ALL = Array(8).fill(true);
 const HALF = [true, false, false, true, true, false, false, true];
 const ONE = (i: number) => Array.from({length: 8}, (_, k) => k === i % 8);
 
-const Truck = ({sec, active = ALL}: {sec: number; active?: boolean[]}) => (
-	<Car xray wheel={sec * 3} color="#6b1d1d">
-		<EngineBank {...V8} crank={sec * 900} sec={sec} active={active} valves={false} scale={0.9} />
-	</Car>
-);
+/** No model of the Silverado yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show its V8. */
+const Truck = ({sec, active = ALL}: {sec: number; active?: boolean[]}) => <EngineBank {...V8} crank={sec * 900} sec={sec} active={active} />;
 
 const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();
@@ -34,7 +31,7 @@ const Hook = ({lang}: SceneProps) => {
 	return (
 		<>
 			<Stage cam={cam}>{p < 0.48 ? <Truck sec={sec} /> : <EngineBank {...V8} crank={sec * 500} sec={sec} active={ONE(2)} />}</Stage>
-			<Callout cam={cam} at={ENGINE_AT} label="Chevrolet Silverado V8" from={0.04} to={0.45} />
+			<Callout cam={cam} at={ENGINE_AT} label="Chevy Silverado" from={0.04} to={0.45} side="right" />
 			<Callout cam={cam} at={[1.2, 4.2, -0.8]} label={lang === 'id' ? 'Cuma 1 silinder' : 'Just 1 cylinder'} from={0.55} to={0.98} />
 		</>
 	);

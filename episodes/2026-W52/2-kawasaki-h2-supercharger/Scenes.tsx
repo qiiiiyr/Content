@@ -13,7 +13,7 @@ const pb = (keys: CamKey[]) => pullBack(keys, 2.3);
 const Y = 3.2;
 const IMP: V3 = [1.4, Y, 0];
 const WHOLE: V3 = [10.1, 4.9, 15.6];
-const ENGINE_AT: V3 = [0.2, 1.9, 0];
+const ENGINE_AT: V3 = [1.4, 4.6, 0];
 
 /** The supercharger: an aluminium impeller (12 curved blades on a cone) in a glass scroll. Parts: impeller, scroll. */
 const Impeller = ({spin, focus, glow = 0}: {spin: number; focus?: string[]; glow?: number}) => {
@@ -67,10 +67,14 @@ const Drive = ({a, focus}: {a: number; focus?: string[]}) => {
 	);
 };
 
+/** No model of the Ninja H2 yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show the engine with its supercharger. */
 const Bike = ({sec, rpm = 900}: {sec: number; rpm?: number}) => (
-	<Motorcycle xray wheel={sec * 3}>
-		<Engine s={cycleState(sec * rpm, sec)} valves={false} />
-	</Motorcycle>
+	<>
+		<group position={[-3.4, 0, 0]} scale={0.6}>
+			<Engine s={cycleState(sec * rpm, sec)} valves={false} />
+		</group>
+		<Impeller spin={(sec * rpm) / 40} />
+	</>
 );
 
 const Hook = ({lang}: SceneProps) => {
@@ -84,7 +88,7 @@ const Hook = ({lang}: SceneProps) => {
 	return (
 		<>
 			<Stage cam={cam}>{p < 0.48 ? <Bike sec={sec} /> : <Impeller spin={sec * 30} focus={['impeller']} />}</Stage>
-			<Callout cam={cam} at={ENGINE_AT} label="Kawasaki Ninja H2" from={0.04} to={0.45} />
+			<Callout cam={cam} at={ENGINE_AT} label="Kawasaki Ninja H2" from={0.04} to={0.45} side="left" />
 			<Callout cam={cam} at={[1.4, Y + 1.1, 0]} label={lang === 'id' ? 'Udara dipaksa masuk' : 'Air, force-fed'} from={0.55} to={0.98} />
 		</>
 	);
