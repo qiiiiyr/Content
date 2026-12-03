@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {type CamKey, Engine, GlbModel, Gear, HudLine, Stage, cycleState, mat, pullBack, ringPath, useFocus, useScene} from '../../../src/stage';
+import {type CamKey, Gear, HudLine, Stage, mat, pullBack, ringPath, useFocus, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -78,15 +78,14 @@ const Battery = () => (
 	</group>
 );
 
-/** The scooter as glass with the running engine inside. */
+/** No model of the Vario yet (CLAUDE.md: never put its name on a scooter that doesn't look like it), so the wide shots
+ * show the ACG itself, large, with the engine's crank turning it. */
 const GlassScooter = ({sec, rpm = 600}: {sec: number; rpm?: number}) => (
-	<GlbModel url="models/scooter.glb" height={5.5} opacity={0.22}>
-		<group position={[0, 1.5, -1.2]} scale={0.3}>
-			<Engine s={cycleState(sec * rpm, sec)} valves={false} />
-		</group>
-	</GlbModel>
+	<group>
+		<Acg spin={(sec * rpm) / 60} open={0.5} />
+	</group>
 );
-const ENGINE_AT: V3 = [0, 2.2, -1.2];
+const ENGINE_AT: V3 = [0, Y + 1.4, 0];
 const WHOLE: V3 = [7.8, 4.4, 12];
 // close shots of a 4-wide part need more room than the default pull-back
 const pb = (keys: CamKey[]) => pullBack(keys, 2.3);
@@ -102,7 +101,7 @@ const Hook = ({lang}: SceneProps) => {
 	return (
 		<>
 			<Stage cam={cam}>{p < 0.48 ? <GlassScooter sec={sec} /> : <Acg spin={sec * 6} focus={['magnets', 'coils']} />}</Stage>
-			<Callout cam={cam} at={ENGINE_AT} label="Honda Vario" from={0.04} to={0.45} />
+			<Callout cam={cam} at={ENGINE_AT} label="Honda Vario · ACG" from={0.04} to={0.45} />
 			<Callout cam={cam} at={[1.2, Y + 1.4, 0.5]} label={lang === 'id' ? 'Tanpa dinamo starter' : 'No starter motor'} from={0.54} to={0.98} />
 		</>
 	);

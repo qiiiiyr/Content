@@ -1,17 +1,17 @@
 {
   "strategist": "The BeAT is Indonesia's most common scooter and most riders brake with the left lever only. Showing what that lever secretly does is safety advice they can use today, and it splits people on braking habits.",
-  "creativeDirector": "Frame 1: the realistic scooter as glass, label 'Honda BeAT'; cut to the lever pulling and the front disc glowing. Slow motion as the second wire clamps the front disc. Last frame: scooter with tag No. 039.",
+  "creativeDirector": "Frame 1: the whole brake system (lever, cables, rear drum, front disc) labelled 'Honda BeAT · CBS' (no BeAT model yet); cut to the lever pulling and the front disc glowing. Slow motion as the second wire clamps the front disc. Last frame: the brake system with tag No. 039.",
   "artDirector": "Act 1 the lever and the rear drum glow in turn. Act 2 the split point and the front disc glow as the HUD cables draw. Act 3 worn shoes glow, then the whole scooter.",
   "copywriter": "Hook: 'On a Honda BeAT, the left lever doesn't just brake the back. It grabs the front too.' Title: 'Honda's BeAT left brake lever also grabs the front wheel 😳'. Close (question): 'Left lever only, or both levers? Which do you pull?'",
   "storyboard": [
-    "Glass scooter, label Honda BeAT; cut to the brake set, the lever pulls, front disc clamps, label Front brake too",
+    "Whole brake system, label Honda BeAT · CBS; cut to the lever pulling, front disc clamps, label Front brake too",
     "Wide of the brake set, label Combi Brake System; cut close to the left lever",
     "Lever pulls, cable draws to the rear drum (focus drum), labels Brake cable and Rear drum",
     "Slow motion: the second wire draws to the front, disc clamps, labels Second wire and Front disc clamps",
-    "Both brakes glowing as the wheels stop, cut to the whole scooter, label Shorter stop",
+    "Both brakes glowing as the wheels stop, cut wide to the whole system, label Shorter stop",
     "Thin rear shoes in focus, front cable only half drawn, labels Worn shoes and Force not shared",
-    "Glass scooter from the other side, paper tag No. 039"
+    "The brake system from the other side, paper tag No. 039"
   ],
-  "producer": "Reuses GlbModel scooter, BrakeDisc, HudLine. Local lever and drum (a few meshes). No new lights; cheap render.",
+  "producer": "Reuses BrakeDisc, HudLine. Local lever and drum (a few meshes). No new lights; cheap render. No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
   "intern": "Test episode for car-safety-tech, picked for an Indonesian bike everyone knows. Mechanism kept to what sources say (cable linkage), no claims about exact force split."
 }

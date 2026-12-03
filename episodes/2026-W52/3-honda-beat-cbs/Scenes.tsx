@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {BrakeDisc, type CamKey, GlbModel, HudLine, Stage, mat, pullBack, useFocus, useScene} from '../../../src/stage';
+import {BrakeDisc, type CamKey, HudLine, Stage, mat, pullBack, useFocus, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -61,7 +61,14 @@ const Brakes = ({pull, share = 1, spin = 0, worn = false, focus}: {pull: number;
 const rearCable: V3[] = [[-1.6, 6.8, 0.3], SPLIT, [-2.2, 4.2, 0.3], [-3.6, 3.9, 0.3]];
 const frontCable: V3[] = [SPLIT, [2, 5.2, 0.3], [3.6, 4.7, 0.3]];
 
-const Glass = () => <GlbModel url="models/scooter.glb" height={5.5} opacity={0.25} />;
+/** No model of the BeAT yet (CLAUDE.md), so the wide shots show the whole brake system, scaled to fit. */
+const Glass = () => (
+	<group scale={0.85}>
+		<Brakes pull={0.6} />
+		<HudLine path={rearCable} r={0.04} />
+		<HudLine path={frontCable} r={0.04} />
+	</group>
+);
 
 const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();
@@ -83,7 +90,7 @@ const Hook = ({lang}: SceneProps) => {
 					</>
 				)}
 			</Stage>
-			<Callout cam={cam} at={[0, 3.2, 0]} label="Honda BeAT" from={0.04} to={0.45} />
+			<Callout cam={cam} at={[0, 3.2, 0]} label="Honda BeAT · CBS" from={0.04} to={0.45} />
 			<Callout cam={cam} at={[DISC[0], DISC[1] + 1.5, 0]} label={lang === 'id' ? 'Rem depan ikut' : 'Front brake too'} from={0.62} to={0.98} />
 		</>
 	);

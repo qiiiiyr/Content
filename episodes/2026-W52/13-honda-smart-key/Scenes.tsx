@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {type CamKey, Engine, GlbModel, HudLine, Stage, cycleState, mat, pullBack, ringPath, useFocus, useScene} from '../../../src/stage';
+import {type CamKey, Engine, HudLine, Stage, cycleState, mat, pullBack, ringPath, useFocus, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -14,7 +14,7 @@ const WHOLE: V3 = [7.8, 4.4, 12];
 const KEY: V3 = [4.6, 2.2, 3.4];
 const UNIT: V3 = [0.6, 3.4, 0];
 const ECU: V3 = [-1.2, 2.4, 0];
-const ENGINE_AT: V3 = [0, 2.2, -1.2];
+const ENGINE_AT: V3 = [-1.2, 2.4, 0]; // the engine computer: the hook names the scooter on its part
 
 /** The key fob, chip glowing with `chip` 0..1, `wrong` paints it red. Part: key. */
 const Fob = ({chip = 0, wrong = false, focus}: {chip?: number; wrong?: boolean; focus?: string[]}) => {
@@ -52,13 +52,23 @@ const Boxes = ({unit = 0, ecu = 0, focus}: {unit?: number; ecu?: number; focus?:
 	);
 };
 
+/** No model of the Vario 160 yet (CLAUDE.md: never put its name on a scooter that doesn't look like it), so the scooter
+ * is shown by its parts only: the engine, the two control boxes and the indicator lamps, on the floor. */
 const Scooter = ({sec, run, flash = 0}: {sec: number; run: boolean; flash?: number}) => (
-	<GlbModel url="models/scooter.glb" height={5.5} opacity={0.22}>
-		<group position={[0, 1.5, -1.2]} scale={0.3}>
+	<>
+		<group position={[0, 0.4, -1.2]} scale={0.45}>
 			<Engine s={run ? cycleState(sec * 600, sec) : {crank: 0, gas: '#3a4150'}} valves={false} />
 		</group>
-		{flash > 0 && [[2.6, 3.4, 0.6], [-2.6, 3, 0.6]].map((at, i) => <pointLight key={i} position={at as V3} color="#ffb020" intensity={flash * 40} distance={4} />)}
-	</GlbModel>
+		{[[2.6, 3.4, 0.6], [-2.6, 3, 0.6]].map((at, i) => (
+			<group key={i}>
+				<mesh position={at as V3}>
+					<sphereGeometry args={[0.22, 16, 16]} />
+					<meshStandardMaterial color="#ffb020" emissive="#ffb020" emissiveIntensity={0.2 + flash * 3} />
+				</mesh>
+				{flash > 0 && <pointLight position={at as V3} color="#ffb020" intensity={flash * 40} distance={4} />}
+			</group>
+		))}
+	</>
 );
 
 /** Radio rings from a to b: `g` 0..1 how far they have travelled. */

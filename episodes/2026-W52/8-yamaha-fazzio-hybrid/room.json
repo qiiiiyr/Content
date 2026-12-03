@@ -1,17 +1,17 @@
 {
   "strategist": "Fazzio owners know the word 'hybrid' on the body but not that the boost lasts only three seconds. A surprising limit on a bike they own is both a comment and a send.",
-  "creativeDirector": "Frame 1: the realistic scooter as glass, label 'Yamaha Fazzio Hybrid', a '3 seconds' readout; cut to the glowing motor generator. Slow motion during the 3-second assist with a countdown. Last frame: scooter with tag No. 044.",
+  "creativeDirector": "Frame 1: the power unit (engine and Smart Motor Generator) labelled 'Yamaha Fazzio Hybrid' (no Fazzio model yet), a '3 seconds' readout; cut to the glowing motor generator. Slow motion during the 3-second assist with a countdown. Last frame: the power unit with tag No. 044.",
   "artDirector": "Magnets glow when we name the generator, copper coils glow when it becomes a motor; a ring of light builds during the assist. A traffic light turns red for the stop-start act.",
   "copywriter": "Hook: 'Yamaha's Fazzio is a hybrid. But its electric boost lasts just 3 seconds.' Title: 'Yamaha's Fazzio is a hybrid whose boost lasts 3 seconds 😳'. Close (send): 'Send this to a friend who rides a Fazzio.'",
   "storyboard": [
-    "Glass scooter, label Yamaha Fazzio Hybrid, readout 3 seconds; cut to the generator, coils glowing",
+    "Power unit, label Yamaha Fazzio Hybrid, readout 3 seconds; cut to the generator, coils glowing",
     "Generator and battery, power line back to the battery, label Smart Motor Generator; cut as the bell opens, label On the crankshaft",
     "Battery line lights the coils, labels Power in and Now an electric motor",
     "Slow motion: crank pushed round, countdown 3.0 to 0.0 seconds",
     "The normal battery close, labels The normal battery and No hybrid pack",
-    "Scooter at a red light, engine stops, light turns green, quiet restart",
-    "Scooter from the other side, paper tag No. 044"
+    "Power unit at a red light, engine stops, light turns green, quiet restart",
+    "Power unit from the other side, paper tag No. 044"
   ],
-  "producer": "Reuses GlbModel scooter, Engine, HudLine, ringPath, Readout; the generator is the same local part as episode 1 (copied), plus a traffic light (4 meshes).",
+  "producer": "Reuses Engine, HudLine, ringPath, Readout; the generator is the same local part as episode 1 (copied), plus a traffic light (4 meshes). No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
   "intern": "Pairs with episode 1 (same kind of part, different job) without repeating it. Yamaha Indonesia's own page did not turn up, so facts come from two separate reports that quote Yamaha."
 }
