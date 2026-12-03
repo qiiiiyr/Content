@@ -86,7 +86,7 @@ jobs:
           path: out/*.mp4
           retention-days: 7
   comment:
-    needs: render
+    needs: [plan, render]
     if: always() && needs.render.result != 'skipped'
     runs-on: ubuntu-latest
     steps:
@@ -101,6 +101,15 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           PR: ${{ github.event.number }}
           REPO: ${{ github.repository }}
+          EXTRA: ${{ needs.plan.outputs.extra }}
         run: |
-          { echo "### Preview videos (these exact files are what gets posted)"; for f in out/*.mp4; do n=$(basename "$f"); echo "- [$n](https://github.com/$REPO/releases/download/videos/$n)"; done; } > comment.md
+          {
+            echo "### Preview videos (these exact files are what gets posted)"
+            for f in out/*.mp4; do
+              n=$(basename "$f")
+              # the episode rendered only to show a look change is not in `videos` (its reviewed video stays): link its small copy
+              if [ -n "$EXTRA" ] && [[ "$n" == "${EXTRA/\//__}."* ]]; then echo "- [$n](https://github.com/$REPO/releases/download/previews/$n) (look preview only, not what gets posted)"
+              else echo "- [$n](https://github.com/$REPO/releases/download/videos/$n)"; fi
+            done
+          } > comment.md
           gh pr comment "$PR" -R "$REPO" --body-file comment.md

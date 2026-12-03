@@ -44,6 +44,14 @@ export const instagramNumbers = async (lang: Lang, mediaIds: string[]) => {
 	return {channel: {name: `@${a.username}`, followers: a.followers_count ?? 0, views: [...media.values()].reduce((t, m) => t + m.views, 0), posts: a.media_count ?? 0}, media};
 };
 
+/** Our Reels split into the ones to fetch again and, for Reels over 60 days old, the last numbers kept from yesterday's
+ * snapshot (`before`: one account's posts). A Reel with no earlier numbers is always fetched. */
+export const splitReels = (mine: Posted[], before: Post[], now: number): {fresh: Posted[]; old: Post[]} => {
+	const kept = new Map(before.map((x) => [x.id, x]));
+	const stale = (p: Posted) => kept.has(p.id) && now - Date.parse(p.postedAt) > 60 * 86_400_000;
+	return {fresh: mine.filter((p) => !stale(p)), old: mine.filter(stale).map((p) => kept.get(p.id)!)};
+};
+
 if (import.meta.main) {
 	// test uploads of episodes that no longer exist are not part of the series, so they stay out of the numbers
 	const before = readJson<{posts: Post[]; history: Row[]}>('data/snapshot.json', {posts: [], history: []});
@@ -69,11 +77,9 @@ if (import.meta.main) {
 		}
 		// Reels older than 60 days barely change: keep their last numbers, so the requests (2 per Reel, Meta limits them per
 		// hour) stop growing with every post
-		const kept = new Map(before.posts.filter((x) => x.lang === lang && x.platform === 'instagram').map((x) => [x.id, x]));
-		const stale = (p: Posted) => kept.has(p.id) && Date.now() - Date.parse(p.postedAt) > 60 * 86_400_000;
-		const ig = await safe(`instagram ${lang}`, () => instagramNumbers(lang, mine('instagram').filter((p) => !stale(p)).map((p) => p.mediaId)));
+		const {fresh, old} = splitReels(mine('instagram'), before.posts.filter((x) => x.lang === lang && x.platform === 'instagram'), Date.now());
+		const ig = await safe(`instagram ${lang}`, () => instagramNumbers(lang, fresh.map((p) => p.mediaId)));
 		if (ig) {
-			const old = mine('instagram').filter(stale).map((p) => kept.get(p.id)!);
 			posts.push(...old);
 			ig.channel.views += old.reduce((t, x) => t + x.views, 0);
 			channels.push({lang, platform: 'instagram', ...ig.channel});

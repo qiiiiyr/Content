@@ -11,7 +11,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {isAuthError} from './publish.ts';
 import {api} from './http.ts';
-import {youtubeNumbers} from './snapshot.ts';
+import {splitReels, youtubeNumbers} from './snapshot.ts';
 
 test('competitor YouTube: handle -> uploads -> view counts (recorded response shapes)', async () => {
 	const replies: Record<string, unknown> = {
@@ -190,4 +190,13 @@ test('daily YouTube numbers ask for at most 50 videos per request', async () => 
 	} finally {
 		globalThis.fetch = real;
 	}
+});
+
+test('Instagram stats: Reels over 60 days keep their last numbers, newer or unknown ones are fetched', () => {
+	const now = Date.parse('2026-12-03T00:00:00Z');
+	const reel = (id: string, daysAgo: number) => ({id, lang: 'en' as const, platform: 'instagram' as const, mediaId: `m-${id}`, postedAt: new Date(now - daysAgo * 86_400_000).toISOString()});
+	const last = (id: string, views: number) => ({id, title: id, lang: 'en' as const, platform: 'instagram', url: '', postedAt: '', views, likes: 0, comments: 0});
+	const {fresh, old} = splitReels([reel('a', 90), reel('b', 10), reel('c', 90)], [last('a', 500), last('b', 40)], now);
+	assert.deepEqual(fresh.map((p) => p.id), ['b', 'c']); // b is young, c has no earlier numbers
+	assert.deepEqual(old.map((p) => [p.id, p.views]), [['a', 500]]); // a is counted once, from yesterday
 });
