@@ -1,0 +1,385 @@
+{
+ "week": "2026-W52",
+ "switchLine": "",
+ "report": "# Weekly review, 3 Dec 2026 (batch for 2026-W52)\n\n**Goal: 52,276 views in 7 days (24 Nov - 1 Dec) against 20,000. Met, 2.6x.** YT ID 19,419, YT EN 14,192, IG EN 9,948,\n**IG ID 8,717 (lags most)**. Per-post numbers: `data/snapshot.json` (1 Dec). The stats file `2026-W48.json` is 6 days old, so the\ndecision and competitor hits are from 28 Nov.\n\n## Last week (Instagram, posts older than 2 days)\n| Episode | IG EN | IG ID | Shares EN / ID |\n|---|---|---|---|\n| W50/1-honda-idle-stop | 1,642 | 1,485 | 2 / 1 |\n| W51/1-mazda-skyactiv-x | 1,493 | **140** | 2 / 0 |\n| W51/2-honda-offset-cylinder | 1,661 | **4,232** | 4 / 2 |\n| W51/3-mercedes-presafe-sound | 1,439 | 1,404 | **6** / 0 |\nYouTube: about 1,200-1,500 views per Short on both channels.\n\nWeakest signal: **sends** (0-6 per post; Instagram calls sends per reach one of its strongest signals). Best vs worst on\nIG ID: Honda 4,232, Mazda 140, same format: the difference is a brand Indonesians own.\n\n## Competitor hits (from 28 Nov, unchanged)\n1. scroll.engineer, \"Ducati gave this superbike 70 sensors that don't physically exist\" (19x)\n2. scroll.engineer, Koenigsegg vs YASA motor (9x)\n3. scroll.engineer, Forza tyre model (7x)\nAll: brand + impossible-sounding fact + emoji. Added @JaredOwen and @BranchEducation (3D explainers) to every theme.\n\n## Decision\n**Keep** `engines-inside` (it needs 4 weeks before a switch). Test theme stays `car-safety-tech`.\n\n## Look upgrade\nHit thumbnails had expired links; the top backlog item (\"out of the workshop\") needs your OK. Shipped **`EngineBank`**\n(`src/stage.tsx`): cut-away cylinders in a row or V with per-cylinder shut-off (Chevy V8, Ferrari V6, Chiron, Corolla),\nplus a generic **`Motorcycle`**. Next: generated models of the Vario, BeAT and NMAX (today's free GPU quota ran out),\nso until then those episodes show the part, not a look-alike scooter.\n\n## Adjustments for W52\n1. **6 of 14 episodes on vehicles Indonesians own** (Vario, BeAT, NMAX, Fazzio, Innova Zenix), to lift IG ID, the lowest account.\n2. **4 safety episodes**, send lines naming a person: PRE-SAFE drew most shares. Sends bring reach to non-followers.\n3. **Brand in the hook's first words** and on screen in frame 1: fewer swipes, more views.\n4. Belief-flip hooks, not number hooks: they held better on YouTube, so more watch time.\n5. Approve or reject the road/track look for speed topics (more varied picture, less 'reused content' risk).\n",
+ "episodes": [
+  {
+   "episode": "2026-W52/1-honda-acg-starter",
+   "title": "Honda's Vario has no starter motor. So what starts it? 🤯",
+   "titleId": "Honda Vario nggak punya dinamo starter. Terus yang nyalain apa? 🤯",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__1-honda-acg-starter.en.mp4",
+   "id": "2026-W52__1-honda-acg-starter.id.mp4",
+   "room": {
+    "strategist": "Millions of Indonesians start a Vario or BeAT every morning and never wonder why it's silent while old scooters went 'bletak'. Owning the bike makes it personal; the Honda offset-cylinder Reel (4,232 ID views) proved Honda scooter secrets travel.",
+    "creativeDirector": "Frame 1: the ACG large and spinning, labelled 'Honda Vario · ACG' (no Vario model yet, so no generic scooter carries the name). Slow motion on the moment the coils pull the magnets round. Last frame: the ACG with the paper tag No. 037.",
+    "artDirector": "Act 1 the old starter gear in steel and brass, the clash lit by a flash. Act 2 the magnet bell glows, then slides back so the copper coils glow. Act 3 the scooter whole again.",
+    "copywriter": "Hook: 'Press start on a Honda Vario: no grinding. That's because it has no starter motor.' Title: 'Honda's Vario has no starter motor. So what starts it? 🤯'. Close (question): 'Could you hear the difference? Yes or no?'",
+    "storyboard": [
+     "ACG large and spinning, label Honda Vario · ACG; cut closer, label No starter motor",
+     "Old starter: small gear slides into the big crank gear and clashes; cut close on the teeth, label Clack",
+     "The ACG and a battery; cut, a HUD line from the battery, labels ACG and Charges the battery",
+     "Magnet bell slides open (focus magnets), cut to the copper coils (focus coils)",
+     "Battery line lights the coils, slow motion as the magnets start turning, SLOW MOTION tag",
+     "Power flows back from the coils to the battery; cut wide to the ACG turning with the engine",
+     "Wide on the ACG, paper tag No. 037"
+    ],
+    "producer": "Reuses Engine, Gear, HudLine, ringPath. New local part: Acg (coils and magnet bell, a few dozen boxes) and a battery box; no new lights beyond one flash, render cost unchanged. No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
+    "intern": "We picked the ACG because it is a hidden feature on the scooters Indonesians own most, and the 'bletak' sound gives a belief to flip. Closing on a yes/no question for comments."
+   }
+  },
+  {
+   "episode": "2026-W52/2-kawasaki-h2-supercharger",
+   "title": "Kawasaki's Ninja H2 doesn't breathe. It force-feeds 😳",
+   "titleId": "Kawasaki Ninja H2 nggak cuma napas, udaranya dipaksa masuk 😳",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__2-kawasaki-h2-supercharger.en.mp4",
+   "id": "2026-W52__2-kawasaki-h2-supercharger.id.mp4",
+   "room": {
+    "strategist": "Superbike fans in both countries know the H2 as the bike with a supercharger, but few know it is gear-driven, not a turbo. A supercar-level number on a bike people can name is share bait for riders.",
+    "creativeDirector": "Frame 1: a glass sport bike with the engine running inside, label 'Kawasaki Ninja H2'. Slow motion as the impeller winds up to 130,000 rpm. Last frame: the bike with paper tag No. 038.",
+    "artDirector": "Act 1 the impeller glows inside its glass scroll. Act 2 the crank gear, then the planetary gears glow. Act 3 the air path lights up as a HUD line into the engine.",
+    "copywriter": "Hook: 'Most bikes just suck air in. Kawasaki's Ninja H2 force-feeds it.' Title: 'Kawasaki's Ninja H2 doesn't breathe. It force-feeds 😳'. Close (send): 'Send this to the friend who dreams of an H2.'",
+    "storyboard": [
+     "Glass bike, push-in, label Kawasaki Ninja H2; cut to the impeller spinning, label Air, force-fed",
+     "Scroll in focus from above, cut low to the impeller, label 69 mm",
+     "HUD line from the crank gear to the impeller, labels Not exhaust-driven and Crankshaft",
+     "Planetary gears in focus, labels Planetary gears and 9.2 x engine speed",
+     "Slow motion: impeller winds up, rpm readout counts to 130,000",
+     "Air flow path through the scroll into the engine, label +1.4 bar; cut to the whole bike",
+     "Bike from the other side, paper tag No. 038"
+    ],
+    "producer": "Reuses Engine, Gear, HudLine, Stream, Readout. New shared part Motorcycle (generic sport bike) in src/stage.tsx; local Impeller and gear train. No new lights.",
+    "intern": "Chose the H2 because it is the one production bike with a supercharger and the gear drive flips the 'it's a turbo' belief. Send line because H2 fans tag each other."
+   }
+  },
+  {
+   "episode": "2026-W52/3-honda-beat-cbs",
+   "title": "Honda's BeAT left brake lever also grabs the front wheel 😳",
+   "titleId": "Rem kiri Honda BeAT ternyata ikut ngerem roda depan 😳",
+   "theme": "car-safety-tech",
+   "test": true,
+   "youtube": true,
+   "en": "2026-W52__3-honda-beat-cbs.en.mp4",
+   "id": "2026-W52__3-honda-beat-cbs.id.mp4",
+   "room": {
+    "strategist": "The BeAT is Indonesia's most common scooter and most riders brake with the left lever only. Showing what that lever secretly does is safety advice they can use today, and it splits people on braking habits.",
+    "creativeDirector": "Frame 1: the whole brake system (lever, cables, rear drum, front disc) labelled 'Honda BeAT · CBS' (no BeAT model yet); cut to the lever pulling and the front disc glowing. Slow motion as the second wire clamps the front disc. Last frame: the brake system with tag No. 039.",
+    "artDirector": "Act 1 the lever and the rear drum glow in turn. Act 2 the split point and the front disc glow as the HUD cables draw. Act 3 worn shoes glow, then the whole scooter.",
+    "copywriter": "Hook: 'On a Honda BeAT, the left lever doesn't just brake the back. It grabs the front too.' Title: 'Honda's BeAT left brake lever also grabs the front wheel 😳'. Close (question): 'Left lever only, or both levers? Which do you pull?'",
+    "storyboard": [
+     "Whole brake system, label Honda BeAT · CBS; cut to the lever pulling, front disc clamps, label Front brake too",
+     "Wide of the brake set, label Combi Brake System; cut close to the left lever",
+     "Lever pulls, cable draws to the rear drum (focus drum), labels Brake cable and Rear drum",
+     "Slow motion: the second wire draws to the front, disc clamps, labels Second wire and Front disc clamps",
+     "Both brakes glowing as the wheels stop, cut wide to the whole system, label Shorter stop",
+     "Thin rear shoes in focus, front cable only half drawn, labels Worn shoes and Force not shared",
+     "The brake system from the other side, paper tag No. 039"
+    ],
+    "producer": "Reuses BrakeDisc, HudLine. Local lever and drum (a few meshes). No new lights; cheap render. No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
+    "intern": "Test episode for car-safety-tech, picked for an Indonesian bike everyone knows. Mechanism kept to what sources say (cable linkage), no claims about exact force split."
+   }
+  },
+  {
+   "episode": "2026-W52/4-bugatti-chiron-turbos",
+   "title": "Bugatti's Chiron has four turbos and keeps two switched off 🤯",
+   "titleId": "Bugatti Chiron punya empat turbo, dua sengaja dimatikan 🤯",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__4-bugatti-chiron-turbos.en.mp4",
+   "id": "2026-W52__4-bugatti-chiron-turbos.id.mp4",
+   "room": {
+    "strategist": "Car fans know the Chiron as 'the 1,500 hp car with four turbos'. Learning it switches two off flips that belief, and the sequential trick explains turbo lag to anyone with a turbo car.",
+    "creativeDirector": "Frame 1: the glass hypercar with its W engine running, label 'Bugatti Chiron'; cut to the turbo rack with two turbos cold. Slow motion as turbos 3 and 4 spin up at 3,800 rpm. Last frame: car with tag No. 040.",
+    "artDirector": "The first pair glows hot and spins; the second pair stays dark until scene 5. HUD lines show exhaust going into the active pair only.",
+    "copywriter": "Hook: 'The Bugatti Chiron has four turbos. At low revs, it keeps two of them switched off.' Title: 'Bugatti's Chiron has four turbos and keeps two switched off 🤯'. Close (send): 'Send this to someone who thinks more turbos is always better.'",
+    "storyboard": [
+     "Glass car, label Bugatti Chiron; cut to the 2 x 2 turbo rack, label 2 turbos off",
+     "The engine bank, label 8-litre W16; cut to all four turbos, exhaust HUD line",
+     "All four spinning slowly, boost readout barely moving, label Turbo lag",
+     "Exhaust lines into the first pair, which spool fast, labels Just two turbos and Fast spool",
+     "Slow motion: second pair spins up, rpm readout to 3,800, label Turbos 3 & 4 join",
+     "All four spinning; cut to the whole car, label Linear push",
+     "Car from the other side, paper tag No. 040"
+    ],
+    "producer": "Reuses Car, Turbo, HudLine, Readout and the new EngineBank (V of 4 inside the car as a stand-in for the W16). Four Turbo models cost a little; no new lights.",
+    "intern": "Sticking to what Bugatti's press kit says (two turbos at launch, all four from about 3,800 rpm) and not claiming the exact valve layout. Send line for the turbo crowd."
+   }
+  },
+  {
+   "episode": "2026-W52/5-yamaha-nmax-vva",
+   "title": "Yamaha's NMAX swaps to a wilder camshaft at 6,000 rpm 👀",
+   "titleId": "Yamaha NMAX ganti 'karakter' mesin di 6.000 rpm 👀",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__5-yamaha-nmax-vva.en.mp4",
+   "id": "2026-W52__5-yamaha-nmax-vva.id.mp4",
+   "room": {
+    "strategist": "NMAX riders see the 'VVA' light come on and rarely know what moved. It is a secret inside the bike they own, the format that got our best Indonesian numbers.",
+    "creativeDirector": "Frame 1: the engine with its VVA camshaft, labelled 'Yamaha NMAX · VVA' (no NMAX model yet), an rpm counter rising to 6,000. Slow motion as the tall lobe throws the valve wide. Last frame: the engine with tag No. 041.",
+    "artDirector": "Gentle lobe glows, then the tall lobe, then the brass rocker sliding across. The intake valve glows when it opens; the exhaust valve glows once to show it is unchanged.",
+    "copywriter": "Hook: 'Yamaha's NMAX changes its engine's character at 6,000 rpm. Here's the switch.' Title: 'Yamaha's NMAX swaps to a wilder camshaft at 6,000 rpm 👀'. Close (question): 'Have you ever caught the VVA light on? Yes or no?'",
+    "storyboard": [
+     "Engine and camshaft, label Yamaha NMAX · VVA; cut to the cam and valve, rpm readout to 6,000",
+     "Camshaft close, gentle lobe in focus, cut to the tall lobe in focus",
+     "Rocker on the gentle lobe, cut low to the intake valve opening a little",
+     "Rocker slides onto the tall lobe, rpm readout crosses 6,000",
+     "Slow motion: intake valve opens wide, air beads rush in",
+     "Exhaust valve in focus, label Exhaust: unchanged; cut wide to the engine, label VVA light on",
+     "Engine from the other side, paper tag No. 041"
+    ],
+    "producer": "Reuses Engine, Stream, Readout. Local camshaft with two lobes and a sliding rocker (6 meshes). Render cost unchanged. No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
+    "intern": "Kept the mechanism to what Yamaha and the service-centre source say: two intake profiles, switch near 6,000 rpm, exhaust unchanged. Did not name the solenoid parts we could not source."
+   }
+  },
+  {
+   "episode": "2026-W52/6-volvo-pedestrian-airbag",
+   "title": "Volvo built an airbag for the person outside the car 😳",
+   "titleId": "Volvo bikin airbag buat orang di luar mobil 😳",
+   "theme": "car-safety-tech",
+   "test": true,
+   "youtube": true,
+   "en": "2026-W52__6-volvo-pedestrian-airbag.en.mp4",
+   "id": "2026-W52__6-volvo-pedestrian-airbag.id.mp4",
+   "room": {
+    "strategist": "Everyone has crossed a road carelessly or nearly hit someone. An airbag that protects the other person is a surprise with a person to tag, which is what lifts sends.",
+    "creativeDirector": "Frame 1: the car rolling, label 'Volvo V40'; cut to the airbag already bursting over the windscreen. Slow motion as the bag unfolds over the pillars. Last frame: the car with the bag out, tag No. 042.",
+    "artDirector": "Bumper sensors glow cyan, then the bonnet lifts in focus, then the white bag in focus. The pedestrian stays a plain grey figure: no injury shown.",
+    "copywriter": "Hook: 'The Volvo V40 has an airbag that isn't for you. It's for the person you hit.' Title: 'Volvo built an airbag for the person outside the car 😳'. Close (send): 'Send this to the friend who never looks before crossing.'",
+    "storyboard": [
+     "Car whole, label Volvo V40; cut close as the airbag bursts out, label Airbag for pedestrians",
+     "Bumper sensors in focus, a ring where the legs touch, labels 7 bumper sensors and Contact!",
+     "Car rolling with a speed arrow, readout 20 to 50 km/h",
+     "Bonnet rear edge lifts in focus, label Bonnet lifts",
+     "Slow motion: bag unfolds over the windscreen base and pillars, labels Windscreen base and A-pillar",
+     "Whole sequence fast with a readout to 100 ms; cut wide",
+     "Car from the other side with the bag out, paper tag No. 042"
+    ],
+    "producer": "Reuses Car, HudLine, ringPath, Readout. Local bonnet panel, airbag capsules and a capsule pedestrian; no new lights.",
+    "intern": "Test episode for car-safety-tech. All numbers (7 sensors, 20-50 km/h, under 100 ms) from Volvo's own release and paper; we kept the impact abstract."
+   }
+  },
+  {
+   "episode": "2026-W52/7-chevy-v8-one-cylinder",
+   "title": "Chevy's Silverado V8 sometimes runs on just one cylinder 🤯",
+   "titleId": "V8 Chevrolet Silverado kadang jalan pakai satu silinder 🤯",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__7-chevy-v8-one-cylinder.en.mp4",
+   "id": "2026-W52__7-chevy-v8-one-cylinder.id.mp4",
+   "room": {
+    "strategist": "A V8 is a symbol of excess; a V8 running on one cylinder is a contradiction people argue about. Truck and muscle-car fans will comment, which is the signal we lack.",
+    "creativeDirector": "Frame 1: the glass car with its V8 running, label 'Chevrolet Silverado V8'; cut to the V8 with only one cylinder burning. Slow motion as the firing pattern hops between cylinders. Last frame: car with tag No. 043.",
+    "artDirector": "Working cylinders glow orange with fire; switched-off ones go dark grey. Valves glow when we name them shut, the piston when we name no fuel.",
+    "copywriter": "Hook: 'The V8 in a Chevy Silverado can run on just one cylinder.' Title: 'Chevy's Silverado V8 sometimes runs on just one cylinder 🤯'. Close (question): 'Would you want a V8 that sometimes runs as a one-cylinder? Yes or no?'",
+    "storyboard": [
+     "Glass car, label Chevrolet Silverado V8; cut to the V8 with one cylinder lit, label Just 1 cylinder",
+     "Car cruising with a road arrow, label Flat road; cut to all 8 burning, label Wasteful: all 8",
+     "Half the cylinders dark, label Old: 8 or 4; cut to a changing pattern, label Now: any cylinder",
+     "A dark cylinder close, valves in focus, label Valves stay shut; piston in focus, label No fuel",
+     "Slow motion: the single lit cylinder hops around the engine, readout 1 to 17 patterns",
+     "Cylinders light up one by one, label More load: cylinders back; cut to the car",
+     "Car from the other side, paper tag No. 043"
+    ],
+    "producer": "Uses the new EngineBank (8 cylinders in a 90-degree V, per-cylinder shut-off): about 8 Engine models, still under the render budget at scale. Car body reused; it stands in for the truck.",
+    "intern": "Kept to GM's own wording: any cylinder, 17 patterns, rotating patterns, cylinders return under load. We used a generic body since the kit has no pickup."
+   }
+  },
+  {
+   "episode": "2026-W52/8-yamaha-fazzio-hybrid",
+   "title": "Yamaha's Fazzio is a hybrid whose boost lasts 3 seconds 😳",
+   "titleId": "Yamaha Fazzio itu hybrid, tapi boost-nya cuma 3 detik 😳",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__8-yamaha-fazzio-hybrid.en.mp4",
+   "id": "2026-W52__8-yamaha-fazzio-hybrid.id.mp4",
+   "room": {
+    "strategist": "Fazzio owners know the word 'hybrid' on the body but not that the boost lasts only three seconds. A surprising limit on a bike they own is both a comment and a send.",
+    "creativeDirector": "Frame 1: the power unit (engine and Smart Motor Generator) labelled 'Yamaha Fazzio Hybrid' (no Fazzio model yet), a '3 seconds' readout; cut to the glowing motor generator. Slow motion during the 3-second assist with a countdown. Last frame: the power unit with tag No. 044.",
+    "artDirector": "Magnets glow when we name the generator, copper coils glow when it becomes a motor; a ring of light builds during the assist. A traffic light turns red for the stop-start act.",
+    "copywriter": "Hook: 'Yamaha's Fazzio is a hybrid. But its electric boost lasts just 3 seconds.' Title: 'Yamaha's Fazzio is a hybrid whose boost lasts 3 seconds 😳'. Close (send): 'Send this to a friend who rides a Fazzio.'",
+    "storyboard": [
+     "Power unit, label Yamaha Fazzio Hybrid, readout 3 seconds; cut to the generator, coils glowing",
+     "Generator and battery, power line back to the battery, label Smart Motor Generator; cut as the bell opens, label On the crankshaft",
+     "Battery line lights the coils, labels Power in and Now an electric motor",
+     "Slow motion: crank pushed round, countdown 3.0 to 0.0 seconds",
+     "The normal battery close, labels The normal battery and No hybrid pack",
+     "Power unit at a red light, engine stops, light turns green, quiet restart",
+     "Power unit from the other side, paper tag No. 044"
+    ],
+    "producer": "Reuses Engine, HudLine, ringPath, Readout; the generator is the same local part as episode 1 (copied), plus a traffic light (4 meshes). No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
+    "intern": "Pairs with episode 1 (same kind of part, different job) without repeating it. Yamaha Indonesia's own page did not turn up, so facts come from two separate reports that quote Yamaha."
+   }
+  },
+  {
+   "episode": "2026-W52/9-toyota-hydrogen-corolla",
+   "title": "Toyota races a Corolla whose engine burns hydrogen 🤯",
+   "titleId": "Toyota balapan pakai Corolla bermesin bakar hidrogen 🤯",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__9-toyota-hydrogen-corolla.en.mp4",
+   "id": "2026-W52__9-toyota-hydrogen-corolla.id.mp4",
+   "room": {
+    "strategist": "Everyone assumes the future is batteries; a Toyota that keeps the piston engine and changes only the fuel splits opinion. The Corolla name is familiar in both countries.",
+    "creativeDirector": "Frame 1: the glass Corolla with its three cylinders firing, label 'Toyota GR Corolla H2'; cut into a cylinder with a blue hydrogen jet. Slow motion on the spark and the push. Last frame: the car with tag No. 045.",
+    "artDirector": "Hydrogen in pale blue, fire in the usual orange, the exhaust as white vapour. The tank in the back glows frosty blue in the liquid-hydrogen act.",
+    "copywriter": "Hook: 'Toyota races a Corolla that burns hydrogen in a normal piston engine. No battery, no fuel cell.' Title: 'Toyota races a Corolla whose engine burns hydrogen 🤯'. Close (question): 'Hydrogen engine or battery car: which would you pick?'",
+    "storyboard": [
+     "Glass Corolla, label Toyota GR Corolla H2; cut to a cylinder with a blue jet, label Burns hydrogen",
+     "The 3-cylinder bank, label 1.6 L 3-cylinder turbo; cut, injector side in focus",
+     "Blue jet into the cylinder, labels Hydrogen injector and Straight into the cylinder",
+     "Slow motion: spark, fire, piston pushed down",
+     "Exhaust valve opens, white vapour streams out, labels No carbon and Water vapour",
+     "Frosty tank, readout -253 °C, HUD line to the engine; cut to the whole car",
+     "Car from the other side, paper tag No. 045"
+    ],
+    "producer": "Reuses Car, Engine, the new EngineBank (3 inline), Stream, HudLine, Readout. Local glass tank. Render cost similar to a single-engine episode.",
+    "intern": "It is a race and test car, so the narration says 'races' and makes no claim about a road car. The -253 degrees is hydrogen's boiling point, the reason it must be that cold."
+   }
+  },
+  {
+   "episode": "2026-W52/10-subaru-eyesight",
+   "title": "Subaru's EyeSight sees in 3D with two eyes, like you 👀",
+   "titleId": "Subaru EyeSight lihat jarak pakai dua mata, persis kayak kamu 👀",
+   "theme": "car-safety-tech",
+   "test": true,
+   "youtube": true,
+   "en": "2026-W52__10-subaru-eyesight.en.mp4",
+   "id": "2026-W52__10-subaru-eyesight.id.mp4",
+   "room": {
+    "strategist": "Viewers can test the trick on themselves (close one eye, then the other), which makes the mechanism stick. It turns a radar-like gadget into something human, and the close is a dare to tag a friend.",
+    "creativeDirector": "Frame 1: our car behind another, label 'Subaru EyeSight'; cut to the two glowing cameras with sight lines. Slow motion as the car ahead closes in and the two pictures drift apart. Last frame: both cars, tag No. 046.",
+    "artDirector": "The cameras glow cyan with two HUD sight lines to the car ahead. Two small camera pictures on screen show the red car shifting; they sit above the caption band.",
+    "copywriter": "Hook: 'Subaru's EyeSight judges distance the way you do: with two eyes.' Title: 'Subaru's EyeSight sees in 3D with two eyes, like you 👀'. Close (send): 'Send this to someone who says they don't need driver assists.'",
+    "storyboard": [
+     "Two cars on the road, label Subaru EyeSight; cut to the two cameras, sight lines, label Two eyes",
+     "Cameras close, label Behind the windscreen; top view with a gap arrow, label ≈ 30 cm",
+     "Far car then near car, the two pictures show a small then a big jump",
+     "Top view as the gap closes, the pictures drift, label Measures the shift",
+     "Slow motion: gap closes, distance line, pictures drift apart",
+     "Brake lights, labels Warning! and Brakes by itself; cut wide",
+     "Both cars from the other side, paper tag No. 046"
+    ],
+    "producer": "Reuses Car twice, HudLine, TimeTag. Local camera bar; the two pictures are a light HTML overlay, no 3D cost.",
+    "intern": "Test episode for car-safety-tech. Facts from Subaru's own releases (stereo cameras, distance from the difference between images, warning and braking); the 30 cm is 'about a foot' in the sources."
+   }
+  },
+  {
+   "episode": "2026-W52/11-ferrari-296-hot-v",
+   "title": "Ferrari's 296 hides its turbos inside the V of the engine 😳",
+   "titleId": "Ferrari 296 nyembunyiin turbonya di dalam V mesin 😳",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__11-ferrari-296-hot-v.en.mp4",
+   "id": "2026-W52__11-ferrari-296-hot-v.id.mp4",
+   "room": {
+    "strategist": "Ferrari fans expect a V8 or V12; a V6 with its turbos in the valley is both a surprise and a debate (V6 vs V8) that pulls comments.",
+    "creativeDirector": "Frame 1: the red glass car, label 'Ferrari 296 GTB'; cut to a top view of the V6 with two turbos nested in the V. Slow motion as the turbos spool from the short pipes. Last frame: car with tag No. 047.",
+    "artDirector": "The banks swing open from 60 to 120 degrees on screen; turbos drop into the gap; exhaust valves glow and HUD arrows run from the inner side into the turbos.",
+    "copywriter": "Hook: 'Ferrari's 296 put its turbos where no Ferrari road car had them: inside the V.' Title: 'Ferrari's 296 hides its turbos inside the V of the engine 😳'. Close (question): 'A 120-degree V6, or a classic V8: which would you pick?'",
+    "storyboard": [
+     "Red glass car, label Ferrari 296 GTB; top cut on the V6 with turbos in the V, label Turbos inside the V",
+     "Front view, the banks open from 60 to 120 degrees with a readout; cut three-quarter, label V6",
+     "Turbos lowered into the gap, label Room in the middle",
+     "Exhaust valves in focus, HUD arrows from the inside into each turbo, labels Exhaust out the inside and Very short pipes",
+     "Slow motion: turbos spool, boost readout rises",
+     "Engine low three-quarter, label Compact and low; cut to the car, label 120° V6",
+     "Car from the other side, paper tag No. 047"
+    ],
+    "producer": "Uses the new EngineBank with vee=120 (6 cylinders) and two scaled Turbo models; a few more meshes than one engine, well inside the budget.",
+    "intern": "We say 'first Ferrari road car' as Ferrari does, not 'first car ever'. The quicker-boost line is the general reason for short exhaust paths, not a Ferrari number."
+   }
+  },
+  {
+   "episode": "2026-W52/12-toyota-zenix-atkinson",
+   "title": "Toyota's Innova Zenix Hybrid wastes compression on purpose 🤯",
+   "titleId": "Mesin Innova Zenix Hybrid sengaja 'buang' kompresi 🤯",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__12-toyota-zenix-atkinson.en.mp4",
+   "id": "2026-W52__12-toyota-zenix-atkinson.id.mp4",
+   "room": {
+    "strategist": "The Innova is Indonesia's family car and buyers argue hybrid vs petrol. A counter-intuitive reason the hybrid is efficient is useful to someone deciding, hence the send line.",
+    "creativeDirector": "Frame 1: the glass MPV, label 'Toyota Innova Zenix Hybrid'; cut to the cylinder with the intake valve still open as the piston rises. Slow motion on the full-length power stroke. Last frame: car with tag No. 048.",
+    "artDirector": "The intake valve glows while it stays open late; a HUD arrow shows mix pushed back out. The piston glows on the power stroke; copper windings glow for the motor.",
+    "copywriter": "Hook: 'The Innova Zenix Hybrid's engine throws away compression on purpose. That's how it saves fuel.' Title: 'Toyota's Innova Zenix Hybrid wastes compression on purpose 🤯'. Close (send): 'Send this to someone choosing between the Zenix hybrid and the petrol one.'",
+    "storyboard": [
+     "Glass MPV, label Toyota Innova Zenix Hybrid; cut to the open intake valve as the piston rises, label Wasted on purpose",
+     "Piston rising (focus piston), label Atkinson cycle; cut to the intake valve, label Intake closes late",
+     "HUD arrow out of the intake, label Some pushed back out; cut, label Shorter squeeze",
+     "Slow motion: fire pushes the piston the whole way down, label Full-length power stroke",
+     "Engine running, efficiency readout counts to 41%",
+     "Electric motor glowing beside the engine, power beads, label Electric motor helps; cut to the car, label 186 PS",
+     "Car from the other side, paper tag No. 048"
+    ],
+    "producer": "Reuses Car, Engine (with a late-closing intake state), HudLine, Stream, Readout. Local electric motor drum. Cheap.",
+    "intern": "Indonesian product with Indonesian sources (Auto2000 is Toyota's own dealer network). 41% and 186 PS are Toyota's figures as reported; the Atkinson mechanism is standard engineering."
+   }
+  },
+  {
+   "episode": "2026-W52/13-honda-smart-key",
+   "title": "Honda's Vario 160 won't start without a secret code from its key 👀",
+   "titleId": "Honda Vario 160 nggak mau nyala tanpa kode rahasia dari kuncinya 👀",
+   "theme": "car-safety-tech",
+   "test": true,
+   "youtube": true,
+   "en": "2026-W52__13-honda-smart-key.en.mp4",
+   "id": "2026-W52__13-honda-smart-key.id.mp4",
+   "room": {
+    "strategist": "Motorcycle theft is a daily worry in Indonesia, and Vario 160 and PCX 160 owners carry this key without knowing why it protects them. Trust in keyless keys is a natural argument for comments.",
+    "creativeDirector": "Frame 1: the scooter's parts only (engine, control unit, engine computer, indicator lamps), engine dark, 'Honda Vario 160' on the engine computer (no Vario 160 model yet); cut close, label 'Engine refuses'. Slow motion as the code matches and the computer turns green. Last frame: the running engine with tag No. 049.",
+    "artDirector": "The key's gold chip glows; radio rings travel from the scooter to the key and back; the control unit glows cyan and the engine computer green when the code matches; a red key for the wrong-key act.",
+    "copywriter": "Hook: 'Without its key nearby, a Honda Vario 160 simply refuses to start.' Title: 'Honda's Vario 160 won't start without a secret code from its key 👀'. Close (question): 'Smart key or old metal key: which do you trust more?'",
+    "storyboard": [
+     "Engine and control boxes, engine dark, label Honda Vario 160 on the engine computer; cut close, label Engine refuses",
+     "The key fob close, label Smart Key; cut as its chip lights, label Secret ID code",
+     "Radio ring from the control unit to the key and back, labels Smart Control Unit and The key answers",
+     "Slow motion: code matches, HUD line to the engine computer which turns green, engine starts",
+     "A red wrong key, ring goes out, no answer, label Engine stays dead",
+     "Wide: indicator lamps flash, sound rings spread, labels Answer Back and Not GPS",
+     "Engine running from the other side, paper tag No. 049"
+    ],
+    "producer": "Reuses Engine, HudLine, ringPath. Local key fob and two control boxes; two flashing point lights only in scene 6. No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
+    "intern": "Test episode for car-safety-tech (anti-theft counts as safety tech). Kept to the manual's wording: shared ID between key, control unit and engine computer."
+   }
+  },
+  {
+   "episode": "2026-W52/14-porsche-911-vtg",
+   "title": "Porsche's 911 Turbo has turbos that change shape 😳",
+   "titleId": "Porsche 911 Turbo punya turbo yang bisa berubah bentuk 😳",
+   "theme": "engines-inside",
+   "test": false,
+   "youtube": true,
+   "en": "2026-W52__14-porsche-911-vtg.en.mp4",
+   "id": "2026-W52__14-porsche-911-vtg.id.mp4",
+   "room": {
+    "strategist": "Turbo lag is the thing every turbo owner knows; a turbo that reshapes itself to kill it is a satisfying mechanism, and the 911 has a huge fan base that shares.",
+    "creativeDirector": "Frame 1: the silver glass car with its rear engine, label 'Porsche 911 Turbo · 2006'; cut to the turbo with its vane ring opening. Slow motion as closed vanes jet gas and the turbo spools. Last frame: car with tag No. 050.",
+    "artDirector": "The vane ring glows in focus; exhaust jets are thin and fast when closed, fat and slow when open. The vanes glow hot orange in the heat act.",
+    "copywriter": "Hook: 'In 2006, Porsche's 911 Turbo did something no petrol car had: its turbos change shape.' Title: 'Porsche's 911 Turbo has turbos that change shape 😳'. Close (send): 'Send this to the 911 fan in your group chat.'",
+    "storyboard": [
+     "Silver glass car, label Porsche 911 Turbo · 2006; cut to the vane ring opening, label A shape-shifting turbo",
+     "Looking down the turbo's axis at the ring, cut high, label Ring of guide vanes",
+     "Vanes close, fast thin jets, low-rpm readout, label Narrow gaps",
+     "Slow motion: turbo spools, boost readout rises",
+     "Vanes open wide, fat slow jets, high-rpm readout, label Vanes wide open",
+     "Vanes glowing hot, readout 1,000 °C; cut to the car, label First on petrol",
+     "Car from the other side, paper tag No. 050"
+    ],
+    "producer": "Reuses Car, Engine, Turbo, Stream, Readout. Local vane ring (11 plates and a ring). Cheap.",
+    "intern": "We say 'first petrol production car', as Porsche does, since diesels used variable geometry long before. The 1,000 degree figure is the reported exhaust temperature that made it hard."
+   }
+  }
+ ]
+}
