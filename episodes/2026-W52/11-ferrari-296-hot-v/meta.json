@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Ferrari's 296 hides its turbos inside the V of the engine 😳 #shorts",
+    "id": "Ferrari 296 nyembunyiin turbonya di dalam V mesin 😳 #shorts"
+  },
+  "description": {
+    "en": "The Ferrari 296 GTB is the first Ferrari road car with a 120-degree V6 turbo. The wide V leaves room for both turbochargers in the middle, a first for a Ferrari road car: exhaust goes straight from each bank into its turbo through short pipes.",
+    "id": "Ferrari 296 GTB adalah mobil jalan raya Ferrari pertama dengan V6 turbo bersudut 120 derajat. V yang lebar memberi ruang untuk dua turbo di tengahnya, pertama kali di mobil jalan raya Ferrari: gas buang langsung masuk turbo lewat pipa pendek."
+  },
+  "hashtags": [
+    "ferrari",
+    "ferrari296",
+    "v6",
+    "turbo",
+    "engineering"
+  ],
+  "sources": [
+    "https://corporate.ferrari.com/en/296-gtb-defining-fun-drive",
+    "https://www.ferrari.com/magazine/articles/ferrari-296-gtb-a-little-bit-of-history-repeating-itself",
+    "https://carexpert.com.au/car-news/deep-dive-new-ferrari-v6-hybrid-engine-dubbed-piccolo-v12"
+  ],
+  "scenes": [
+    {
+      "en": "Ferrari's *296* put its turbos where no Ferrari road car had them: *inside* the V.",
+      "id": "*Ferrari 296* naruh turbonya di tempat yang belum pernah ada di mobil jalan raya Ferrari: *di dalam* V."
+    },
+    {
+      "en": "Its V6 opens its two banks to *120 degrees*, far wider than most V6 engines.",
+      "id": "V6-nya membuka dua baris silinder sampai *120 derajat*, jauh lebih lebar dari kebanyakan V6."
+    },
+    {
+      "en": "That wide gap leaves *room in the middle* for two turbochargers.",
+      "id": "Celah lebar itu menyisakan *ruang di tengah* untuk dua turbo."
+    },
+    {
+      "en": "Exhaust leaves each bank on the *inside*, straight into its turbo, through very *short pipes*.",
+      "id": "Gas buang keluar dari sisi *dalam* tiap baris, langsung ke turbonya, lewat *pipa yang sangat pendek*."
+    },
+    {
+      "en": "Less pipe means the exhaust reaches the turbines *sooner*, so boost builds quickly.",
+      "id": "Pipa pendek bikin gas buang lebih *cepat* sampai ke turbin, jadi boost cepat naik."
+    },
+    {
+      "en": "And with the turbos in the middle, the whole engine stays *compact*.",
+      "id": "Dan dengan turbo di tengah, mesinnya jadi lebih *ringkas*."
+    },
+    {
+      "en": "A 120-degree V6, or a classic V8: *which* would you pick?",
+      "id": "V6 120 derajat, atau V8 klasik: kamu *pilih mana*?"
+    }
+  ]
+}

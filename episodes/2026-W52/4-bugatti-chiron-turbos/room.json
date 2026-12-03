@@ -1,0 +1,17 @@
+{
+  "strategist": "Car fans know the Chiron as 'the 1,500 hp car with four turbos'. Learning it switches two off flips that belief, and the sequential trick explains turbo lag to anyone with a turbo car.",
+  "creativeDirector": "Frame 1: the four-turbo rack, label 'Bugatti Chiron'; cut to the turbo rack with two turbos cold. Slow motion as turbos 3 and 4 spin up at 3,800 rpm. Last frame: car with tag No. 040. No generated model of this product yet, so per CLAUDE.md no generic vehicle carries its name: the product is named on the four-turbo rack.",
+  "artDirector": "The first pair glows hot and spins; the second pair stays dark until scene 5. HUD lines show exhaust going into the active pair only.",
+  "copywriter": "Hook: 'The Bugatti Chiron has four turbos. At low revs, it keeps two of them switched off.' Title: 'Bugatti's Chiron has four turbos and keeps two switched off 🤯'. Close (send): 'Send this to someone who thinks more turbos is always better.'",
+  "storyboard": [
+    "The four-turbo rack, label Bugatti Chiron; cut to the 2 x 2 turbo rack, label 2 turbos off",
+    "The engine bank, label 8-litre W16; cut to all four turbos, exhaust HUD line",
+    "All four spinning slowly, boost readout barely moving, label Turbo lag",
+    "Exhaust lines into the first pair, which spool fast, labels Just two turbos and Fast spool",
+    "Slow motion: second pair spins up, rpm readout to 3,800, label Turbos 3 & 4 join",
+    "All four spinning; cut wide to the four-turbo rack, label Linear push",
+    "The four-turbo rack from the other side, paper tag No. 040"
+  ],
+  "producer": "Reuses Car, Turbo, HudLine, Readout and the new EngineBank (V of 4 inside the car as a stand-in for the W16). Four Turbo models cost a little; no new lights. The generic Car/Motorcycle no longer carries the product name (CLAUDE.md).",
+  "intern": "Sticking to what Bugatti's press kit says (two turbos at launch, all four from about 3,800 rpm) and not claiming the exact valve layout. Send line for the turbo crowd."
+}

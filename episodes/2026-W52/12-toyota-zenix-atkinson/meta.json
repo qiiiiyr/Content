@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Toyota's Innova Zenix Hybrid wastes compression on purpose 🤯 #shorts",
+    "id": "Mesin Innova Zenix Hybrid sengaja 'buang' kompresi 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Toyota Kijang Innova Zenix Hybrid's 2.0-litre engine runs the Atkinson cycle: the intake valve closes late, so some mix is pushed back and the squeeze is shorter than the power stroke. Toyota quotes 41% thermal efficiency; the electric motor fills the low-rev gap, 186 PS combined.",
+    "id": "Mesin 2.0 liter Toyota Kijang Innova Zenix Hybrid pakai siklus Atkinson: klep isap telat menutup, jadi sebagian campuran terdorong balik dan langkah kompresinya lebih pendek dari langkah usaha. Efisiensi termal 41%; motor listrik menutup kekurangan di putaran bawah, total 186 PS."
+  },
+  "hashtags": [
+    "innovazenix",
+    "toyota",
+    "hybrid",
+    "atkinson",
+    "engineering"
+  ],
+  "sources": [
+    "https://auto2000.co.id/review-produk/mesin-innova-zenix-hybrid",
+    "https://otomotifnet.gridoto.com/read/234343684/tak-dikira-mesin-toyota-innova-zenix-hybrid-2022-pakai-teknologi-ini",
+    "https://www.gridoto.com/read/223582013/toyota-kijang-innova-zenix-hybrid-ada-versi-non-hybrid-ini-spek-mesinnya"
+  ],
+  "scenes": [
+    {
+      "en": "The *Innova Zenix Hybrid's* engine throws away compression *on purpose*. That's how it saves fuel.",
+      "id": "Mesin *Innova Zenix Hybrid* sengaja *membuang* kompresi. Justru itu yang bikin irit."
+    },
+    {
+      "en": "It runs the *Atkinson cycle*: the intake valve closes *late*, while the piston is already rising.",
+      "id": "Dia pakai *siklus Atkinson*: klep isap menutup *telat*, saat piston sudah naik."
+    },
+    {
+      "en": "Some of the mix gets *pushed back out*, so the squeeze is *shorter*.",
+      "id": "Sebagian campuran *terdorong keluar lagi*, jadi langkah kompresinya *lebih pendek*."
+    },
+    {
+      "en": "But the power stroke still uses the *whole cylinder*. The gas expands further and gives more of its energy.",
+      "id": "Tapi langkah usahanya tetap pakai *seluruh silinder*. Gas mengembang lebih jauh dan tenaganya lebih banyak terpakai."
+    },
+    {
+      "en": "Toyota says this 2.0-litre turns *41 percent* of the fuel's heat into work.",
+      "id": "Toyota bilang mesin 2.0 liter ini mengubah *41 persen* panas bensin jadi tenaga."
+    },
+    {
+      "en": "The catch is less punch at low revs. The *electric motor* fills that gap: *186 PS* combined.",
+      "id": "Kekurangannya, tarikan bawah lebih lemah. *Motor listrik* yang menutupinya: total *186 PS*."
+    },
+    {
+      "en": "Send this to someone choosing between the *Zenix hybrid* and the petrol one.",
+      "id": "Kirim ini ke temanmu yang lagi bingung pilih *Zenix hybrid* atau bensin."
+    }
+  ]
+}

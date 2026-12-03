@@ -1,0 +1,54 @@
+{
+  "theme": "car-safety-tech",
+  "test": true,
+  "title": {
+    "en": "Volvo built an airbag for the person outside the car 😳 #shorts",
+    "id": "Volvo bikin airbag buat orang di luar mobil 😳 #shorts"
+  },
+  "description": {
+    "en": "The Volvo V40's pedestrian airbag: sensors in the front bumper feel contact with a person; between 20 and 50 km/h the bonnet's rear edge is released and lifted by an airbag that covers the base of the windscreen and the A-pillars, in under 100 ms.",
+    "id": "Airbag pejalan kaki Volvo V40: sensor di bemper depan merasakan benturan dengan orang; di 20 sampai 50 km/jam ujung belakang kap mesin dilepas dan diangkat airbag yang menutupi bawah kaca depan dan pilar A, kurang dari 100 milidetik."
+  },
+  "hashtags": [
+    "volvo",
+    "airbag",
+    "carsafety",
+    "cars",
+    "engineering"
+  ],
+  "sources": [
+    "https://www.volvocars.com/intl/media/press-releases/3D8EC64235423079/",
+    "https://developer.volvocars.com/assets/eva/2010-2019/Jakobsson_et_al_PAT_ESV_2013_1.pdf",
+    "https://volvocars.com/sg/support/car/v40/article/7fceb4e7544b4fbbc0a801e800b0ef6b"
+  ],
+  "scenes": [
+    {
+      "en": "The *Volvo V40* has an airbag that isn't for you. It's for the *person you hit*.",
+      "id": "*Volvo V40* punya airbag yang bukan buat kamu. Tapi buat *orang yang tertabrak*."
+    },
+    {
+      "en": "*Sensors* in the front bumper feel the moment it touches a person's *legs*.",
+      "id": "*Sensor* di bemper depan merasakan saat bemper menyentuh *kaki* orang."
+    },
+    {
+      "en": "It only works between *20 and 50 km/h*, the speeds of town driving.",
+      "id": "Sistemnya aktif cuma di *20 sampai 50 km/jam*, kecepatan di dalam kota."
+    },
+    {
+      "en": "The back edge of the *bonnet* is released, and the airbag pushes it *up*.",
+      "id": "Ujung belakang *kap mesin* dilepas, lalu airbag mendorongnya *naik*."
+    },
+    {
+      "en": "The bag unfolds over the base of the *windscreen* and the *pillars*, where a head would hit hardest.",
+      "id": "Kantongnya mengembang menutupi bawah *kaca depan* dan *pilar*, bagian paling keras kalau kepala terbentur."
+    },
+    {
+      "en": "From the trigger to a full airbag takes less than *0.1 seconds*.",
+      "id": "Dari sensor sampai airbag penuh, kurang dari *0,1 detik*."
+    },
+    {
+      "en": "Send this to the friend who *never looks* before crossing.",
+      "id": "Kirim ini ke temanmu yang *nggak pernah nengok* sebelum nyebrang."
+    }
+  ]
+}

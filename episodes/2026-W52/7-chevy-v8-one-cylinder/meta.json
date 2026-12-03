@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Chevy's Silverado V8 sometimes runs on just one cylinder 🤯 #shorts",
+    "id": "V8 Chevrolet Silverado kadang jalan pakai satu silinder 🤯 #shorts"
+  },
+  "description": {
+    "en": "GM's Dynamic Fuel Management lets the Chevrolet Silverado's V8 switch off any cylinder, in 17 patterns, down to a single one, changing which cylinders work from cycle to cycle. Shut cylinders keep their valves closed and get no fuel.",
+    "id": "Dynamic Fuel Management GM bikin V8 Chevrolet Silverado bisa mematikan silinder mana saja, 17 pola, sampai tinggal satu, dan bisa ganti silinder yang kerja tiap siklus. Silinder yang mati klepnya tertutup dan nggak dapat bensin."
+  },
+  "hashtags": [
+    "chevrolet",
+    "silverado",
+    "v8",
+    "engine",
+    "engineering"
+  ],
+  "sources": [
+    "https://gm-techlink.com/?p=10122",
+    "https://www.wardsauto.com/2019-10-best-engines/2019-winner-chevy-silverado-62l-ohv-v-8-dfm",
+    "https://www.cars.com/articles/chevrolets-new-cylinder-deactivation-system-is-a-game-changer-454809"
+  ],
+  "scenes": [
+    {
+      "en": "The V8 in a *Chevy Silverado* can run on just *one cylinder*.",
+      "id": "V8 di *Chevrolet Silverado* bisa jalan cuma pakai *satu silinder*."
+    },
+    {
+      "en": "Cruising on a flat road needs little power. Firing all eight would *waste fuel*.",
+      "id": "Jalan santai di jalan datar butuh tenaga kecil. Menyalakan delapan silinder itu *buang bensin*."
+    },
+    {
+      "en": "Older systems could only switch between 8 and 4. GM's *Dynamic Fuel Management* can shut off *any* cylinder.",
+      "id": "Sistem lama cuma bisa pindah 8 ke 4. *Dynamic Fuel Management* GM bisa mematikan silinder *mana saja*."
+    },
+    {
+      "en": "A switched-off cylinder keeps its *valves shut* and gets *no fuel*. It just coasts along.",
+      "id": "Silinder yang dimatikan *kleppnya tetap tertutup* dan *nggak dapat bensin*. Dia cuma ikut berputar."
+    },
+    {
+      "en": "The computer picks from *17 patterns*, and can change which cylinders work from one cycle to the next.",
+      "id": "Komputer memilih dari *17 pola*, dan bisa ganti silinder yang kerja dari satu siklus ke siklus berikutnya."
+    },
+    {
+      "en": "Need more power? It brings cylinders *back* as the load rises.",
+      "id": "Butuh tenaga? Silinder *dihidupkan lagi* begitu beban naik."
+    },
+    {
+      "en": "Would you want a V8 that sometimes runs as a *one-cylinder*? *Yes or no*?",
+      "id": "Kamu mau V8 yang kadang jadi *satu silinder*? *Iya atau nggak*?"
+    }
+  ]
+}

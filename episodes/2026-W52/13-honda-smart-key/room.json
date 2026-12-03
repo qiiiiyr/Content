@@ -1,0 +1,17 @@
+{
+  "strategist": "Motorcycle theft is a daily worry in Indonesia, and Vario 160 and PCX 160 owners carry this key without knowing why it protects them. Trust in keyless keys is a natural argument for comments.",
+  "creativeDirector": "Frame 1: the scooter's parts only (engine, control unit, engine computer, indicator lamps), engine dark, 'Honda Vario 160' on the engine computer (no Vario 160 model yet); cut close, label 'Engine refuses'. Slow motion as the code matches and the computer turns green. Last frame: the running engine with tag No. 049.",
+  "artDirector": "The key's gold chip glows; radio rings travel from the scooter to the key and back; the control unit glows cyan and the engine computer green when the code matches; a red key for the wrong-key act.",
+  "copywriter": "Hook: 'Without its key nearby, a Honda Vario 160 simply refuses to start.' Title: 'Honda's Vario 160 won't start without a secret code from its key 👀'. Close (question): 'Smart key or old metal key: which do you trust more?'",
+  "storyboard": [
+    "Engine and control boxes, engine dark, label Honda Vario 160 on the engine computer; cut close, label Engine refuses",
+    "The key fob close, label Smart Key; cut as its chip lights, label Secret ID code",
+    "Radio ring from the control unit to the key and back, labels Smart Control Unit and The key answers",
+    "Slow motion: code matches, HUD line to the engine computer which turns green, engine starts",
+    "A red wrong key, ring goes out, no answer, label Engine stays dead",
+    "Wide: indicator lamps flash, sound rings spread, labels Answer Back and Not GPS",
+    "Engine running from the other side, paper tag No. 049"
+  ],
+  "producer": "Reuses Engine, HudLine, ringPath. Local key fob and two control boxes; two flashing point lights only in scene 6. No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
+  "intern": "Test episode for car-safety-tech (anti-theft counts as safety tech). Kept to the manual's wording: shared ID between key, control unit and engine computer."
+}

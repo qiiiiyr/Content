@@ -1,0 +1,17 @@
+{
+  "strategist": "NMAX riders see the 'VVA' light come on and rarely know what moved. It is a secret inside the bike they own, the format that got our best Indonesian numbers.",
+  "creativeDirector": "Frame 1: the engine with its VVA camshaft, labelled 'Yamaha NMAX · VVA' (no NMAX model yet), an rpm counter rising to 6,000. Slow motion as the tall lobe throws the valve wide. Last frame: the engine with tag No. 041.",
+  "artDirector": "Gentle lobe glows, then the tall lobe, then the brass rocker sliding across. The intake valve glows when it opens; the exhaust valve glows once to show it is unchanged.",
+  "copywriter": "Hook: 'Yamaha's NMAX changes its engine's character at 6,000 rpm. Here's the switch.' Title: 'Yamaha's NMAX swaps to a wilder camshaft at 6,000 rpm 👀'. Close (question): 'Have you ever caught the VVA light on? Yes or no?'",
+  "storyboard": [
+    "Engine and camshaft, label Yamaha NMAX · VVA; cut to the cam and valve, rpm readout to 6,000",
+    "Camshaft close, gentle lobe in focus, cut to the tall lobe in focus",
+    "Rocker on the gentle lobe, cut low to the intake valve opening a little",
+    "Rocker slides onto the tall lobe, rpm readout crosses 6,000",
+    "Slow motion: intake valve opens wide, air beads rush in",
+    "Exhaust valve in focus, label Exhaust: unchanged; cut wide to the engine, label VVA light on",
+    "Engine from the other side, paper tag No. 041"
+  ],
+  "producer": "Reuses Engine, Stream, Readout. Local camshaft with two lobes and a sliding rocker (6 meshes). Render cost unchanged. No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
+  "intern": "Kept the mechanism to what Yamaha and the service-centre source say: two intake profiles, switch near 6,000 rpm, exhaust unchanged. Did not name the solenoid parts we could not source."
+}
