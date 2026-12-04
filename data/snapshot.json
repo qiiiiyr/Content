@@ -1,37 +1,37 @@
 {
- "at": "2026-12-03T03:06:14.273Z",
+ "at": "2026-12-04T04:43:49.951Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
-   "followers": 16,
-   "views": 25626,
-   "posts": 24
+   "followers": 19,
+   "views": 27959,
+   "posts": 26
   },
   {
    "lang": "en",
    "platform": "instagram",
    "name": "@cutawayen",
    "followers": 4,
-   "views": 15458,
-   "posts": 30
+   "views": 17070,
+   "posts": 32
   },
   {
    "lang": "id",
    "platform": "youtube",
    "name": "CutawayID",
-   "followers": 9,
-   "views": 24945,
-   "posts": 23
+   "followers": 10,
+   "views": 28613,
+   "posts": 25
   },
   {
    "lang": "id",
    "platform": "instagram",
    "name": "@cutawayid",
    "followers": 5,
-   "views": 14360,
-   "posts": 28
+   "views": 15891,
+   "posts": 30
   }
  ],
  "posts": [
@@ -152,7 +152,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/LkvBdKHJpkM",
    "postedAt": "2026-11-26T18:11:55.025Z",
-   "views": 1250,
+   "views": 1251,
    "likes": 20,
    "comments": 0
   },
@@ -185,7 +185,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/VoTuhMC0VhU",
    "postedAt": "2026-11-27T23:11:40.018Z",
-   "views": 11,
+   "views": 12,
    "likes": 0,
    "comments": 0
   },
@@ -196,7 +196,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/CB7ZWNi6G9o",
    "postedAt": "2026-11-28T18:11:40.920Z",
-   "views": 1250,
+   "views": 1251,
    "likes": 13,
    "comments": 0
   },
@@ -207,7 +207,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/2NQbeIsoODc",
    "postedAt": "2026-11-28T23:11:40.169Z",
-   "views": 1365,
+   "views": 1366,
    "likes": 20,
    "comments": 0
   },
@@ -218,7 +218,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/_3ciP8RbPw8",
    "postedAt": "2026-11-29T18:11:46.666Z",
-   "views": 1266,
+   "views": 1278,
    "likes": 15,
    "comments": 0
   },
@@ -229,7 +229,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/bozqLeFhCyg",
    "postedAt": "2026-11-29T23:11:45.115Z",
-   "views": 1272,
+   "views": 1283,
    "likes": 22,
    "comments": 0
   },
@@ -240,7 +240,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/B4X-Lw3h3Ig",
    "postedAt": "2026-11-30T18:13:36.301Z",
-   "views": 1282,
+   "views": 1290,
    "likes": 20,
    "comments": 0
   },
@@ -251,7 +251,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/XaLVVOXJIUc",
    "postedAt": "2026-11-30T23:11:37.004Z",
-   "views": 12,
+   "views": 14,
    "likes": 0,
    "comments": 0
   },
@@ -262,8 +262,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/mL2YYrtKmow",
    "postedAt": "2026-12-01T18:15:14.846Z",
-   "views": 294,
-   "likes": 3,
+   "views": 395,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -273,7 +273,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/7vleKA3I7Cc",
    "postedAt": "2026-12-01T23:12:03.883Z",
-   "views": 1341,
+   "views": 1351,
    "likes": 22,
    "comments": 0
   },
@@ -284,8 +284,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/ahlSSvDza8Q",
    "postedAt": "2026-12-02T18:12:03.609Z",
-   "views": 1039,
-   "likes": 18,
+   "views": 1048,
+   "likes": 17,
    "comments": 0
   },
   {
@@ -295,8 +295,30 @@
    "platform": "youtube",
    "url": "https://youtu.be/K0lyjj1mhJU",
    "postedAt": "2026-12-02T23:11:39.648Z",
-   "views": 1054,
-   "likes": 29,
+   "views": 1345,
+   "likes": 38,
+   "comments": 1
+  },
+  {
+   "id": "2026-W51/2-honda-offset-cylinder",
+   "title": "Honda puts the cylinder off-centre in its scooters, on purpose 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/t7zHoV37fjI",
+   "postedAt": "2026-12-03T18:11:49.584Z",
+   "views": 1107,
+   "likes": 36,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/3-mercedes-presafe-sound",
+   "title": "Mercedes plays noise into your ears right before a crash 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/VnwanSAhRzY",
+   "postedAt": "2026-12-03T23:12:23.159Z",
+   "views": 778,
+   "likes": 40,
    "comments": 0
   },
   {
@@ -642,10 +664,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYBcnNJ0Yc/",
    "postedAt": "2026-11-30T18:13:40.740Z",
-   "views": 1702,
+   "views": 1735,
    "likes": 39,
    "comments": 0,
-   "reach": 1430,
+   "reach": 1466,
    "saves": 5,
    "shares": 4
   },
@@ -656,10 +678,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYjjJqgrc7/",
    "postedAt": "2026-11-30T23:11:40.416Z",
-   "views": 1453,
+   "views": 1455,
    "likes": 26,
    "comments": 0,
-   "reach": 1212,
+   "reach": 1216,
    "saves": 1,
    "shares": 7
   },
@@ -670,10 +692,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgambjthUGX/",
    "postedAt": "2026-12-01T18:15:18.597Z",
-   "views": 2019,
-   "likes": 33,
+   "views": 2055,
+   "likes": 35,
    "comments": 2,
-   "reach": 1704,
+   "reach": 1732,
    "saves": 6,
    "shares": 19
   },
@@ -684,7 +706,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgbIZYuxLsy/",
    "postedAt": "2026-12-01T23:12:08.176Z",
-   "views": 1314,
+   "views": 1316,
    "likes": 24,
    "comments": 0,
    "reach": 1085,
@@ -698,10 +720,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgdK3QwvmA0/",
    "postedAt": "2026-12-02T18:12:08.125Z",
-   "views": 1344,
-   "likes": 18,
+   "views": 1392,
+   "likes": 19,
    "comments": 0,
-   "reach": 1117,
+   "reach": 1162,
    "saves": 2,
    "shares": 3
   },
@@ -715,7 +737,35 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "reach": 0,
+   "reach": 1,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/8-yamaha-crossplane",
+   "title": "Yamaha's R1 fires its cylinders unevenly, on purpose 😳",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgfvo4uK_wY/",
+   "postedAt": "2026-12-03T18:11:54.169Z",
+   "views": 1364,
+   "likes": 42,
+   "comments": 0,
+   "reach": 1166,
+   "saves": 4,
+   "shares": 2
+  },
+  {
+   "id": "2026-W51/9-honda-vario-cvt",
+   "title": "Honda's Vario changes gear without having any gears 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DggSCB2P6ig/",
+   "postedAt": "2026-12-03T23:12:28.875Z",
+   "views": 127,
+   "likes": 0,
+   "comments": 0,
+   "reach": 113,
    "saves": 0,
    "shares": 0
   },
@@ -770,7 +820,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/nGP-bFscOZY",
    "postedAt": "2026-11-22T14:36:28.716Z",
-   "views": 1346,
+   "views": 1347,
    "likes": 12,
    "comments": 0
   },
@@ -803,7 +853,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/cnQEtLNVzvs",
    "postedAt": "2026-11-25T13:11:50.227Z",
-   "views": 1344,
+   "views": 1346,
    "likes": 14,
    "comments": 0
   },
@@ -891,7 +941,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vTzN60jwHaU",
    "postedAt": "2026-11-29T05:11:36.629Z",
-   "views": 1596,
+   "views": 1600,
    "likes": 16,
    "comments": 0
   },
@@ -902,7 +952,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/36gOVHJX9WM",
    "postedAt": "2026-11-29T13:12:16.621Z",
-   "views": 1226,
+   "views": 1233,
    "likes": 12,
    "comments": 0
   },
@@ -913,7 +963,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jhAJxEP5HkY",
    "postedAt": "2026-11-30T05:11:47.644Z",
-   "views": 1415,
+   "views": 1433,
    "likes": 11,
    "comments": 0
   },
@@ -924,7 +974,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/mLsZBn27-Ag",
    "postedAt": "2026-11-30T13:11:39.832Z",
-   "views": 1135,
+   "views": 1141,
    "likes": 9,
    "comments": 0
   },
@@ -935,7 +985,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/qNfpqTJaxDI",
    "postedAt": "2026-12-01T05:11:36.662Z",
-   "views": 1217,
+   "views": 1219,
    "likes": 13,
    "comments": 0
   },
@@ -946,8 +996,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/4Bags3VUj7g",
    "postedAt": "2026-12-01T13:11:39.924Z",
-   "views": 982,
-   "likes": 5,
+   "views": 1017,
+   "likes": 6,
    "comments": 0
   },
   {
@@ -957,8 +1007,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/gj8O56kKf90",
    "postedAt": "2026-12-02T05:11:44.571Z",
-   "views": 1189,
-   "likes": 7,
+   "views": 1200,
+   "likes": 8,
    "comments": 0
   },
   {
@@ -968,7 +1018,29 @@
    "platform": "youtube",
    "url": "https://youtu.be/jou_c4sMbwI",
    "postedAt": "2026-12-02T13:13:08.057Z",
-   "views": 2,
+   "views": 1727,
+   "likes": 27,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/1-mazda-skyactiv-x",
+   "title": "Mazda bikin mesin bensin yang nyala kayak diesel 🤯",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/jJr1-YazNoE",
+   "postedAt": "2026-12-03T05:11:53.677Z",
+   "views": 1856,
+   "likes": 46,
+   "comments": 1
+  },
+  {
+   "id": "2026-W51/2-honda-offset-cylinder",
+   "title": "Silinder skutik Honda sengaja dibikin nggak di tengah 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/Y9qYIJSjg0U",
+   "postedAt": "2026-12-03T13:11:49.036Z",
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -1287,10 +1359,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgWn-vzqQb1/",
    "postedAt": "2026-11-30T05:11:50.865Z",
-   "views": 1506,
-   "likes": 29,
+   "views": 1508,
+   "likes": 30,
    "comments": 0,
-   "reach": 1145,
+   "reach": 1148,
    "saves": 2,
    "shares": 1
   },
@@ -1301,10 +1373,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgXe5duihqF/",
    "postedAt": "2026-11-30T13:11:43.028Z",
-   "views": 144,
+   "views": 145,
    "likes": 3,
    "comments": 0,
-   "reach": 121,
+   "reach": 122,
    "saves": 0,
    "shares": 0
   },
@@ -1315,10 +1387,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgZMwC6hlFT/",
    "postedAt": "2026-12-01T05:11:40.501Z",
-   "views": 5323,
+   "views": 5344,
    "likes": 120,
    "comments": 2,
-   "reach": 3989,
+   "reach": 4003,
    "saves": 20,
    "shares": 5
   },
@@ -1329,10 +1401,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgaDsAWAYoW/",
    "postedAt": "2026-12-01T13:11:43.317Z",
-   "views": 1445,
+   "views": 1446,
    "likes": 33,
    "comments": 0,
-   "reach": 1186,
+   "reach": 1187,
    "saves": 1,
    "shares": 0
   },
@@ -1343,10 +1415,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgbxj6MRlY7/",
    "postedAt": "2026-12-02T05:11:48.589Z",
-   "views": 1641,
+   "views": 1667,
    "likes": 33,
    "comments": 2,
-   "reach": 1307,
+   "reach": 1333,
    "saves": 2,
    "shares": 0
   },
@@ -1357,11 +1429,39 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgcoykghMZG/",
    "postedAt": "2026-12-02T13:13:12.172Z",
-   "views": 136,
+   "views": 142,
    "likes": 0,
    "comments": 0,
-   "reach": 125,
+   "reach": 131,
    "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/6-ducati-desmo",
+   "title": "Katup mesin Ducati ditarik sampai nutup, bukan cuma pakai per 😳",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgeWYGTBZY0/",
+   "postedAt": "2026-12-03T05:11:57.890Z",
+   "views": 1325,
+   "likes": 13,
+   "comments": 0,
+   "reach": 1128,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/7-koenigsegg-freevalve",
+   "title": "Mesin 3 silinder Koenigsegg 600 hp, tanpa noken as 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgfNTJoRC7O/",
+   "postedAt": "2026-12-03T13:11:53.526Z",
+   "views": 149,
+   "likes": 4,
+   "comments": 0,
+   "reach": 128,
+   "saves": 1,
    "shares": 0
   }
  ],
@@ -1785,6 +1885,34 @@
    "platform": "instagram",
    "followers": 5,
    "views": 14360
+  },
+  {
+   "date": "2026-12-04",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 19,
+   "views": 27959
+  },
+  {
+   "date": "2026-12-04",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 4,
+   "views": 17070
+  },
+  {
+   "date": "2026-12-04",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 10,
+   "views": 28613
+  },
+  {
+   "date": "2026-12-04",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 5,
+   "views": 15891
   }
  ]
 }
