@@ -1,0 +1,17 @@
+{
+  "strategist": "A perfect belief-flip hook (\"a needle was too slow\") with an actual number on screen; the Readout does the work.",
+  "creativeDirector": "Frame 1 names 'Lexus LFA · V10' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: whole mechanism lit. Act 2: whole mechanism lit. Act 3: piston glows. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Lexus LFA has a digital rev counter because a needle was too slow.' Title: 'Lexus built a digital rev counter because needles were too slow 🤯'. Close (question): 'A gauge that was too slow. Digital or analogue, which do you prefer?'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Lexus LFA · V10",
+    "Shot A orbits the mechanism, cut to a closer shot; label 0.6 seconds",
+    "Shot A orbits the mechanism, cut to a closer shot; label Light moving parts",
+    "Shot A orbits the mechanism, cut to a closer shot; label Needle would lag",
+    "Shot A orbits the mechanism, cut to a closer shot; label TFT rev counter",
+    "Shot A orbits the mechanism, cut to a closer shot; label Looks analogue",
+    "Shot A orbits the mechanism, cut to a closer shot; label Lexus LFA"
+  ],
+  "producer": "Uses engine from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for LFA; every claim is from the listed sources, hedged where they differ."
+}

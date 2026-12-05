@@ -1,0 +1,17 @@
+{
+  "strategist": "A history story with a counter-intuitive twist (the brake pedal is on the right, the gas is a hand lever); the planetary gear explains it.",
+  "creativeDirector": "Frame 1 names 'Ford Model T · 3 pedals' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: whole mechanism lit. Act 2: whole mechanism lit. Act 3: whole mechanism lit. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Ford Model T had no gear lever. Three pedals did everything.' Title: 'Ford’s Model T had no gear lever, just three pedals 😳'. Close (send): 'Send this to a friend who thinks driving a manual is hard.'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Ford Model T · 3 pedals",
+    "Shot A orbits the mechanism, cut to a closer shot; label Planetary gears",
+    "Shot A orbits the mechanism, cut to a closer shot; label Pedal clamps a band",
+    "Shot A orbits the mechanism, cut to a closer shot; label Low gear",
+    "Shot A orbits the mechanism, cut to a closer shot; label High gear",
+    "Shot A orbits the mechanism, cut to a closer shot; label Brake is a pedal",
+    "Shot A orbits the mechanism, cut to a closer shot; label Ford Model T"
+  ],
+  "producer": "Uses planet from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Test episode for vehicle-history. Chosen for Model T; every claim is from the listed sources, hedged where they differ."
+}

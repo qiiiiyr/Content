@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Toyota gives each cylinder two fuel injectors 🤯 #shorts",
+    "id": "Toyota kasih tiap silinder dua injektor bensin 🤯 #shorts"
+  },
+  "description": {
+    "en": "Toyota’s D-4S system fits two injectors to each cylinder: a direct injector in the combustion chamber and a port injector in the intake. Port fuel washes the intake valves; direct injection helps at high load.",
+    "id": "Sistem D-4S Toyota memasang dua injektor per silinder: injektor langsung di ruang bakar dan injektor di saluran masuk. Bensin dari saluran masuk membersihkan katup hisap; injeksi langsung membantu di beban tinggi."
+  },
+  "hashtags": [
+    "toyota",
+    "d4s",
+    "fuelinjection",
+    "enginetech",
+    "mobil"
+  ],
+  "sources": [
+    "https://www.wardsauto.com/toyota/toyota-v-6-twice-injected-with-innovation",
+    "https://www.sema.org/news-media/enews/2007/31/twin-injection-engine-one-10-best-says-wards",
+    "https://www.enginelabs.com/news/video-why-manufacturers-are-using-both-port-and-direct-injection/"
+  ],
+  "scenes": [
+    {
+      "en": "Toyota’s *D-4S* gives every cylinder *two* fuel injectors.",
+      "id": "*D-4S* dari Toyota memberi tiap silinder *dua* injektor bensin."
+    },
+    {
+      "en": "One injects fuel straight into the *combustion chamber*. The other sprays into the *intake port*.",
+      "id": "Satu menyemprot langsung ke *ruang bakar*. Satu lagi menyemprot ke *saluran masuk*."
+    },
+    {
+      "en": "*Direct* injection cools the chamber as fuel turns to vapour, which suits *hard driving*.",
+      "id": "Injeksi *langsung* mendinginkan ruang bakar saat bensin menguap, cocok untuk *beban berat*."
+    },
+    {
+      "en": "*Port* injection sprays the intake valve, mixing fuel and air for a smooth, *clean burn*.",
+      "id": "Injeksi *saluran masuk* menyemprot ke katup hisap, mencampur bensin dan udara untuk pembakaran *bersih* dan halus."
+    },
+    {
+      "en": "Port fuel also *washes the valves*, which direct-only engines can’t do, so *carbon* builds up less.",
+      "id": "Bensin dari saluran masuk juga *mencuci katup*, hal yang tidak bisa dilakukan mesin injeksi langsung saja, jadi *kerak karbon* lebih sedikit."
+    },
+    {
+      "en": "The computer picks one, the other, or both, depending on *load and rpm*.",
+      "id": "Komputer memilih salah satu atau keduanya, tergantung *beban dan putaran*."
+    },
+    {
+      "en": "Two injectors per cylinder: *worth it*, or *too complicated*?",
+      "id": "Dua injektor per silinder: *layak*, atau *terlalu ribet*?"
+    }
+  ]
+}

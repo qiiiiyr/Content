@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Suzuki Ertiga Hybrid starts and charges with one motor 🤯 #shorts",
+    "id": "Suzuki Ertiga Hybrid nyalain & ngecas pakai satu motor 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Suzuki Ertiga Hybrid is a mild hybrid: an Integrated Starter Generator replaces the starter motor and the alternator. It restarts the engine, adds a push when you accelerate and recharges a small battery as you slow down.",
+    "id": "Suzuki Ertiga Hybrid adalah mild hybrid: Integrated Starter Generator menggantikan motor starter dan alternator. Ia menyalakan ulang mesin, membantu tenaga saat akselerasi, dan mengisi baterai kecil saat kamu melambat."
+  },
+  "hashtags": [
+    "suzuki",
+    "ertiga",
+    "hybrid",
+    "mobilindonesia",
+    "isg"
+  ],
+  "sources": [
+    "https://oto.detik.com/mobil/d-6121113/cara-kerja-teknologi-hybrid-di-suzuki-ertiga",
+    "https://www.gridoto.com/amp/223345868/suzuki-smart-hybrid-di-ertiga-baru-apa-bedanya-dengan-hybrid-lain?page=all",
+    "https://www.marutisuzuki.com/arenaworld/articles/isg-at-the-heart-of-smart-hybrid-technology"
+  ],
+  "scenes": [
+    {
+      "en": "The Suzuki *Ertiga Hybrid* has no separate starter and no alternator.",
+      "id": "Suzuki *Ertiga Hybrid* nggak punya motor starter dan alternator terpisah."
+    },
+    {
+      "en": "One part does both jobs: the *ISG*, short for *Integrated Starter Generator*.",
+      "id": "Satu komponen mengerjakan keduanya: *ISG*, singkatan *Integrated Starter Generator*."
+    },
+    {
+      "en": "At a stop the engine switches off. Lift the brake, and the ISG *spins it back up* in an instant.",
+      "id": "Saat berhenti mesin mati. Lepas rem, dan ISG *memutar mesin* hidup lagi seketika."
+    },
+    {
+      "en": "Floor the pedal, and it *adds a push* from a small battery, so the engine works less.",
+      "id": "Injak gas, dan ISG *menambah dorongan* dari baterai kecil, jadi mesin tidak terlalu berat bekerja."
+    },
+    {
+      "en": "Slow down, and it flips: the car’s motion *turns the ISG into a generator* that recharges.",
+      "id": "Saat melambat, fungsinya berbalik: gerak mobil *mengubah ISG jadi generator* untuk mengisi baterai."
+    },
+    {
+      "en": "It is a *mild* hybrid, so it cannot drive on battery alone. It *helps*, not replaces.",
+      "id": "Ini hybrid *ringan*, jadi nggak bisa jalan hanya dengan baterai. Fungsinya *membantu*, bukan menggantikan."
+    },
+    {
+      "en": "One motor, three jobs. *Hybrid* or *not a real hybrid*?",
+      "id": "Satu motor, tiga tugas. *Hybrid* atau *bukan hybrid beneran*?"
+    }
+  ]
+}

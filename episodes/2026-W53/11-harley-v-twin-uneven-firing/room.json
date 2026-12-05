@@ -1,0 +1,17 @@
+{
+  "strategist": "Sound is what people already love about Harleys; explaining the firing gap is a satisfying payoff, and \"send to the friend who knows by ear\" is concrete.",
+  "creativeDirector": "Frame 1 names 'Harley-Davidson V-twin' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: whole mechanism lit. Act 2: whole mechanism lit. Act 3: whole mechanism lit. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'A Harley-Davidson V-twin does not fire evenly. That is the sound.' Title: 'Harley’s V-twin fires unevenly, and that’s the sound 🤯'. Close (question): 'That uneven thump: love it or hate it?'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Harley-Davidson V-twin",
+    "Shot A orbits the mechanism, cut to a closer shot; label One crankpin",
+    "Shot A orbits the mechanism, cut to a closer shot; label Front fires",
+    "Shot A orbits the mechanism, cut to a closer shot; label 315° then 405°",
+    "Shot A orbits the mechanism, cut to a closer shot; label The thump",
+    "Shot A orbits the mechanism, cut to a closer shot; label Vibration",
+    "Shot A orbits the mechanism, cut to a closer shot; label Harley-Davidson V-twin"
+  ],
+  "producer": "Uses vtwin from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for Harley; every claim is from the listed sources, hedged where they differ."
+}

@@ -1,0 +1,17 @@
+{
+  "strategist": "A surprising \"why two?\" hook backed by Toyota, Wards and SEMA; carbon build-up is a real concern for owners.",
+  "creativeDirector": "Frame 1 names 'Toyota D-4S' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: intake glows. Act 2: head glows. Act 3: head glows. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'Toyota’s D-4S gives every cylinder two fuel injectors.' Title: 'Toyota gives each cylinder two fuel injectors 🤯'. Close (question): 'Two injectors per cylinder: worth it, or too complicated?'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Toyota D-4S",
+    "Shot A orbits the mechanism, cut to a closer shot; label Direct injector",
+    "Shot A orbits the mechanism, cut to a closer shot; label Cooling effect",
+    "Shot A orbits the mechanism, cut to a closer shot; label Port injector",
+    "Shot A orbits the mechanism, cut to a closer shot; label Washes the valves",
+    "Shot A orbits the mechanism, cut to a closer shot; label ECU chooses",
+    "Shot A orbits the mechanism, cut to a closer shot; label Toyota D-4S"
+  ],
+  "producer": "Uses engine from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for D-4S; every claim is from the listed sources, hedged where they differ."
+}

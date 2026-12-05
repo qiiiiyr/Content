@@ -1,0 +1,54 @@
+{
+  "theme": "vehicle-history",
+  "test": true,
+  "title": {
+    "en": "The 1959 Mini hid its gearbox inside the engine’s oil pan 😳 #shorts",
+    "id": "Mini 1959 menyembunyikan girboks di dalam panci oli mesin 😳 #shorts"
+  },
+  "description": {
+    "en": "Alec Issigonis turned the 1959 Mini’s engine sideways and put the gearbox in the sump below it, sharing the engine oil. Front-wheel drive and that package left about 80% of the floor for passengers and luggage.",
+    "id": "Alec Issigonis memutar mesin Mini 1959 menyamping dan menaruh girboks di panci oli di bawahnya, berbagi oli mesin. Penggerak roda depan dan susunan itu menyisakan sekitar 80% lantai untuk penumpang dan bagasi."
+  },
+  "hashtags": [
+    "mini",
+    "issigonis",
+    "carhistory",
+    "frontwheeldrive",
+    "mobilklasik"
+  ],
+  "sources": [
+    "https://www.autoexpress.co.uk/mini/89417/eight-design-innovations-that-made-the-mini",
+    "https://whichcar.com.au/features/classic-wheels/retro-1959-morris-mini-minor",
+    "https://collection.sciencemuseumgroup.org.uk/objects/co25251/sectioned-morris-mini-minor-car"
+  ],
+  "scenes": [
+    {
+      "en": "The 1959 *Mini* hid its *gearbox* inside the engine’s *oil pan*.",
+      "id": "*Mini* 1959 menyembunyikan *girboks* di dalam *panci oli* mesin."
+    },
+    {
+      "en": "Designer *Alec Issigonis* had only about *18 inches* for an engine and a gearbox.",
+      "id": "Perancang *Alec Issigonis* hanya punya sekitar *18 inci* untuk mesin dan girboks."
+    },
+    {
+      "en": "So he turned the engine *sideways*, a *transverse* layout, to save length.",
+      "id": "Jadi ia memutar mesin *menyamping*, tata letak *transversal*, untuk menghemat panjang."
+    },
+    {
+      "en": "Then he put the gears *underneath*, in the sump, sharing the *same oil*.",
+      "id": "Lalu ia menaruh gigi *di bawahnya*, di panci oli, memakai *oli yang sama*."
+    },
+    {
+      "en": "*Front-wheel drive* sent power straight to the wheels, so no shaft ran under the cabin.",
+      "id": "*Penggerak roda depan* menyalurkan tenaga langsung ke roda, jadi tidak ada poros di bawah kabin."
+    },
+    {
+      "en": "The result: about *80%* of the floor stayed for *people and bags*.",
+      "id": "Hasilnya: sekitar *80%* lantai tetap untuk *orang dan barang*."
+    },
+    {
+      "en": "The catch? Shared oil wore the gearbox. *Smart* or *risky*?",
+      "id": "Kekurangannya? Oli yang dipakai bersama membuat girboks aus. *Cerdas* atau *nekat*?"
+    }
+  ]
+}
