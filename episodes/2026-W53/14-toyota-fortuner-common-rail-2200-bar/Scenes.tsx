@@ -79,7 +79,7 @@ const S4 = ({lang}: SceneProps) => {
 			</Stage>
 			<Callout cam={cam} at={ANCHOR.engine[0]} label={lang === 'id' ? "Injektor membuka" : "Injector opens"} from={0.06} to={0.94} />
 			<TimeTag show={r.slow} lang={lang} />
-			<Readout label="Rail pressure" from={350} to={2200} unit="bar" at={[0.5, 0.2]} tag="SLOW MOTION" />
+			<Readout label="Rail pressure" from={350} to={2200} unit="bar" at={[0.2, 0.8]} tag="SLOW MOTION" />
 		</>
 	);
 };
@@ -98,7 +98,7 @@ const S5 = ({lang}: SceneProps) => {
 				<Rig kind="engine" act={act} sec={sec} focus={["head"]} mode={2} />
 			</Stage>
 			<Callout cam={cam} at={ANCHOR.engine[1]} label={lang === 'id' ? "Kabut halus" : "Fine mist"} from={0.06} to={0.94} />
-			<Readout label="Rail pressure" from={350} to={2200} unit="bar" at={[0.5, 0.2]} />
+			<Readout label="Rail pressure" from={350} to={2200} unit="bar" at={[0.2, 0.8]} />
 		</>
 	);
 };

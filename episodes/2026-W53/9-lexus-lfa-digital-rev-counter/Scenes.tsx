@@ -79,7 +79,7 @@ const S4 = ({lang}: SceneProps) => {
 			</Stage>
 			<Callout cam={cam} at={ANCHOR.engine[2]} label={lang === 'id' ? "Jarum tertinggal" : "Needle would lag"} from={0.06} to={0.94} />
 			<TimeTag show={r.slow} lang={lang} />
-			<Readout label="Engine speed" from={900} to={9000} unit="rpm" at={[0.5, 0.2]} tag="SLOW MOTION" />
+			<Readout label="Engine speed" from={900} to={9000} unit="rpm" at={[0.2, 0.8]} tag="SLOW MOTION" />
 		</>
 	);
 };
@@ -98,7 +98,7 @@ const S5 = ({lang}: SceneProps) => {
 				<Rig kind="engine" act={act} sec={sec} focus={["crank"]} mode={0} />
 			</Stage>
 			<Callout cam={cam} at={ANCHOR.engine[2]} label={lang === 'id' ? "Tachometer TFT" : "TFT rev counter"} from={0.06} to={0.94} />
-			<Readout label="Engine speed" from={900} to={9000} unit="rpm" at={[0.5, 0.2]} />
+			<Readout label="Engine speed" from={900} to={9000} unit="rpm" at={[0.2, 0.8]} />
 		</>
 	);
 };
