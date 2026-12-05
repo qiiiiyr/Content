@@ -1,17 +1,17 @@
 {
   "strategist": "Millions of Indonesians start a Vario or BeAT every morning and never wonder why it's silent while old scooters went 'bletak'. Owning the bike makes it personal; the Honda offset-cylinder Reel (4,232 ID views) proved Honda scooter secrets travel.",
-  "creativeDirector": "Frame 1: the ACG large and spinning, labelled 'Honda Vario · ACG' (no Vario model yet, so no generic scooter carries the name). Slow motion on the moment the coils pull the magnets round. Last frame: the ACG with the paper tag No. 037.",
+  "creativeDirector": "Frame 1: the generated Honda Vario model as glass, engine running inside, label 'Honda Vario'; cut to the ACG spinning. Slow motion on the moment the coils pull the magnets round. Last frame: the Vario with the paper tag No. 037.",
   "artDirector": "Act 1 the old starter gear in steel and brass, the clash lit by a flash. Act 2 the magnet bell glows, then slides back so the copper coils glow. Act 3 the scooter whole again.",
   "copywriter": "Hook: 'Press start on a Honda Vario: no grinding. That's because it has no starter motor.' Title: 'Honda's Vario has no starter motor. So what starts it? 🤯'. Close (question): 'Could you hear the difference? Yes or no?'",
   "storyboard": [
-    "ACG large and spinning, label Honda Vario · ACG; cut closer, label No starter motor",
+    "Glass Vario, slow push-in, label Honda Vario; cut to the ACG spinning, label No starter motor",
     "Old starter: small gear slides into the big crank gear and clashes; cut close on the teeth, label Clack",
     "The ACG and a battery; cut, a HUD line from the battery, labels ACG and Charges the battery",
     "Magnet bell slides open (focus magnets), cut to the copper coils (focus coils)",
     "Battery line lights the coils, slow motion as the magnets start turning, SLOW MOTION tag",
-    "Power flows back from the coils to the battery; cut wide to the ACG turning with the engine",
-    "Wide on the ACG, paper tag No. 037"
+    "Power flows back from the coils to the battery; cut to the whole Vario running",
+    "Wide orbit of the glass Vario, paper tag No. 037"
   ],
-  "producer": "Reuses Engine, Gear, HudLine, ringPath. New local part: Acg (coils and magnet bell, a few dozen boxes) and a battery box; no new lights beyond one flash, render cost unchanged. No generic scooter model: CLAUDE.md forbids naming a product on a vehicle that does not look like it.",
+  "producer": "Reuses Engine, Gear, HudLine, ringPath. New local part: Acg (coils and magnet bell, a few dozen boxes) and a battery box; no new lights beyond one flash, render cost unchanged. Uses the generated Honda Vario model (public/models/honda-vario.glb) as glass, opacity 0.38.",
   "intern": "We picked the ACG because it is a hidden feature on the scooters Indonesians own most, and the 'bletak' sound gives a belief to flip. Closing on a yes/no question for comments."
 }
