@@ -1,37 +1,37 @@
 {
- "at": "2026-12-04T04:43:49.951Z",
+ "at": "2026-12-05T12:29:35.510Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
    "followers": 19,
-   "views": 27959,
-   "posts": 26
+   "views": 30561,
+   "posts": 28
   },
   {
    "lang": "en",
    "platform": "instagram",
    "name": "@cutawayen",
    "followers": 4,
-   "views": 17070,
-   "posts": 32
+   "views": 17484,
+   "posts": 34
   },
   {
    "lang": "id",
    "platform": "youtube",
    "name": "CutawayID",
-   "followers": 10,
-   "views": 28613,
-   "posts": 25
+   "followers": 14,
+   "views": 36477,
+   "posts": 28
   },
   {
    "lang": "id",
    "platform": "instagram",
    "name": "@cutawayid",
    "followers": 5,
-   "views": 15891,
-   "posts": 30
+   "views": 17742,
+   "posts": 33
   }
  ],
  "posts": [
@@ -152,7 +152,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/LkvBdKHJpkM",
    "postedAt": "2026-11-26T18:11:55.025Z",
-   "views": 1251,
+   "views": 1252,
    "likes": 20,
    "comments": 0
   },
@@ -163,7 +163,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/qYB8-n9eqqU",
    "postedAt": "2026-11-26T23:11:45.114Z",
-   "views": 1266,
+   "views": 1267,
    "likes": 30,
    "comments": 0
   },
@@ -207,7 +207,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/2NQbeIsoODc",
    "postedAt": "2026-11-28T23:11:40.169Z",
-   "views": 1366,
+   "views": 1367,
    "likes": 20,
    "comments": 0
   },
@@ -218,7 +218,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/_3ciP8RbPw8",
    "postedAt": "2026-11-29T18:11:46.666Z",
-   "views": 1278,
+   "views": 1279,
    "likes": 15,
    "comments": 0
   },
@@ -240,7 +240,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/B4X-Lw3h3Ig",
    "postedAt": "2026-11-30T18:13:36.301Z",
-   "views": 1290,
+   "views": 1293,
    "likes": 20,
    "comments": 0
   },
@@ -262,7 +262,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/mL2YYrtKmow",
    "postedAt": "2026-12-01T18:15:14.846Z",
-   "views": 395,
+   "views": 391,
    "likes": 4,
    "comments": 0
   },
@@ -273,8 +273,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/7vleKA3I7Cc",
    "postedAt": "2026-12-01T23:12:03.883Z",
-   "views": 1351,
-   "likes": 22,
+   "views": 1374,
+   "likes": 24,
    "comments": 0
   },
   {
@@ -284,7 +284,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/ahlSSvDza8Q",
    "postedAt": "2026-12-02T18:12:03.609Z",
-   "views": 1048,
+   "views": 1069,
    "likes": 17,
    "comments": 0
   },
@@ -295,7 +295,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/K0lyjj1mhJU",
    "postedAt": "2026-12-02T23:11:39.648Z",
-   "views": 1345,
+   "views": 1388,
    "likes": 38,
    "comments": 1
   },
@@ -306,7 +306,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/t7zHoV37fjI",
    "postedAt": "2026-12-03T18:11:49.584Z",
-   "views": 1107,
+   "views": 1212,
    "likes": 36,
    "comments": 0
   },
@@ -317,9 +317,31 @@
    "platform": "youtube",
    "url": "https://youtu.be/VnwanSAhRzY",
    "postedAt": "2026-12-03T23:12:23.159Z",
-   "views": 778,
-   "likes": 40,
+   "views": 1215,
+   "likes": 42,
+   "comments": 1
+  },
+  {
+   "id": "2026-W51/4-yamaha-nmax-diasil",
+   "title": "Yamaha NMAX's cylinder has no iron liner inside 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/YVQg0N8ryyQ",
+   "postedAt": "2026-12-04T17:25:48.154Z",
+   "views": 1005,
+   "likes": 23,
    "comments": 0
+  },
+  {
+   "id": "2026-W51/5-honda-goldwing-airbag",
+   "title": "Honda's Gold Wing has an airbag, like a car 🤯",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/72E6Vcc3b6U",
+   "postedAt": "2026-12-04T23:11:40.904Z",
+   "views": 965,
+   "likes": 25,
+   "comments": 1
   },
   {
    "id": "2026-W47/1-four-stroke",
@@ -415,7 +437,7 @@
    "views": 132,
    "likes": 0,
    "comments": 0,
-   "reach": 120,
+   "reach": 121,
    "saves": 0,
    "shares": 0
   },
@@ -429,7 +451,7 @@
    "views": 140,
    "likes": 0,
    "comments": 0,
-   "reach": 127,
+   "reach": 128,
    "saves": 1,
    "shares": 0
   },
@@ -440,10 +462,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgEEjI_jr47/",
    "postedAt": "2026-11-23T00:15:58.160Z",
-   "views": 143,
+   "views": 144,
    "likes": 1,
    "comments": 0,
-   "reach": 121,
+   "reach": 122,
    "saves": 0,
    "shares": 0
   },
@@ -454,10 +476,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgEQMLnFaIc/",
    "postedAt": "2026-11-23T01:57:41.302Z",
-   "views": 161,
+   "views": 162,
    "likes": 1,
    "comments": 0,
-   "reach": 132,
+   "reach": 133,
    "saves": 0,
    "shares": 0
   },
@@ -468,10 +490,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgF_ZJHG80G/",
    "postedAt": "2026-11-23T18:09:24.070Z",
-   "views": 139,
+   "views": 140,
    "likes": 1,
    "comments": 0,
-   "reach": 122,
+   "reach": 123,
    "saves": 0,
    "shares": 0
   },
@@ -482,10 +504,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgGh-91mHw7/",
    "postedAt": "2026-11-23T23:11:39.363Z",
-   "views": 133,
+   "views": 134,
    "likes": 0,
    "comments": 0,
-   "reach": 119,
+   "reach": 120,
    "saves": 0,
    "shares": 0
   },
@@ -496,10 +518,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgIhjyUkpte/",
    "postedAt": "2026-11-24T17:46:25.603Z",
-   "views": 132,
+   "views": 133,
    "likes": 0,
    "comments": 0,
-   "reach": 124,
+   "reach": 125,
    "saves": 0,
    "shares": 0
   },
@@ -510,10 +532,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgJGzPnEgDl/",
    "postedAt": "2026-11-24T23:11:50.912Z",
-   "views": 134,
+   "views": 135,
    "likes": 0,
    "comments": 0,
-   "reach": 129,
+   "reach": 130,
    "saves": 0,
    "shares": 0
   },
@@ -527,7 +549,7 @@
    "views": 152,
    "likes": 2,
    "comments": 0,
-   "reach": 130,
+   "reach": 131,
    "saves": 0,
    "shares": 0
   },
@@ -538,10 +560,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgLoUSFh5RL/",
    "postedAt": "2026-11-25T22:43:11.011Z",
-   "views": 143,
+   "views": 144,
    "likes": 2,
    "comments": 0,
-   "reach": 121,
+   "reach": 122,
    "saves": 0,
    "shares": 0
   },
@@ -555,7 +577,7 @@
    "views": 157,
    "likes": 1,
    "comments": 0,
-   "reach": 136,
+   "reach": 137,
    "saves": 0,
    "shares": 0
   },
@@ -583,7 +605,7 @@
    "views": 129,
    "likes": 1,
    "comments": 0,
-   "reach": 113,
+   "reach": 114,
    "saves": 0,
    "shares": 0
   },
@@ -597,7 +619,7 @@
    "views": 130,
    "likes": 0,
    "comments": 0,
-   "reach": 117,
+   "reach": 118,
    "saves": 0,
    "shares": 0
   },
@@ -611,7 +633,7 @@
    "views": 144,
    "likes": 2,
    "comments": 0,
-   "reach": 126,
+   "reach": 127,
    "saves": 0,
    "shares": 0
   },
@@ -625,7 +647,7 @@
    "views": 138,
    "likes": 2,
    "comments": 0,
-   "reach": 127,
+   "reach": 128,
    "saves": 0,
    "shares": 0
   },
@@ -636,7 +658,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgVccaHOlBq/",
    "postedAt": "2026-11-29T18:11:51.503Z",
-   "views": 1645,
+   "views": 1646,
    "likes": 38,
    "comments": 1,
    "reach": 1357,
@@ -664,10 +686,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYBcnNJ0Yc/",
    "postedAt": "2026-11-30T18:13:40.740Z",
-   "views": 1735,
+   "views": 1747,
    "likes": 39,
    "comments": 0,
-   "reach": 1466,
+   "reach": 1480,
    "saves": 5,
    "shares": 4
   },
@@ -678,10 +700,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYjjJqgrc7/",
    "postedAt": "2026-11-30T23:11:40.416Z",
-   "views": 1455,
+   "views": 1457,
    "likes": 26,
    "comments": 0,
-   "reach": 1216,
+   "reach": 1220,
    "saves": 1,
    "shares": 7
   },
@@ -692,10 +714,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgambjthUGX/",
    "postedAt": "2026-12-01T18:15:18.597Z",
-   "views": 2055,
-   "likes": 35,
+   "views": 2085,
+   "likes": 34,
    "comments": 2,
-   "reach": 1732,
+   "reach": 1758,
    "saves": 6,
    "shares": 19
   },
@@ -706,10 +728,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgbIZYuxLsy/",
    "postedAt": "2026-12-01T23:12:08.176Z",
-   "views": 1316,
+   "views": 1319,
    "likes": 24,
    "comments": 0,
-   "reach": 1085,
+   "reach": 1086,
    "saves": 1,
    "shares": 2
   },
@@ -720,10 +742,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgdK3QwvmA0/",
    "postedAt": "2026-12-02T18:12:08.125Z",
-   "views": 1392,
+   "views": 1394,
    "likes": 19,
    "comments": 0,
-   "reach": 1162,
+   "reach": 1164,
    "saves": 2,
    "shares": 3
   },
@@ -734,10 +756,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgdtJddhsGX/",
    "postedAt": "2026-12-02T23:11:44.388Z",
-   "views": 1,
+   "views": 2,
    "likes": 0,
    "comments": 0,
-   "reach": 1,
+   "reach": 2,
    "saves": 0,
    "shares": 0
   },
@@ -748,11 +770,11 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgfvo4uK_wY/",
    "postedAt": "2026-12-03T18:11:54.169Z",
-   "views": 1364,
-   "likes": 42,
+   "views": 1473,
+   "likes": 45,
    "comments": 0,
-   "reach": 1166,
-   "saves": 4,
+   "reach": 1269,
+   "saves": 5,
    "shares": 2
   },
   {
@@ -762,11 +784,39 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DggSCB2P6ig/",
    "postedAt": "2026-12-03T23:12:28.875Z",
-   "views": 127,
+   "views": 128,
    "likes": 0,
    "comments": 0,
-   "reach": 113,
+   "reach": 115,
    "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/10-volvo-pretensioner",
+   "title": "Volvo seat belts yank you back the instant a crash starts 😳",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgiPJ9mubhk/",
+   "postedAt": "2026-12-04T17:25:52.354Z",
+   "views": 123,
+   "likes": 0,
+   "comments": 0,
+   "reach": 112,
+   "saves": 1,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/11-nissan-vc-turbo",
+   "title": "Nissan built an engine that changes its own compression 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgi2vh7xfqu/",
+   "postedAt": "2026-12-04T23:11:46.657Z",
+   "views": 123,
+   "likes": 1,
+   "comments": 0,
+   "reach": 110,
+   "saves": 1,
    "shares": 0
   },
   {
@@ -820,8 +870,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/nGP-bFscOZY",
    "postedAt": "2026-11-22T14:36:28.716Z",
-   "views": 1347,
-   "likes": 12,
+   "views": 1350,
+   "likes": 13,
    "comments": 0
   },
   {
@@ -831,7 +881,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vLJZM9Pw8Fw",
    "postedAt": "2026-11-23T13:17:41.526Z",
-   "views": 1500,
+   "views": 1501,
    "likes": 15,
    "comments": 0
   },
@@ -853,7 +903,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/cnQEtLNVzvs",
    "postedAt": "2026-11-25T13:11:50.227Z",
-   "views": 1346,
+   "views": 1347,
    "likes": 14,
    "comments": 0
   },
@@ -864,7 +914,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/1AVVoY0_WXU",
    "postedAt": "2026-11-25T13:27:18.555Z",
-   "views": 1352,
+   "views": 1353,
    "likes": 12,
    "comments": 0
   },
@@ -941,7 +991,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vTzN60jwHaU",
    "postedAt": "2026-11-29T05:11:36.629Z",
-   "views": 1600,
+   "views": 1603,
    "likes": 16,
    "comments": 0
   },
@@ -952,7 +1002,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/36gOVHJX9WM",
    "postedAt": "2026-11-29T13:12:16.621Z",
-   "views": 1233,
+   "views": 1234,
    "likes": 12,
    "comments": 0
   },
@@ -963,7 +1013,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jhAJxEP5HkY",
    "postedAt": "2026-11-30T05:11:47.644Z",
-   "views": 1433,
+   "views": 1436,
    "likes": 11,
    "comments": 0
   },
@@ -974,7 +1024,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/mLsZBn27-Ag",
    "postedAt": "2026-11-30T13:11:39.832Z",
-   "views": 1141,
+   "views": 1145,
    "likes": 9,
    "comments": 0
   },
@@ -985,7 +1035,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/qNfpqTJaxDI",
    "postedAt": "2026-12-01T05:11:36.662Z",
-   "views": 1219,
+   "views": 1226,
    "likes": 13,
    "comments": 0
   },
@@ -996,8 +1046,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/4Bags3VUj7g",
    "postedAt": "2026-12-01T13:11:39.924Z",
-   "views": 1017,
-   "likes": 6,
+   "views": 1027,
+   "likes": 7,
    "comments": 0
   },
   {
@@ -1007,8 +1057,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/gj8O56kKf90",
    "postedAt": "2026-12-02T05:11:44.571Z",
-   "views": 1200,
-   "likes": 8,
+   "views": 1230,
+   "likes": 10,
    "comments": 0
   },
   {
@@ -1018,8 +1068,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/jou_c4sMbwI",
    "postedAt": "2026-12-02T13:13:08.057Z",
-   "views": 1727,
-   "likes": 27,
+   "views": 3324,
+   "likes": 40,
    "comments": 0
   },
   {
@@ -1029,8 +1079,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/jJr1-YazNoE",
    "postedAt": "2026-12-03T05:11:53.677Z",
-   "views": 1856,
-   "likes": 46,
+   "views": 3022,
+   "likes": 56,
    "comments": 1
   },
   {
@@ -1040,8 +1090,41 @@
    "platform": "youtube",
    "url": "https://youtu.be/Y9qYIJSjg0U",
    "postedAt": "2026-12-03T13:11:49.036Z",
-   "views": 1,
-   "likes": 0,
+   "views": 1473,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/3-mercedes-presafe-sound",
+   "title": "Mercedes sengaja bunyiin suara bising sebelum tabrakan 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/Fy8shvBywYM",
+   "postedAt": "2026-12-04T05:11:45.016Z",
+   "views": 1467,
+   "likes": 16,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/4-yamaha-nmax-diasil",
+   "title": "Silinder Yamaha NMAX nggak pakai liner besi 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/fyEFuUlsiOI",
+   "postedAt": "2026-12-04T13:11:52.656Z",
+   "views": 1078,
+   "likes": 10,
+   "comments": 1
+  },
+  {
+   "id": "2026-W51/5-honda-goldwing-airbag",
+   "title": "Honda Gold Wing punya airbag kayak mobil 🤯",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/wsFoMl-wyd4",
+   "postedAt": "2026-12-05T05:11:42.609Z",
+   "views": 1020,
+   "likes": 8,
    "comments": 0
   },
   {
@@ -1222,7 +1305,7 @@
    "views": 130,
    "likes": 0,
    "comments": 0,
-   "reach": 109,
+   "reach": 110,
    "saves": 1,
    "shares": 0
   },
@@ -1236,7 +1319,7 @@
    "views": 117,
    "likes": 1,
    "comments": 0,
-   "reach": 107,
+   "reach": 108,
    "saves": 0,
    "shares": 0
   },
@@ -1247,10 +1330,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgMU7zPBCr-/",
    "postedAt": "2026-11-26T05:12:15.007Z",
-   "views": 143,
+   "views": 144,
    "likes": 1,
    "comments": 0,
-   "reach": 132,
+   "reach": 133,
    "saves": 0,
    "shares": 0
   },
@@ -1261,10 +1344,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgNLu3wPYMW/",
    "postedAt": "2026-11-26T13:11:53.923Z",
-   "views": 178,
+   "views": 179,
    "likes": 5,
    "comments": 0,
-   "reach": 144,
+   "reach": 145,
    "saves": 0,
    "shares": 0
   },
@@ -1275,10 +1358,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgO5kVUuHzw/",
    "postedAt": "2026-11-27T05:11:39.665Z",
-   "views": 130,
+   "views": 131,
    "likes": 1,
    "comments": 0,
-   "reach": 110,
+   "reach": 111,
    "saves": 0,
    "shares": 1
   },
@@ -1289,10 +1372,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgPwk6VN--u/",
    "postedAt": "2026-11-27T13:11:40.579Z",
-   "views": 134,
+   "views": 135,
    "likes": 0,
    "comments": 0,
-   "reach": 120,
+   "reach": 121,
    "saves": 0,
    "shares": 0
   },
@@ -1303,10 +1386,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgReXw8sJ8d/",
    "postedAt": "2026-11-28T05:11:44.219Z",
-   "views": 150,
+   "views": 151,
    "likes": 2,
    "comments": 0,
-   "reach": 133,
+   "reach": 134,
    "saves": 0,
    "shares": 0
   },
@@ -1317,10 +1400,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgSVWKATZqf/",
    "postedAt": "2026-11-28T13:12:06.688Z",
-   "views": 177,
+   "views": 178,
    "likes": 3,
    "comments": 0,
-   "reach": 157,
+   "reach": 158,
    "saves": 0,
    "shares": 0
   },
@@ -1331,10 +1414,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgUDKRJAvFg/",
    "postedAt": "2026-11-29T05:11:40.747Z",
-   "views": 143,
+   "views": 144,
    "likes": 1,
    "comments": 0,
-   "reach": 130,
+   "reach": 131,
    "saves": 0,
    "shares": 0
   },
@@ -1345,10 +1428,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgU6K9coVmi/",
    "postedAt": "2026-11-29T13:12:20.994Z",
-   "views": 150,
+   "views": 151,
    "likes": 1,
    "comments": 0,
-   "reach": 127,
+   "reach": 128,
    "saves": 0,
    "shares": 0
   },
@@ -1359,11 +1442,11 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgWn-vzqQb1/",
    "postedAt": "2026-11-30T05:11:50.865Z",
-   "views": 1508,
-   "likes": 30,
+   "views": 1519,
+   "likes": 31,
    "comments": 0,
-   "reach": 1148,
-   "saves": 2,
+   "reach": 1157,
+   "saves": 3,
    "shares": 1
   },
   {
@@ -1373,10 +1456,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgXe5duihqF/",
    "postedAt": "2026-11-30T13:11:43.028Z",
-   "views": 145,
+   "views": 146,
    "likes": 3,
    "comments": 0,
-   "reach": 122,
+   "reach": 123,
    "saves": 0,
    "shares": 0
   },
@@ -1387,10 +1470,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgZMwC6hlFT/",
    "postedAt": "2026-12-01T05:11:40.501Z",
-   "views": 5344,
+   "views": 5364,
    "likes": 120,
    "comments": 2,
-   "reach": 4003,
+   "reach": 4017,
    "saves": 20,
    "shares": 5
   },
@@ -1401,10 +1484,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgaDsAWAYoW/",
    "postedAt": "2026-12-01T13:11:43.317Z",
-   "views": 1446,
+   "views": 1448,
    "likes": 33,
    "comments": 0,
-   "reach": 1187,
+   "reach": 1189,
    "saves": 1,
    "shares": 0
   },
@@ -1415,7 +1498,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgbxj6MRlY7/",
    "postedAt": "2026-12-02T05:11:48.589Z",
-   "views": 1667,
+   "views": 1668,
    "likes": 33,
    "comments": 2,
    "reach": 1333,
@@ -1429,10 +1512,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgcoykghMZG/",
    "postedAt": "2026-12-02T13:13:12.172Z",
-   "views": 142,
+   "views": 143,
    "likes": 0,
    "comments": 0,
-   "reach": 131,
+   "reach": 132,
    "saves": 0,
    "shares": 0
   },
@@ -1443,10 +1526,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgeWYGTBZY0/",
    "postedAt": "2026-12-03T05:11:57.890Z",
-   "views": 1325,
+   "views": 1336,
    "likes": 13,
    "comments": 0,
-   "reach": 1128,
+   "reach": 1136,
    "saves": 0,
    "shares": 0
   },
@@ -1457,11 +1540,53 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgfNTJoRC7O/",
    "postedAt": "2026-12-03T13:11:53.526Z",
-   "views": 149,
+   "views": 150,
    "likes": 4,
    "comments": 0,
-   "reach": 128,
+   "reach": 129,
    "saves": 1,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/8-yamaha-crossplane",
+   "title": "Mesin Yamaha R1 sengaja meledak dengan irama nggak rata 😳",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgg7Ji_MdLs/",
+   "postedAt": "2026-12-04T05:11:48.340Z",
+   "views": 1511,
+   "likes": 37,
+   "comments": 0,
+   "reach": 1182,
+   "saves": 1,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/9-honda-vario-cvt",
+   "title": "Honda Vario ganti gigi tanpa punya gigi sama sekali 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DghyKnePzJn/",
+   "postedAt": "2026-12-04T13:11:56.740Z",
+   "views": 142,
+   "likes": 1,
+   "comments": 0,
+   "reach": 120,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/10-volvo-pretensioner",
+   "title": "Sabuk pengaman Volvo narik badanmu begitu tabrakan mulai 😳",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgjf8ORhumO/",
+   "postedAt": "2026-12-05T05:11:46.717Z",
+   "views": 142,
+   "likes": 1,
+   "comments": 0,
+   "reach": 132,
+   "saves": 0,
    "shares": 0
   }
  ],
@@ -1913,6 +2038,34 @@
    "platform": "instagram",
    "followers": 5,
    "views": 15891
+  },
+  {
+   "date": "2026-12-05",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 19,
+   "views": 30561
+  },
+  {
+   "date": "2026-12-05",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 4,
+   "views": 17484
+  },
+  {
+   "date": "2026-12-05",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 14,
+   "views": 36477
+  },
+  {
+   "date": "2026-12-05",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 5,
+   "views": 17742
   }
  ]
 }
