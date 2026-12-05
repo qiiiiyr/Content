@@ -1,0 +1,17 @@
+{
+  "strategist": "Indonesians own the Raize and compare 1.0 turbo to 1.2 all the time; the \"smaller beats bigger\" flip is a hook with real numbers.",
+  "creativeDirector": "Frame 1 names 'Toyota Raize 1.0 Turbo' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: piston glows. Act 2: piston glows. Act 3: whole mechanism lit. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Toyota Raize 1.0 makes more power than the Raize 1.2.' Title: 'Toyota Raize’s 1.0 turbo out-powers its own 1.2 🤯'. Close (send): 'Small engine, big push. Send this to a friend who thinks a 1.0 is weak.'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Toyota Raize 1.0 Turbo",
+    "Shot A orbits the mechanism, cut to a closer shot; label 98 PS vs 88 PS",
+    "Shot A orbits the mechanism, cut to a closer shot; label Turbo spins",
+    "Shot A orbits the mechanism, cut to a closer shot; label More air, more fuel",
+    "Shot A orbits the mechanism, cut to a closer shot; label 140 Nm from 2,400 rpm",
+    "Shot A orbits the mechanism, cut to a closer shot; label Heat is the fuel",
+    "Shot A orbits the mechanism, cut to a closer shot; label Toyota Raize 1.0 Turbo"
+  ],
+  "producer": "Uses engine, turbo from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for Raize; every claim is from the listed sources, hedged where they differ."
+}

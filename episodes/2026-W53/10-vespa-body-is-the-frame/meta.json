@@ -1,0 +1,54 @@
+{
+  "theme": "vehicle-history",
+  "test": true,
+  "title": {
+    "en": "Vespa’s steel body does the frame’s job 😳 #shorts",
+    "id": "Bodi baja Vespa sekaligus jadi rangkanya 😳 #shorts"
+  },
+  "description": {
+    "en": "The 1946 Vespa, designed by Corradino D’Ascanio at Piaggio, mounted the engine on the rear wheel, which removed the chain, and used a pressed steel body that carries the load as frame and body in one.",
+    "id": "Vespa 1946 rancangan Corradino D’Ascanio di Piaggio memasang mesin di roda belakang sehingga rantai hilang, dan memakai bodi baja press yang memikul beban sebagai rangka sekaligus bodi."
+  },
+  "hashtags": [
+    "vespa",
+    "piaggio",
+    "scooterhistory",
+    "1946",
+    "skutik"
+  ],
+  "sources": [
+    "https://iom3.org/resource/material-marvels--the-vespa.html",
+    "https://wide.piaggiogroup.com/archive/wide1/scooter/index_en.html",
+    "https://www.hagerty.com/media/?p=133292"
+  ],
+  "scenes": [
+    {
+      "en": "The *Vespa* body is not a cover. It *is* the frame.",
+      "id": "Bodi *Vespa* bukan sekadar penutup. Ia *adalah* rangkanya."
+    },
+    {
+      "en": "It was designed by *D’Ascanio*, an aircraft engineer, so the metal shell *carries the load*.",
+      "id": "Ia dirancang *D’Ascanio*, insinyur pesawat, sehingga cangkang logam itu *memikul beban*."
+    },
+    {
+      "en": "A *normal* motorcycle needs a steel cradle under the paint. Here the panels do it.",
+      "id": "Motor *biasa* butuh rangka baja di bawah cat. Di sini panelnya yang bekerja."
+    },
+    {
+      "en": "The engine sits *on the rear wheel*, in one unit, so there is no *chain* to fling oil.",
+      "id": "Mesin duduk *di roda belakang*, dalam satu unit, jadi tidak ada *rantai* yang melempar oli."
+    },
+    {
+      "en": "That also frees the rider’s *legs*: a flat floor and a *leg shield* keep clothes clean.",
+      "id": "Itu juga membebaskan *kaki* pengendara: lantai datar dan *perisai kaki* menjaga baju tetap bersih."
+    },
+    {
+      "en": "Piaggio’s plane factory needed *new work*, and this made *post-war Italy* mobile.",
+      "id": "Pabrik pesawat Piaggio butuh *pekerjaan baru*, dan ini membuat *Italia pasca-perang* bergerak."
+    },
+    {
+      "en": "A scooter born from aircraft. Send this to someone who loves *Vespas*.",
+      "id": "Skutik lahir dari pesawat. Kirim ini ke orang yang suka *Vespa*."
+    }
+  ]
+}
