@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {type CamKey, Engine, Readout, Stage, Stream, cycleState, mat, pullBack, useFocus, useScene} from '../../../src/stage';
+import {type CamKey, Engine, GlbModel, Readout, Stage, Stream, cycleState, mat, pullBack, useFocus, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -13,7 +13,7 @@ const pb = (keys: CamKey[]) => pullBack(keys, 2.3);
 const CAM_Y = 7.6;
 const CAM_X = -0.45; // above the intake valve of the engine below
 const WHOLE: V3 = [7.8, 4.4, 12];
-const ENGINE_AT: V3 = [0, 2.4, 0.6]; // the cylinder in the scaled wide shot
+const ENGINE_AT: V3 = [0, 2.2, -1.2];
 
 /** One intake lobe on the camshaft: a round base and a nose `h` tall, turned by `a`. */
 const Lobe = ({h, z, a}: {h: number; z: number; a: number}) => (
@@ -66,12 +66,13 @@ const Head = ({deg, sec, high, focus, camFocus}: {deg: number; sec: number; high
 	);
 };
 
-/** No model of the NMAX yet (CLAUDE.md: never put its name on a scooter that doesn't look like it), so the wide shots
- * show the engine and its VVA camshaft, scaled to fit. */
+/** The Yamaha NMAX (generated model public/models/yamaha-nmax.glb) as glass, with the running engine inside. */
 const Glass = ({sec, rpm = 600}: {sec: number; rpm?: number}) => (
-	<group scale={0.65}>
-		<Head deg={sec * rpm} sec={sec} high={rpm > 1000 ? 1 : 0} />
-	</group>
+	<GlbModel url="models/yamaha-nmax.glb" height={5.5} opacity={0.38}>
+		<group position={[0, 1.5, -1.2]} scale={0.3}>
+			<Engine s={cycleState(sec * rpm, sec)} valves={false} />
+		</group>
+	</GlbModel>
 );
 
 const Hook = ({lang}: SceneProps) => {
