@@ -13,6 +13,9 @@ export const voiceFor = (id: string, lang: Lang): {voice: string; rate: string} 
 };
 const FPS = 30;
 const PAUSE = 0.35; // seconds of breathing room after each scene's narration
+/** Remotion's default 30 s for a frame is too short on the CI runners once a scene loads a generated 3D model
+ * (public/models/*.glb): the first frame waits for the model to load and has taken over 30 s there. */
+const RENDER_TIMEOUT_MS = 120_000;
 
 /** Words wrapped in *asterisks* in the narration are highlighted in the captions. */
 export const highlights = (text: string): string[] => [...text.matchAll(/\*([^*]+)\*/g)].flatMap((m) => m[1].toLowerCase().split(/\s+/));
@@ -54,7 +57,7 @@ export const build = (id: string, lang: Lang, look?: Look): string => {
 	const name = videoFile(id, lang).replace(/\.mp4$/, '') + (look ? `.${look}` : '');
 	writeFileSync(`${name}.props.json`, JSON.stringify(props));
 	const browser = process.env.REMOTION_BROWSER ? [`--browser-executable=${process.env.REMOTION_BROWSER}`] : [];
-	execFileSync('npx', ['remotion', 'render', 'src/index.ts', 'Episode', `${name}.mp4`, `--props=${name}.props.json`, '--gl=swangle', '--scale=0.6666666666666666', ...browser], {stdio: 'inherit'});
+	execFileSync('npx', ['remotion', 'render', 'src/index.ts', 'Episode', `${name}.mp4`, `--props=${name}.props.json`, '--gl=swangle', '--scale=0.6666666666666666', `--timeout=${RENDER_TIMEOUT_MS}`, ...browser], {stdio: 'inherit'});
 	master(`${name}.mp4`);
 	return `${name}.mp4`;
 };
