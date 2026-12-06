@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {BrakeDisc, type CamKey, HudLine, Stage, mat, pullBack, useFocus, useScene} from '../../../src/stage';
+import {BrakeDisc, type CamKey, GlbModel, HudLine, Stage, mat, pullBack, useFocus, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -14,7 +14,7 @@ const DRUM: V3 = [-3.6, 2.2, 0];
 const DISC: V3 = [3.6, 2.4, 0];
 const LEVER: V3 = [0, 7, 0];
 const SPLIT: V3 = [0, 5, 0.3];
-const WHOLE: V3 = [7.8, 4.4, 12];
+const WHOLE: V3 = [8.8, 4.7, 13.5];
 
 /** Lever, drum and disc; `pull` 0..1 = how far the left lever is pulled, `share` 0..1 how much reaches the front.
  * `worn` makes the rear shoes thin. Parts: lever, drum, disc. */
@@ -61,21 +61,15 @@ const Brakes = ({pull, share = 1, spin = 0, worn = false, focus}: {pull: number;
 const rearCable: V3[] = [[-1.6, 6.8, 0.3], SPLIT, [-2.2, 4.2, 0.3], [-3.6, 3.9, 0.3]];
 const frontCable: V3[] = [SPLIT, [2, 5.2, 0.3], [3.6, 4.7, 0.3]];
 
-/** No model of the BeAT yet (CLAUDE.md), so the wide shots show the whole brake system, scaled to fit. */
-const Glass = () => (
-	<group scale={0.85}>
-		<Brakes pull={0.6} />
-		<HudLine path={rearCable} r={0.04} />
-		<HudLine path={frontCable} r={0.04} />
-	</group>
-);
+/** The Honda BeAT (generated model public/models/honda-beat.glb) as glass. */
+const Glass = () => <GlbModel url="models/honda-beat.glb" height={5.5} opacity={0.38} />;
 
 const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();
 	const pull = interpolate(p, [0.55, 0.75], [0, 1], clamp);
 	const cam = pb([
 		{t: 0, pos: WHOLE, look: [0, 3.4, 0]},
-		{t: 0.45, pos: [7, 4.2, 11], look: [0, 3.4, 0]},
+		{t: 0.45, pos: [8.2, 4.5, 12.6], look: [0, 3.4, 0]},
 		{t: 0.48, pos: [2, 6.5, 9], look: [0, 4.4, 0], cut: true},
 		{t: 1, pos: [1.6, 6.2, 8.2], look: [0, 4.4, 0]},
 	]);
@@ -90,7 +84,7 @@ const Hook = ({lang}: SceneProps) => {
 					</>
 				)}
 			</Stage>
-			<Callout cam={cam} at={[0, 3.2, 0]} label="Honda BeAT · CBS" from={0.04} to={0.45} />
+			<Callout cam={cam} at={[0, 3.2, 0]} label="Honda BeAT" from={0.04} to={0.45} />
 			<Callout cam={cam} at={[DISC[0], DISC[1] + 1.5, 0]} label={lang === 'id' ? 'Rem depan ikut' : 'Front brake too'} from={0.62} to={0.98} />
 		</>
 	);
@@ -211,7 +205,7 @@ const Worn = ({lang}: SceneProps) => {
 
 const Finale = () => (
 	<>
-		<Stage cam={pb([{t: 0, pos: [-7.8, 4.4, 12], look: [0, 3.4, 0]}, {t: 1, pos: [-9, 4.8, 13.5], look: [0, 3.4, 0]}])}>
+		<Stage cam={pb([{t: 0, pos: [-8.8, 4.7, 13.5], look: [0, 3.4, 0]}, {t: 1, pos: [-9.8, 5, 15], look: [0, 3.4, 0]}])}>
 			<Glass />
 		</Stage>
 		<PaperTag at={0.5} lines={{en: ['CUTAWAY', 'SAFETY LAB', 'No. 039'], id: ['BONGKAR PASANG', 'LAB KESELAMATAN', 'No. 039']}} />
