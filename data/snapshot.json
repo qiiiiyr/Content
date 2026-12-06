@@ -1,37 +1,37 @@
 {
- "at": "2026-12-05T12:29:35.510Z",
+ "at": "2026-12-06T12:26:10.198Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
-   "followers": 19,
-   "views": 30561,
-   "posts": 28
+   "followers": 20,
+   "views": 32857,
+   "posts": 30
   },
   {
    "lang": "en",
    "platform": "instagram",
    "name": "@cutawayen",
    "followers": 4,
-   "views": 17484,
-   "posts": 34
+   "views": 17796,
+   "posts": 36
   },
   {
    "lang": "id",
    "platform": "youtube",
    "name": "CutawayID",
-   "followers": 14,
-   "views": 36477,
-   "posts": 28
+   "followers": 15,
+   "views": 39618,
+   "posts": 30
   },
   {
    "lang": "id",
    "platform": "instagram",
    "name": "@cutawayid",
-   "followers": 5,
-   "views": 17742,
-   "posts": 33
+   "followers": 6,
+   "views": 20625,
+   "posts": 35
   }
  ],
  "posts": [
@@ -196,7 +196,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/CB7ZWNi6G9o",
    "postedAt": "2026-11-28T18:11:40.920Z",
-   "views": 1251,
+   "views": 1253,
    "likes": 13,
    "comments": 0
   },
@@ -207,7 +207,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/2NQbeIsoODc",
    "postedAt": "2026-11-28T23:11:40.169Z",
-   "views": 1367,
+   "views": 1368,
    "likes": 20,
    "comments": 0
   },
@@ -218,7 +218,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/_3ciP8RbPw8",
    "postedAt": "2026-11-29T18:11:46.666Z",
-   "views": 1279,
+   "views": 1280,
    "likes": 15,
    "comments": 0
   },
@@ -284,7 +284,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/ahlSSvDza8Q",
    "postedAt": "2026-12-02T18:12:03.609Z",
-   "views": 1069,
+   "views": 1077,
    "likes": 17,
    "comments": 0
   },
@@ -295,7 +295,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/K0lyjj1mhJU",
    "postedAt": "2026-12-02T23:11:39.648Z",
-   "views": 1388,
+   "views": 1396,
    "likes": 38,
    "comments": 1
   },
@@ -306,7 +306,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/t7zHoV37fjI",
    "postedAt": "2026-12-03T18:11:49.584Z",
-   "views": 1212,
+   "views": 1252,
    "likes": 36,
    "comments": 0
   },
@@ -317,8 +317,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/VnwanSAhRzY",
    "postedAt": "2026-12-03T23:12:23.159Z",
-   "views": 1215,
-   "likes": 42,
+   "views": 1224,
+   "likes": 43,
    "comments": 1
   },
   {
@@ -328,7 +328,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/YVQg0N8ryyQ",
    "postedAt": "2026-12-04T17:25:48.154Z",
-   "views": 1005,
+   "views": 1025,
    "likes": 23,
    "comments": 0
   },
@@ -339,9 +339,31 @@
    "platform": "youtube",
    "url": "https://youtu.be/72E6Vcc3b6U",
    "postedAt": "2026-12-04T23:11:40.904Z",
-   "views": 965,
+   "views": 1010,
    "likes": 25,
    "comments": 1
+  },
+  {
+   "id": "2026-W51/6-ducati-desmo",
+   "title": "Ducati pulls its engine valves shut instead of trusting a spring 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/W4VbMTxHz6Y",
+   "postedAt": "2026-12-05T17:29:40.880Z",
+   "views": 1079,
+   "likes": 6,
+   "comments": 1
+  },
+  {
+   "id": "2026-W51/7-koenigsegg-freevalve",
+   "title": "Koenigsegg's 600 hp three-cylinder has no camshaft 🤯",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/nIcODtcaMrY",
+   "postedAt": "2026-12-05T23:11:44.662Z",
+   "views": 1083,
+   "likes": 18,
+   "comments": 0
   },
   {
    "id": "2026-W47/1-four-stroke",
@@ -686,10 +708,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYBcnNJ0Yc/",
    "postedAt": "2026-11-30T18:13:40.740Z",
-   "views": 1747,
+   "views": 1750,
    "likes": 39,
    "comments": 0,
-   "reach": 1480,
+   "reach": 1483,
    "saves": 5,
    "shares": 4
   },
@@ -714,10 +736,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgambjthUGX/",
    "postedAt": "2026-12-01T18:15:18.597Z",
-   "views": 2085,
+   "views": 2097,
    "likes": 34,
    "comments": 2,
-   "reach": 1758,
+   "reach": 1760,
    "saves": 6,
    "shares": 19
   },
@@ -729,7 +751,7 @@
    "url": "https://www.instagram.com/reel/DgbIZYuxLsy/",
    "postedAt": "2026-12-01T23:12:08.176Z",
    "views": 1319,
-   "likes": 24,
+   "likes": 23,
    "comments": 0,
    "reach": 1086,
    "saves": 1,
@@ -820,6 +842,34 @@
    "shares": 0
   },
   {
+   "id": "2026-W51/12-subaru-boxer",
+   "title": "Subaru's pistons punch toward each other, on purpose 😳",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgk0ZQghrCJ/",
+   "postedAt": "2026-12-05T17:29:44.914Z",
+   "views": 152,
+   "likes": 5,
+   "comments": 0,
+   "reach": 136,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/13-ktm-cornering-abs",
+   "title": "KTM's ABS knows how far you're leaning 😳",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DglbioaMrpN/",
+   "postedAt": "2026-12-05T23:11:48.871Z",
+   "views": 145,
+   "likes": 1,
+   "comments": 0,
+   "reach": 121,
+   "saves": 1,
+   "shares": 0
+  },
+  {
    "id": "2026-W47/1-four-stroke",
    "title": "Mesinmu meledak 50 kali per detik",
    "lang": "id",
@@ -903,7 +953,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/cnQEtLNVzvs",
    "postedAt": "2026-11-25T13:11:50.227Z",
-   "views": 1347,
+   "views": 1349,
    "likes": 14,
    "comments": 0
   },
@@ -947,7 +997,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Ht4yz6Wisuw",
    "postedAt": "2026-11-27T05:11:34.752Z",
-   "views": 1274,
+   "views": 1275,
    "likes": 16,
    "comments": 0
   },
@@ -969,7 +1019,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/xF62JQDvPzs",
    "postedAt": "2026-11-28T05:11:40.836Z",
-   "views": 1322,
+   "views": 1324,
    "likes": 9,
    "comments": 0
   },
@@ -1002,7 +1052,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/36gOVHJX9WM",
    "postedAt": "2026-11-29T13:12:16.621Z",
-   "views": 1234,
+   "views": 1237,
    "likes": 12,
    "comments": 0
   },
@@ -1057,7 +1107,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/gj8O56kKf90",
    "postedAt": "2026-12-02T05:11:44.571Z",
-   "views": 1230,
+   "views": 1243,
    "likes": 10,
    "comments": 0
   },
@@ -1068,7 +1118,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jou_c4sMbwI",
    "postedAt": "2026-12-02T13:13:08.057Z",
-   "views": 3324,
+   "views": 3445,
    "likes": 40,
    "comments": 0
   },
@@ -1079,8 +1129,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/jJr1-YazNoE",
    "postedAt": "2026-12-03T05:11:53.677Z",
-   "views": 3022,
-   "likes": 56,
+   "views": 3314,
+   "likes": 60,
    "comments": 1
   },
   {
@@ -1090,8 +1140,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/Y9qYIJSjg0U",
    "postedAt": "2026-12-03T13:11:49.036Z",
-   "views": 1473,
-   "likes": 14,
+   "views": 1732,
+   "likes": 18,
    "comments": 0
   },
   {
@@ -1101,7 +1151,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Fy8shvBywYM",
    "postedAt": "2026-12-04T05:11:45.016Z",
-   "views": 1467,
+   "views": 1591,
    "likes": 16,
    "comments": 0
   },
@@ -1112,7 +1162,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/fyEFuUlsiOI",
    "postedAt": "2026-12-04T13:11:52.656Z",
-   "views": 1078,
+   "views": 1147,
    "likes": 10,
    "comments": 1
   },
@@ -1123,8 +1173,30 @@
    "platform": "youtube",
    "url": "https://youtu.be/wsFoMl-wyd4",
    "postedAt": "2026-12-05T05:11:42.609Z",
-   "views": 1020,
+   "views": 1098,
    "likes": 8,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/6-ducati-desmo",
+   "title": "Katup mesin Ducati ditarik sampai nutup, bukan cuma pakai per 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/0AtPRFnXh10",
+   "postedAt": "2026-12-05T13:11:40.497Z",
+   "views": 1161,
+   "likes": 9,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/7-koenigsegg-freevalve",
+   "title": "Mesin 3 silinder Koenigsegg 600 hp, tanpa noken as 🤯",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/WV3wZ3PytTQ",
+   "postedAt": "2026-12-06T05:11:48.035Z",
+   "views": 1016,
+   "likes": 11,
    "comments": 0
   },
   {
@@ -1442,10 +1514,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgWn-vzqQb1/",
    "postedAt": "2026-11-30T05:11:50.865Z",
-   "views": 1519,
+   "views": 1523,
    "likes": 31,
    "comments": 0,
-   "reach": 1157,
+   "reach": 1161,
    "saves": 3,
    "shares": 1
   },
@@ -1470,11 +1542,11 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgZMwC6hlFT/",
    "postedAt": "2026-12-01T05:11:40.501Z",
-   "views": 5364,
-   "likes": 120,
+   "views": 5375,
+   "likes": 121,
    "comments": 2,
-   "reach": 4017,
-   "saves": 20,
+   "reach": 4025,
+   "saves": 21,
    "shares": 5
   },
   {
@@ -1484,12 +1556,12 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgaDsAWAYoW/",
    "postedAt": "2026-12-01T13:11:43.317Z",
-   "views": 1448,
+   "views": 1449,
    "likes": 33,
    "comments": 0,
-   "reach": 1189,
+   "reach": 1190,
    "saves": 1,
-   "shares": 0
+   "shares": 1
   },
   {
    "id": "2026-W51/4-yamaha-nmax-diasil",
@@ -1498,10 +1570,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgbxj6MRlY7/",
    "postedAt": "2026-12-02T05:11:48.589Z",
-   "views": 1668,
-   "likes": 33,
+   "views": 1669,
+   "likes": 32,
    "comments": 2,
-   "reach": 1333,
+   "reach": 1337,
    "saves": 2,
    "shares": 0
   },
@@ -1554,10 +1626,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgg7Ji_MdLs/",
    "postedAt": "2026-12-04T05:11:48.340Z",
-   "views": 1511,
-   "likes": 37,
+   "views": 1512,
+   "likes": 36,
    "comments": 0,
-   "reach": 1182,
+   "reach": 1184,
    "saves": 1,
    "shares": 0
   },
@@ -1568,10 +1640,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DghyKnePzJn/",
    "postedAt": "2026-12-04T13:11:56.740Z",
-   "views": 142,
+   "views": 143,
    "likes": 1,
    "comments": 0,
-   "reach": 120,
+   "reach": 121,
    "saves": 0,
    "shares": 0
   },
@@ -1587,6 +1659,34 @@
    "comments": 0,
    "reach": 132,
    "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/11-nissan-vc-turbo",
+   "title": "Nissan bikin mesin yang bisa ganti rasio kompresinya sendiri 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgkW3ndsE1k/",
+   "postedAt": "2026-12-05T13:11:44.247Z",
+   "views": 1335,
+   "likes": 19,
+   "comments": 1,
+   "reach": 1031,
+   "saves": 5,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/12-subaru-boxer",
+   "title": "Piston Subaru saling tinju berhadapan, sengaja 😳",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgmEwMTCn8P/",
+   "postedAt": "2026-12-06T05:11:52.065Z",
+   "views": 1529,
+   "likes": 26,
+   "comments": 0,
+   "reach": 1224,
+   "saves": 2,
    "shares": 0
   }
  ],
@@ -2066,6 +2166,34 @@
    "platform": "instagram",
    "followers": 5,
    "views": 17742
+  },
+  {
+   "date": "2026-12-06",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 20,
+   "views": 32857
+  },
+  {
+   "date": "2026-12-06",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 4,
+   "views": 17796
+  },
+  {
+   "date": "2026-12-06",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 15,
+   "views": 39618
+  },
+  {
+   "date": "2026-12-06",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 6,
+   "views": 20625
   }
  ]
 }
