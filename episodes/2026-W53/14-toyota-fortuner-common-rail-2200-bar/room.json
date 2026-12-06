@@ -1,0 +1,17 @@
+{
+  "strategist": "Fortuner and Hilux are among the most owned SUVs and pickups in Indonesia; the 2,200 bar number is the hook. Source for the figure is thin (a Toyota-based FAQ), so it is flagged in the report.",
+  "creativeDirector": "Frame 1 names 'Toyota Fortuner · GD diesel' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: head glows. Act 2: head glows. Act 3: head glows. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Toyota Fortuner diesel sprays fuel at up to 2,200 bar.' Title: 'Toyota Fortuner’s diesel sprays fuel at up to 2,200 bar 🤯'. Close (send): 'Send this to a friend who drives a Fortuner or a Hilux.'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Toyota Fortuner · GD diesel",
+    "Shot A orbits the mechanism, cut to a closer shot; label 2,200 bar",
+    "Shot A orbits the mechanism, cut to a closer shot; label Common rail",
+    "Shot A orbits the mechanism, cut to a closer shot; label Injector opens",
+    "Shot A orbits the mechanism, cut to a closer shot; label Fine mist",
+    "Shot A orbits the mechanism, cut to a closer shot; label Cleaner burn",
+    "Shot A orbits the mechanism, cut to a closer shot; label Toyota Fortuner"
+  ],
+  "producer": "Uses engine from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for Fortuner; every claim is from the listed sources, hedged where they differ."
+}

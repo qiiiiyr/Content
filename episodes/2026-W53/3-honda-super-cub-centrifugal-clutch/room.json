@@ -1,0 +1,17 @@
+{
+  "strategist": "The most-produced motorcycle line ever; the \"no lever\" flip works as a belief-reversal hook, and the history angle tests the new theme.",
+  "creativeDirector": "Frame 1 names 'Honda Super Cub · 1958' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: whole mechanism lit. Act 2: whole mechanism lit. Act 3: whole mechanism lit. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Honda Super Cub has no clutch lever. That was the whole idea.' Title: 'Honda’s Super Cub has no clutch lever, on purpose 😳'. Close (question): 'A clutch with no lever. Genius or cheating?'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Honda Super Cub · 1958",
+    "Shot A orbits the mechanism, cut to a closer shot; label Automatic clutch",
+    "Shot A orbits the mechanism, cut to a closer shot; label Weights at idle",
+    "Shot A orbits the mechanism, cut to a closer shot; label Plates clamp",
+    "Shot A orbits the mechanism, cut to a closer shot; label Drive connects",
+    "Shot A orbits the mechanism, cut to a closer shot; label Foot-only shifting",
+    "Shot A orbits the mechanism, cut to a closer shot; label Honda Super Cub"
+  ],
+  "producer": "Uses clutch from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Test episode for vehicle-history. Chosen for Super Cub; every claim is from the listed sources, hedged where they differ."
+}

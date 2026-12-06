@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "BMW’s S 1000 RR swaps its cam mid-ride 🤯 #shorts",
+    "id": "BMW S 1000 RR ganti bentuk noken as saat melaju 🤯 #shorts"
+  },
+  "description": {
+    "en": "BMW ShiftCam on the S 1000 RR slides between two intake cam profiles: a low-lift torque cam and a high-lift full-load cam, changing timing and valve lift on the fly.",
+    "id": "BMW ShiftCam di S 1000 RR menggeser dua profil noken as hisap: noken torsi dengan angkat rendah dan noken beban penuh dengan angkat tinggi, mengubah waktu dan angkat katup saat melaju."
+  },
+  "hashtags": [
+    "bmw",
+    "s1000rr",
+    "shiftcam",
+    "valvetiming",
+    "superbike"
+  ],
+  "sources": [
+    "https://support.bmw-motorrad.com/s/article/S-1000-RR-2023-BMW-Shiftcam-technology-BY9VQ",
+    "https://www.revzilla.com/common-tread/lighter-more-powerful-bmw-s-1000-rr-gets-variable-valve-timing",
+    "https://visordown.com/features/workshop/what-variable-valve-timing"
+  ],
+  "scenes": [
+    {
+      "en": "The BMW *S 1000 RR* changes its camshaft while you ride.",
+      "id": "BMW *S 1000 RR* mengganti noken as-nya saat kamu melaju."
+    },
+    {
+      "en": "It is called *ShiftCam*. Each intake valve has *two cam shapes* side by side.",
+      "id": "Namanya *ShiftCam*. Tiap katup hisap punya *dua bentuk cam* bersebelahan."
+    },
+    {
+      "en": "At low revs, the small *torque cam* gives a short, gentle valve lift for strong midrange.",
+      "id": "Di putaran rendah, *cam torsi* yang kecil membuka katup pendek dan lembut, tenaga tengah jadi kuat."
+    },
+    {
+      "en": "Higher up, a part of the shaft *slides over*, and the big *full-load cam* takes the valve.",
+      "id": "Lebih tinggi, bagian poros *bergeser*, dan *cam beban penuh* yang besar mengambil alih katup."
+    },
+    {
+      "en": "The valve now opens *wider and longer*, so more air floods in at the top end.",
+      "id": "Sekarang katup membuka *lebih lebar dan lama*, jadi lebih banyak udara masuk di putaran atas."
+    },
+    {
+      "en": "The switch happens around *9,000 rpm*, in a blink, and the rider feels none of it.",
+      "id": "Pergantiannya terjadi sekitar *9.000 rpm*, sekejap, dan pengendara tidak merasakannya."
+    },
+    {
+      "en": "A cam that changes shape. Send this to a friend who loves *superbikes*.",
+      "id": "Cam yang bisa ganti bentuk. Kirim ini ke temanmu yang suka *superbike*."
+    }
+  ]
+}

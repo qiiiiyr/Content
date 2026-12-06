@@ -1,0 +1,17 @@
+{
+  "strategist": "Vario is the scooter Indonesians own most, and the 2-valve to 4-valve change is a spec people see on the box but do not understand.",
+  "creativeDirector": "Frame 1 names 'Honda Vario 160 · eSP+' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: intake + exhaust glows. Act 2: intake glows. Act 3: intake + exhaust glows. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Honda Vario 160 has four valves on one cylinder.' Title: 'Honda’s Vario 160 runs 4 valves, not 2 🤯'. Close (send): 'Two valves or four? Send this to a friend who owns a Vario.'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Honda Vario 160 · eSP+",
+    "Shot A orbits the mechanism, cut to a closer shot; label Old: 2 valves",
+    "Shot A orbits the mechanism, cut to a closer shot; label 2 intake + 2 exhaust",
+    "Shot A orbits the mechanism, cut to a closer shot; label Bigger total opening",
+    "Shot A orbits the mechanism, cut to a closer shot; label Liquid cooled",
+    "Shot A orbits the mechanism, cut to a closer shot; label 149.3 → 156.9 cc",
+    "Shot A orbits the mechanism, cut to a closer shot; label Honda Vario 160"
+  ],
+  "producer": "Uses engine from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for Vario 160; every claim is from the listed sources, hedged where they differ."
+}

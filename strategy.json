@@ -1,7 +1,7 @@
 {
   "currentTheme": "engines-inside",
   "themeSince": "2026-11-16",
-  "testTheme": "car-safety-tech",
+  "testTheme": "vehicle-history",
   "thresholds": {
     "minWeeksOnTheme": 4,
     "minTestEpisodes": 4,
@@ -22,7 +22,7 @@
     "Indonesian reach follows ownership: the same Reel format got 4,232 ID views for a Honda scooter and 140 for a Mazda. At least 6 of 14 episodes are on products Indonesians own (Beat, Vario, NMAX, Fazzio, Avanza, Innova); Indonesian titles lead with that name.",
     "Hook that holds (YouTube % watched): flip what the viewer believes about their own vehicle, then ask ('A diesel has no spark plugs. So what lights it?' 55-84%; 'Pressing the clutch doesn't connect anything' 60-72%). The 'X times a second' number hook held only 37-58%: use it in at most 2 of 14.",
     "Under 58 s in both languages: our longest video (56 s) was watched least (35%). Answer the hook's question by scene 4; keep the last scenes for the catch and the closing line.",
-    "English and Indonesian use different looks (strategy.json looks) so the two channels never upload the same picture: Indonesian YouTube got 7 views on 4 posts, likely treated as reused content."
+    "Camera: every scene is a slow orbit plus one cut (orbit() in src/stage.tsx); the subject stays in the upper two thirds."
   ],
   "goal": {
     "weeklyViews": 20000,

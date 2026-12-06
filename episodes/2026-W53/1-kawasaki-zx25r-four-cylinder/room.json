@@ -1,0 +1,17 @@
+{
+  "strategist": "A 250cc four-cylinder is a number Indonesian riders already argue about, and the redline is the hook.",
+  "creativeDirector": "Frame 1 names 'Kawasaki ZX-25R' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: whole mechanism lit. Act 2: whole mechanism lit. Act 3: whole mechanism lit. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Kawasaki ZX-25R has four cylinders. In a 250cc engine.' Title: 'Kawasaki’s ZX-25R squeezes four cylinders into 250cc 🤯'. Close (question): 'Four cylinders in a 250: genius or gimmick?'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Kawasaki ZX-25R",
+    "Shot A orbits the mechanism, cut to a closer shot; label Four in a row",
+    "Shot A orbits the mechanism, cut to a closer shot; label Light pistons",
+    "Shot A orbits the mechanism, cut to a closer shot; label 17,000 rpm",
+    "Shot A orbits the mechanism, cut to a closer shot; label Firing in turn",
+    "Shot A orbits the mechanism, cut to a closer shot; label Peak power 15,500 rpm",
+    "Shot A orbits the mechanism, cut to a closer shot; label Kawasaki ZX-25R"
+  ],
+  "producer": "Uses bank4 from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for ZX-25R; every claim is from the listed sources, hedged where they differ."
+}

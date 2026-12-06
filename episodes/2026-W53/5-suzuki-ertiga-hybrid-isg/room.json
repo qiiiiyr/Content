@@ -1,0 +1,17 @@
+{
+  "strategist": "Ertiga is a family car Indonesians own; \"mild hybrid, not a real hybrid\" is a comment-splitting question.",
+  "creativeDirector": "Frame 1 names 'Suzuki Ertiga Hybrid · ISG' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: whole mechanism lit. Act 2: whole mechanism lit. Act 3: whole mechanism lit. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Suzuki Ertiga Hybrid has no separate starter and no alternator.' Title: 'Suzuki Ertiga Hybrid starts and charges with one motor 🤯'. Close (question): 'One motor, three jobs. Hybrid or not a real hybrid?'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Suzuki Ertiga Hybrid · ISG",
+    "Shot A orbits the mechanism, cut to a closer shot; label ISG",
+    "Shot A orbits the mechanism, cut to a closer shot; label Restart",
+    "Shot A orbits the mechanism, cut to a closer shot; label Assist push",
+    "Shot A orbits the mechanism, cut to a closer shot; label Recharging",
+    "Shot A orbits the mechanism, cut to a closer shot; label Mild hybrid",
+    "Shot A orbits the mechanism, cut to a closer shot; label Suzuki Ertiga Hybrid"
+  ],
+  "producer": "Uses pulley from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for Ertiga; every claim is from the listed sources, hedged where they differ."
+}
