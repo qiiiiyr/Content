@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {type CamKey, Engine, HudLine, Stage, cycleState, mat, pullBack, ringPath, useFocus, useScene} from '../../../src/stage';
+import {type CamKey, Engine, GlbModel, HudLine, Stage, cycleState, mat, pullBack, ringPath, useFocus, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -10,11 +10,11 @@ import type {SceneProps} from '../../../src/types';
 type V3 = [number, number, number];
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 2.3);
-const WHOLE: V3 = [7.8, 4.4, 12];
+const WHOLE: V3 = [10.1, 4.9, 15.6];
 const KEY: V3 = [4.6, 2.2, 3.4];
 const UNIT: V3 = [0.6, 3.4, 0];
 const ECU: V3 = [-1.2, 2.4, 0];
-const ENGINE_AT: V3 = [-1.2, 2.4, 0]; // the engine computer: the hook names the scooter on its part
+const ENGINE_AT: V3 = [0, 2.2, -1.2];
 
 /** The key fob, chip glowing with `chip` 0..1, `wrong` paints it red. Part: key. */
 const Fob = ({chip = 0, wrong = false, focus}: {chip?: number; wrong?: boolean; focus?: string[]}) => {
@@ -52,11 +52,12 @@ const Boxes = ({unit = 0, ecu = 0, focus}: {unit?: number; ecu?: number; focus?:
 	);
 };
 
-/** No model of the Vario 160 yet (CLAUDE.md: never put its name on a scooter that doesn't look like it), so the scooter
- * is shown by its parts only: the engine, the two control boxes and the indicator lamps, on the floor. */
+/** The Honda Vario (generated model public/models/honda-vario.glb) as glass, with the engine, indicator lamps and
+ * the control boxes (drawn by <Boxes>) inside. */
 const Scooter = ({sec, run, flash = 0}: {sec: number; run: boolean; flash?: number}) => (
 	<>
-		<group position={[0, 0.4, -1.2]} scale={0.45}>
+		<GlbModel url="models/honda-vario.glb" height={5.5} opacity={0.38} />
+		<group position={[0, 1.5, -1.2]} scale={0.3}>
 			<Engine s={run ? cycleState(sec * 600, sec) : {crank: 0, gas: '#3a4150'}} valves={false} />
 		</group>
 		{[[2.6, 3.4, 0.6], [-2.6, 3, 0.6]].map((at, i) => (
