@@ -1,37 +1,37 @@
 {
- "at": "2026-12-06T12:26:10.198Z",
+ "at": "2026-12-07T14:02:24.295Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
    "followers": 20,
-   "views": 32857,
-   "posts": 30
+   "views": 35211,
+   "posts": 32
   },
   {
    "lang": "en",
    "platform": "instagram",
    "name": "@cutawayen",
    "followers": 4,
-   "views": 17796,
-   "posts": 36
+   "views": 19438,
+   "posts": 38
   },
   {
    "lang": "id",
    "platform": "youtube",
    "name": "CutawayID",
-   "followers": 15,
-   "views": 39618,
-   "posts": 30
+   "followers": 16,
+   "views": 42544,
+   "posts": 33
   },
   {
    "lang": "id",
    "platform": "instagram",
    "name": "@cutawayid",
    "followers": 6,
-   "views": 20625,
-   "posts": 35
+   "views": 22741,
+   "posts": 38
   }
  ],
  "posts": [
@@ -207,7 +207,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/2NQbeIsoODc",
    "postedAt": "2026-11-28T23:11:40.169Z",
-   "views": 1368,
+   "views": 1370,
    "likes": 20,
    "comments": 0
   },
@@ -218,7 +218,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/_3ciP8RbPw8",
    "postedAt": "2026-11-29T18:11:46.666Z",
-   "views": 1280,
+   "views": 1281,
    "likes": 15,
    "comments": 0
   },
@@ -229,7 +229,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/bozqLeFhCyg",
    "postedAt": "2026-11-29T23:11:45.115Z",
-   "views": 1283,
+   "views": 1286,
    "likes": 22,
    "comments": 0
   },
@@ -240,7 +240,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/B4X-Lw3h3Ig",
    "postedAt": "2026-11-30T18:13:36.301Z",
-   "views": 1293,
+   "views": 1295,
    "likes": 20,
    "comments": 0
   },
@@ -251,7 +251,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/XaLVVOXJIUc",
    "postedAt": "2026-11-30T23:11:37.004Z",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comments": 0
   },
@@ -284,7 +284,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/ahlSSvDza8Q",
    "postedAt": "2026-12-02T18:12:03.609Z",
-   "views": 1077,
+   "views": 1078,
    "likes": 17,
    "comments": 0
   },
@@ -295,7 +295,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/K0lyjj1mhJU",
    "postedAt": "2026-12-02T23:11:39.648Z",
-   "views": 1396,
+   "views": 1400,
    "likes": 38,
    "comments": 1
   },
@@ -306,7 +306,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/t7zHoV37fjI",
    "postedAt": "2026-12-03T18:11:49.584Z",
-   "views": 1252,
+   "views": 1285,
    "likes": 36,
    "comments": 0
   },
@@ -317,7 +317,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/VnwanSAhRzY",
    "postedAt": "2026-12-03T23:12:23.159Z",
-   "views": 1224,
+   "views": 1238,
    "likes": 43,
    "comments": 1
   },
@@ -328,7 +328,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/YVQg0N8ryyQ",
    "postedAt": "2026-12-04T17:25:48.154Z",
-   "views": 1025,
+   "views": 1034,
    "likes": 23,
    "comments": 0
   },
@@ -339,8 +339,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/72E6Vcc3b6U",
    "postedAt": "2026-12-04T23:11:40.904Z",
-   "views": 1010,
-   "likes": 25,
+   "views": 1038,
+   "likes": 26,
    "comments": 1
   },
   {
@@ -350,7 +350,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/W4VbMTxHz6Y",
    "postedAt": "2026-12-05T17:29:40.880Z",
-   "views": 1079,
+   "views": 1107,
    "likes": 6,
    "comments": 1
   },
@@ -361,8 +361,30 @@
    "platform": "youtube",
    "url": "https://youtu.be/nIcODtcaMrY",
    "postedAt": "2026-12-05T23:11:44.662Z",
-   "views": 1083,
+   "views": 1105,
    "likes": 18,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/8-yamaha-crossplane",
+   "title": "Yamaha's R1 fires its cylinders unevenly, on purpose 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/vou9ty8Vdig",
+   "postedAt": "2026-12-06T18:11:39.734Z",
+   "views": 1165,
+   "likes": 17,
+   "comments": 2
+  },
+  {
+   "id": "2026-W51/9-honda-vario-cvt",
+   "title": "Honda's Vario changes gear without having any gears 🤯",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/zLLwZGleCew",
+   "postedAt": "2026-12-06T23:11:44.694Z",
+   "views": 1041,
+   "likes": 14,
    "comments": 0
   },
   {
@@ -694,10 +716,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgV-xjFgHUH/",
    "postedAt": "2026-11-29T23:11:49.662Z",
-   "views": 1494,
+   "views": 1497,
    "likes": 24,
    "comments": 0,
-   "reach": 1166,
+   "reach": 1168,
    "saves": 5,
    "shares": 2
   },
@@ -722,10 +744,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgYjjJqgrc7/",
    "postedAt": "2026-11-30T23:11:40.416Z",
-   "views": 1457,
+   "views": 1458,
    "likes": 26,
    "comments": 0,
-   "reach": 1220,
+   "reach": 1221,
    "saves": 1,
    "shares": 7
   },
@@ -736,7 +758,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgambjthUGX/",
    "postedAt": "2026-12-01T18:15:18.597Z",
-   "views": 2097,
+   "views": 2098,
    "likes": 34,
    "comments": 2,
    "reach": 1760,
@@ -866,6 +888,34 @@
    "likes": 1,
    "comments": 0,
    "reach": 121,
+   "saves": 1,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/14-honda-oval-piston",
+   "title": "Honda built a bike engine with oval pistons 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgnd_pWgj05/",
+   "postedAt": "2026-12-06T18:11:44.224Z",
+   "views": 1507,
+   "likes": 36,
+   "comments": 1,
+   "reach": 1288,
+   "saves": 1,
+   "shares": 0
+  },
+  {
+   "id": "2026-W52/1-honda-acg-starter",
+   "title": "Honda's Vario has no starter motor. So what starts it? 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgoAVe6stqb/",
+   "postedAt": "2026-12-06T23:11:48.562Z",
+   "views": 130,
+   "likes": 1,
+   "comments": 0,
+   "reach": 114,
    "saves": 1,
    "shares": 0
   },
@@ -1041,7 +1091,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vTzN60jwHaU",
    "postedAt": "2026-11-29T05:11:36.629Z",
-   "views": 1603,
+   "views": 1604,
    "likes": 16,
    "comments": 0
   },
@@ -1118,7 +1168,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jou_c4sMbwI",
    "postedAt": "2026-12-02T13:13:08.057Z",
-   "views": 3445,
+   "views": 3491,
    "likes": 40,
    "comments": 0
   },
@@ -1129,7 +1179,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jJr1-YazNoE",
    "postedAt": "2026-12-03T05:11:53.677Z",
-   "views": 3314,
+   "views": 3411,
    "likes": 60,
    "comments": 1
   },
@@ -1140,8 +1190,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/Y9qYIJSjg0U",
    "postedAt": "2026-12-03T13:11:49.036Z",
-   "views": 1732,
-   "likes": 18,
+   "views": 1849,
+   "likes": 19,
    "comments": 0
   },
   {
@@ -1151,8 +1201,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/Fy8shvBywYM",
    "postedAt": "2026-12-04T05:11:45.016Z",
-   "views": 1591,
-   "likes": 16,
+   "views": 1654,
+   "likes": 17,
    "comments": 0
   },
   {
@@ -1162,8 +1212,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/fyEFuUlsiOI",
    "postedAt": "2026-12-04T13:11:52.656Z",
-   "views": 1147,
-   "likes": 10,
+   "views": 1190,
+   "likes": 12,
    "comments": 1
   },
   {
@@ -1173,8 +1223,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/wsFoMl-wyd4",
    "postedAt": "2026-12-05T05:11:42.609Z",
-   "views": 1098,
-   "likes": 8,
+   "views": 1111,
+   "likes": 9,
    "comments": 0
   },
   {
@@ -1184,8 +1234,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/0AtPRFnXh10",
    "postedAt": "2026-12-05T13:11:40.497Z",
-   "views": 1161,
-   "likes": 9,
+   "views": 1188,
+   "likes": 11,
    "comments": 0
   },
   {
@@ -1195,8 +1245,41 @@
    "platform": "youtube",
    "url": "https://youtu.be/WV3wZ3PytTQ",
    "postedAt": "2026-12-06T05:11:48.035Z",
-   "views": 1016,
-   "likes": 11,
+   "views": 1137,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/8-yamaha-crossplane",
+   "title": "Mesin Yamaha R1 sengaja meledak dengan irama nggak rata 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/TGlCbw2EGDg",
+   "postedAt": "2026-12-06T13:11:41.003Z",
+   "views": 1186,
+   "likes": 12,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/9-honda-vario-cvt",
+   "title": "Honda Vario ganti gigi tanpa punya gigi sama sekali 🤯",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/fOfqTcXNrGM",
+   "postedAt": "2026-12-07T05:11:41.807Z",
+   "views": 1212,
+   "likes": 13,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/10-volvo-pretensioner",
+   "title": "Sabuk pengaman Volvo narik badanmu begitu tabrakan mulai 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/Bv0TY1CmCXE",
+   "postedAt": "2026-12-07T13:11:46.320Z",
+   "views": 0,
+   "likes": 0,
    "comments": 0
   },
   {
@@ -1276,10 +1359,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgAJnNaI4nF/",
    "postedAt": "2026-11-21T11:43:10.476Z",
-   "views": 119,
+   "views": 120,
    "likes": 1,
    "comments": 0,
-   "reach": 109,
+   "reach": 110,
    "saves": 1,
    "shares": 0
   },
@@ -1290,10 +1373,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgAd8ckol0s/",
    "postedAt": "2026-11-21T14:40:12.826Z",
-   "views": 108,
+   "views": 109,
    "likes": 2,
    "comments": 0,
-   "reach": 104,
+   "reach": 105,
    "saves": 0,
    "shares": 0
   },
@@ -1307,7 +1390,7 @@
    "views": 135,
    "likes": 2,
    "comments": 0,
-   "reach": 117,
+   "reach": 118,
    "saves": 0,
    "shares": 0
   },
@@ -1321,7 +1404,7 @@
    "views": 132,
    "likes": 4,
    "comments": 0,
-   "reach": 125,
+   "reach": 126,
    "saves": 0,
    "shares": 0
   },
@@ -1335,7 +1418,7 @@
    "views": 136,
    "likes": 3,
    "comments": 0,
-   "reach": 125,
+   "reach": 126,
    "saves": 0,
    "shares": 0
   },
@@ -1346,10 +1429,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgHLNJuCtO0/",
    "postedAt": "2026-11-24T05:11:48.580Z",
-   "views": 121,
+   "views": 122,
    "likes": 0,
    "comments": 0,
-   "reach": 114,
+   "reach": 115,
    "saves": 1,
    "shares": 0
   },
@@ -1514,7 +1597,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgWn-vzqQb1/",
    "postedAt": "2026-11-30T05:11:50.865Z",
-   "views": 1523,
+   "views": 1527,
    "likes": 31,
    "comments": 0,
    "reach": 1161,
@@ -1542,10 +1625,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgZMwC6hlFT/",
    "postedAt": "2026-12-01T05:11:40.501Z",
-   "views": 5375,
+   "views": 5385,
    "likes": 121,
    "comments": 2,
-   "reach": 4025,
+   "reach": 4032,
    "saves": 21,
    "shares": 5
   },
@@ -1556,10 +1639,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgaDsAWAYoW/",
    "postedAt": "2026-12-01T13:11:43.317Z",
-   "views": 1449,
-   "likes": 33,
+   "views": 1453,
+   "likes": 34,
    "comments": 0,
-   "reach": 1190,
+   "reach": 1193,
    "saves": 1,
    "shares": 1
   },
@@ -1626,7 +1709,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dgg7Ji_MdLs/",
    "postedAt": "2026-12-04T05:11:48.340Z",
-   "views": 1512,
+   "views": 1514,
    "likes": 36,
    "comments": 0,
    "reach": 1184,
@@ -1668,10 +1751,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgkW3ndsE1k/",
    "postedAt": "2026-12-05T13:11:44.247Z",
-   "views": 1335,
+   "views": 1338,
    "likes": 19,
    "comments": 1,
-   "reach": 1031,
+   "reach": 1034,
    "saves": 5,
    "shares": 0
   },
@@ -1682,11 +1765,53 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgmEwMTCn8P/",
    "postedAt": "2026-12-06T05:11:52.065Z",
-   "views": 1529,
+   "views": 1569,
    "likes": 26,
    "comments": 0,
-   "reach": 1224,
+   "reach": 1249,
+   "saves": 3,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/13-ktm-cornering-abs",
+   "title": "ABS KTM tahu seberapa miring motormu 😳",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dgm7q0Kg23b/",
+   "postedAt": "2026-12-06T13:11:45.066Z",
+   "views": 171,
+   "likes": 0,
+   "comments": 0,
+   "reach": 133,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W51/14-honda-oval-piston",
+   "title": "Honda pernah bikin mesin motor dengan piston lonjong 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgopiWJqIod/",
+   "postedAt": "2026-12-07T05:11:45.993Z",
+   "views": 1758,
+   "likes": 28,
+   "comments": 0,
+   "reach": 1414,
    "saves": 2,
+   "shares": 3
+  },
+  {
+   "id": "2026-W52/1-honda-acg-starter",
+   "title": "Honda Vario nggak punya dinamo starter. Terus yang nyalain apa? 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgpgeU4AxfT/",
+   "postedAt": "2026-12-07T13:11:51.637Z",
+   "views": 121,
+   "likes": 3,
+   "comments": 0,
+   "reach": 78,
+   "saves": 0,
    "shares": 0
   }
  ],
@@ -2194,6 +2319,34 @@
    "platform": "instagram",
    "followers": 6,
    "views": 20625
+  },
+  {
+   "date": "2026-12-07",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 20,
+   "views": 35211
+  },
+  {
+   "date": "2026-12-07",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 4,
+   "views": 19438
+  },
+  {
+   "date": "2026-12-07",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 16,
+   "views": 42544
+  },
+  {
+   "date": "2026-12-07",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 6,
+   "views": 22741
   }
  ]
 }
