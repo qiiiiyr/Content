@@ -1,37 +1,37 @@
 {
- "at": "2026-12-08T14:48:34.021Z",
+ "at": "2026-12-09T17:14:06.155Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
-   "followers": 20,
-   "views": 36866,
-   "posts": 34
+   "followers": 21,
+   "views": 39416,
+   "posts": 36
   },
   {
    "lang": "en",
    "platform": "instagram",
    "name": "@cutawayen",
    "followers": 4,
-   "views": 19736,
-   "posts": 40
+   "views": 19872,
+   "posts": 42
   },
   {
    "lang": "id",
    "platform": "youtube",
    "name": "CutawayID",
    "followers": 18,
-   "views": 45272,
-   "posts": 35
+   "views": 48683,
+   "posts": 37
   },
   {
    "lang": "id",
    "platform": "instagram",
    "name": "@cutawayid",
    "followers": 7,
-   "views": 24553,
-   "posts": 40
+   "views": 25275,
+   "posts": 42
   }
  ],
  "posts": [
@@ -240,7 +240,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/B4X-Lw3h3Ig",
    "postedAt": "2026-11-30T18:13:36.301Z",
-   "views": 1295,
+   "views": 1296,
    "likes": 20,
    "comments": 0
   },
@@ -251,7 +251,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/XaLVVOXJIUc",
    "postedAt": "2026-11-30T23:11:37.004Z",
-   "views": 15,
+   "views": 17,
    "likes": 0,
    "comments": 0
   },
@@ -273,7 +273,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/7vleKA3I7Cc",
    "postedAt": "2026-12-01T23:12:03.883Z",
-   "views": 1374,
+   "views": 1377,
    "likes": 24,
    "comments": 0
   },
@@ -284,7 +284,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/ahlSSvDza8Q",
    "postedAt": "2026-12-02T18:12:03.609Z",
-   "views": 1079,
+   "views": 1081,
    "likes": 17,
    "comments": 0
   },
@@ -295,7 +295,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/K0lyjj1mhJU",
    "postedAt": "2026-12-02T23:11:39.648Z",
-   "views": 1408,
+   "views": 1411,
    "likes": 38,
    "comments": 1
   },
@@ -306,7 +306,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/t7zHoV37fjI",
    "postedAt": "2026-12-03T18:11:49.584Z",
-   "views": 1289,
+   "views": 1291,
    "likes": 37,
    "comments": 0
   },
@@ -317,7 +317,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/VnwanSAhRzY",
    "postedAt": "2026-12-03T23:12:23.159Z",
-   "views": 1238,
+   "views": 1243,
    "likes": 43,
    "comments": 1
   },
@@ -328,7 +328,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/YVQg0N8ryyQ",
    "postedAt": "2026-12-04T17:25:48.154Z",
-   "views": 1037,
+   "views": 1039,
    "likes": 23,
    "comments": 0
   },
@@ -339,7 +339,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/72E6Vcc3b6U",
    "postedAt": "2026-12-04T23:11:40.904Z",
-   "views": 1045,
+   "views": 1047,
    "likes": 26,
    "comments": 1
   },
@@ -350,7 +350,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/W4VbMTxHz6Y",
    "postedAt": "2026-12-05T17:29:40.880Z",
-   "views": 1132,
+   "views": 1144,
    "likes": 6,
    "comments": 1
   },
@@ -361,7 +361,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/nIcODtcaMrY",
    "postedAt": "2026-12-05T23:11:44.662Z",
-   "views": 1112,
+   "views": 1125,
    "likes": 18,
    "comments": 0
   },
@@ -372,7 +372,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vou9ty8Vdig",
    "postedAt": "2026-12-06T18:11:39.734Z",
-   "views": 1197,
+   "views": 1218,
    "likes": 19,
    "comments": 2
   },
@@ -383,7 +383,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/zLLwZGleCew",
    "postedAt": "2026-12-06T23:11:44.694Z",
-   "views": 1055,
+   "views": 1058,
    "likes": 14,
    "comments": 0
   },
@@ -394,8 +394,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/3IJDB1cBja4",
    "postedAt": "2026-12-07T18:18:54.162Z",
-   "views": 382,
-   "likes": 2,
+   "views": 828,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -405,8 +405,30 @@
    "platform": "youtube",
    "url": "https://youtu.be/xZOLegbFPlg",
    "postedAt": "2026-12-07T23:11:43.151Z",
-   "views": 1172,
-   "likes": 19,
+   "views": 1219,
+   "likes": 20,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/12-subaru-boxer",
+   "title": "Subaru's pistons punch toward each other, on purpose 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/EkEeIWoAoZE",
+   "postedAt": "2026-12-08T18:11:43.375Z",
+   "views": 1059,
+   "likes": 20,
+   "comments": 1
+  },
+  {
+   "id": "2026-W51/13-ktm-cornering-abs",
+   "title": "KTM's ABS knows how far you're leaning 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/0YMiT0YjTl8",
+   "postedAt": "2026-12-08T23:12:21.904Z",
+   "views": 927,
+   "likes": 14,
    "comments": 0
   },
   {
@@ -738,7 +760,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgV-xjFgHUH/",
    "postedAt": "2026-11-29T23:11:49.662Z",
-   "views": 1497,
+   "views": 1498,
    "likes": 24,
    "comments": 0,
    "reach": 1168,
@@ -780,11 +802,11 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgambjthUGX/",
    "postedAt": "2026-12-01T18:15:18.597Z",
-   "views": 2098,
+   "views": 2099,
    "likes": 34,
    "comments": 2,
    "reach": 1760,
-   "saves": 5,
+   "saves": 4,
    "shares": 19
   },
   {
@@ -794,7 +816,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgbIZYuxLsy/",
    "postedAt": "2026-12-01T23:12:08.176Z",
-   "views": 1320,
+   "views": 1322,
    "likes": 23,
    "comments": 0,
    "reach": 1086,
@@ -970,6 +992,34 @@
    "shares": 0
   },
   {
+   "id": "2026-W52/4-bugatti-chiron-turbos",
+   "title": "Bugatti's Chiron has four turbos and keeps two switched off 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgsnlzZMeR-/",
+   "postedAt": "2026-12-08T18:11:47.619Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "reach": 0,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W52/5-yamaha-nmax-vva",
+   "title": "Yamaha's NMAX swaps to a wilder camshaft at 6,000 rpm 👀",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgtKEOouzRl/",
+   "postedAt": "2026-12-08T23:12:26.301Z",
+   "views": 132,
+   "likes": 1,
+   "comments": 0,
+   "reach": 115,
+   "saves": 0,
+   "shares": 0
+  },
+  {
    "id": "2026-W47/1-four-stroke",
    "title": "Mesinmu meledak 50 kali per detik",
    "lang": "id",
@@ -1053,7 +1103,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/cnQEtLNVzvs",
    "postedAt": "2026-11-25T13:11:50.227Z",
-   "views": 1349,
+   "views": 1350,
    "likes": 14,
    "comments": 0
   },
@@ -1196,7 +1246,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/4Bags3VUj7g",
    "postedAt": "2026-12-01T13:11:39.924Z",
-   "views": 1027,
+   "views": 1028,
    "likes": 7,
    "comments": 0
   },
@@ -1207,7 +1257,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/gj8O56kKf90",
    "postedAt": "2026-12-02T05:11:44.571Z",
-   "views": 1243,
+   "views": 1244,
    "likes": 10,
    "comments": 0
   },
@@ -1229,7 +1279,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jJr1-YazNoE",
    "postedAt": "2026-12-03T05:11:53.677Z",
-   "views": 3415,
+   "views": 3417,
    "likes": 60,
    "comments": 1
   },
@@ -1251,7 +1301,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Fy8shvBywYM",
    "postedAt": "2026-12-04T05:11:45.016Z",
-   "views": 1661,
+   "views": 1662,
    "likes": 17,
    "comments": 0
   },
@@ -1262,7 +1312,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/fyEFuUlsiOI",
    "postedAt": "2026-12-04T13:11:52.656Z",
-   "views": 1208,
+   "views": 1209,
    "likes": 12,
    "comments": 1
   },
@@ -1273,8 +1323,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/wsFoMl-wyd4",
    "postedAt": "2026-12-05T05:11:42.609Z",
-   "views": 1117,
-   "likes": 9,
+   "views": 1127,
+   "likes": 10,
    "comments": 0
   },
   {
@@ -1284,7 +1334,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/0AtPRFnXh10",
    "postedAt": "2026-12-05T13:11:40.497Z",
-   "views": 1224,
+   "views": 1237,
    "likes": 11,
    "comments": 0
   },
@@ -1295,8 +1345,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/WV3wZ3PytTQ",
    "postedAt": "2026-12-06T05:11:48.035Z",
-   "views": 1151,
-   "likes": 14,
+   "views": 1176,
+   "likes": 15,
    "comments": 0
   },
   {
@@ -1306,8 +1356,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/TGlCbw2EGDg",
    "postedAt": "2026-12-06T13:11:41.003Z",
-   "views": 1364,
-   "likes": 13,
+   "views": 1465,
+   "likes": 14,
    "comments": 0
   },
   {
@@ -1317,8 +1367,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/fOfqTcXNrGM",
    "postedAt": "2026-12-07T05:11:41.807Z",
-   "views": 1362,
-   "likes": 15,
+   "views": 1467,
+   "likes": 16,
    "comments": 0
   },
   {
@@ -1328,7 +1378,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Bv0TY1CmCXE",
    "postedAt": "2026-12-07T13:11:46.320Z",
-   "views": 1074,
+   "views": 1077,
    "likes": 7,
    "comments": 0
   },
@@ -1339,7 +1389,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/j3GVGWZrG4c",
    "postedAt": "2026-12-08T05:11:53.694Z",
-   "views": 1029,
+   "views": 1087,
    "likes": 10,
    "comments": 0
   },
@@ -1350,8 +1400,30 @@
    "platform": "youtube",
    "url": "https://youtu.be/NXiIDb9TRwY",
    "postedAt": "2026-12-08T13:11:46.331Z",
-   "views": 206,
-   "likes": 1,
+   "views": 1059,
+   "likes": 3,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/13-ktm-cornering-abs",
+   "title": "ABS KTM tahu seberapa miring motormu 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/gnKyvGDcysE",
+   "postedAt": "2026-12-09T05:11:45.920Z",
+   "views": 1370,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "2026-W51/14-honda-oval-piston",
+   "title": "Honda pernah bikin mesin motor dengan piston lonjong 🤯",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/vBGlD50XO0Q",
+   "postedAt": "2026-12-09T13:11:51.706Z",
+   "views": 866,
+   "likes": 8,
    "comments": 0
   },
   {
@@ -1697,7 +1769,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgZMwC6hlFT/",
    "postedAt": "2026-12-01T05:11:40.501Z",
-   "views": 5387,
+   "views": 5396,
    "likes": 120,
    "comments": 2,
    "reach": 4032,
@@ -1865,10 +1937,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgopiWJqIod/",
    "postedAt": "2026-12-07T05:11:45.993Z",
-   "views": 1979,
+   "views": 1992,
    "likes": 30,
    "comments": 0,
-   "reach": 1590,
+   "reach": 1599,
    "saves": 2,
    "shares": 3
   },
@@ -1879,10 +1951,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgpgeU4AxfT/",
    "postedAt": "2026-12-07T13:11:51.637Z",
-   "views": 1281,
+   "views": 1283,
    "likes": 20,
    "comments": 0,
-   "reach": 1076,
+   "reach": 1078,
    "saves": 4,
    "shares": 0
   },
@@ -1907,10 +1979,38 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgsFXfNzOcv/",
    "postedAt": "2026-12-08T13:11:51.870Z",
-   "views": 269,
+   "views": 562,
+   "likes": 7,
+   "comments": 0,
+   "reach": 485,
+   "saves": 0,
+   "shares": 1
+  },
+  {
+   "id": "2026-W52/4-bugatti-chiron-turbos",
+   "title": "Bugatti Chiron punya empat turbo, dua sengaja dimatikan 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DgtzIP3gi1w/",
+   "postedAt": "2026-12-09T05:11:49.916Z",
+   "views": 263,
    "likes": 4,
    "comments": 0,
-   "reach": 162,
+   "reach": 216,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W52/5-yamaha-nmax-vva",
+   "title": "Yamaha NMAX ganti 'karakter' mesin di 6.000 rpm 👀",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DguqE9woZMa/",
+   "postedAt": "2026-12-09T13:11:56.887Z",
+   "views": 142,
+   "likes": 1,
+   "comments": 0,
+   "reach": 122,
    "saves": 0,
    "shares": 0
   }
@@ -2475,6 +2575,34 @@
    "platform": "instagram",
    "followers": 7,
    "views": 24553
+  },
+  {
+   "date": "2026-12-09",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 21,
+   "views": 39416
+  },
+  {
+   "date": "2026-12-09",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 4,
+   "views": 19872
+  },
+  {
+   "date": "2026-12-09",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 18,
+   "views": 48683
+  },
+  {
+   "date": "2026-12-09",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 7,
+   "views": 25275
   }
  ]
 }
