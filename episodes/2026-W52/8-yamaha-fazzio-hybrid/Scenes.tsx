@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {type CamKey, Engine, HudLine, Readout, Stage, cycleState, mat, pullBack, ringPath, useFocus, useScene} from '../../../src/stage';
+import {type CamKey, Engine, GlbModel, HudLine, Readout, Stage, cycleState, mat, pullBack, ringPath, useFocus, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -13,8 +13,8 @@ const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 2.3);
 const Y = 3.2;
 const BATT: V3 = [-3.4, 1.0, 0];
-const WHOLE: V3 = [7.8, 4.4, 12];
-const ENGINE_AT: V3 = [0, 2.6, 0];
+const WHOLE: V3 = [8.8, 4.7, 13.5];
+const ENGINE_AT: V3 = [0, 2.2, -1.2];
 const feed: V3[] = [[BATT[0] + 0.45, BATT[1] + 0.9, 0], [BATT[0] + 1.2, Y - 1, 0.4], [-1.3, Y - 0.8, 0.6]];
 
 /** The SMG, axle along z: copper stator coils inside a spinning bell of magnets. `power` 0..1 lights the coils
@@ -83,17 +83,14 @@ const Battery = () => (
 	</group>
 );
 
-/** No model of the Fazzio yet (CLAUDE.md: never put its name on a scooter that doesn't look like it), so the wide shots
- * show its power unit: the engine with the Smart Motor Generator beside it. `x` slides it (pulling away). */
+/** The Yamaha Fazzio (generated model public/models/yamaha-fazzio.glb) as glass, with the running engine inside.
+ * `x` slides it (pulling away from the red light); rpm 0 = engine stopped. */
 const Glass = ({sec, rpm = 600, x = 0}: {sec: number; rpm?: number; x?: number}) => (
-	<group position={[x, 0, 0]}>
-		<group scale={0.55}>
+	<GlbModel url="models/yamaha-fazzio.glb" height={5.5} opacity={0.38} position={[x, 0, 0]}>
+		<group position={[0, 1.5, -1.2]} scale={0.3}>
 			<Engine s={rpm ? cycleState(sec * rpm, sec) : {crank: 0, gas: '#3a4150'}} valves={false} />
 		</group>
-		<group position={[2.4, 1.6 - Y * 0.6, 0]} scale={0.6}>
-			<Acg spin={(sec * rpm) / 60} open={1} />
-		</group>
-	</group>
+	</GlbModel>
 );
 
 /** A traffic light at the kerb: `red` 0..1. */
@@ -121,8 +118,8 @@ const Light = ({red}: {red: number}) => (
 const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();
 	const cam = pb([
-		{t: 0, pos: WHOLE, look: [0, 3.4, 0]},
-		{t: 0.45, pos: [7, 4.2, 11], look: [0, 3.4, 0]},
+		{t: 0, pos: WHOLE, look: [0, 4.6, 0]},
+		{t: 0.45, pos: [8.2, 4.5, 12.6], look: [0, 4.6, 0]},
 		{t: 0.48, pos: [4.5, Y + 2.2, 7], look: [0, Y, 0], cut: true},
 		{t: 1, pos: [3.8, Y + 1.8, 6.2], look: [0, Y, 0]},
 	]);
@@ -241,7 +238,7 @@ const Finale = () => {
 	const {sec} = useScene();
 	return (
 		<>
-			<Stage cam={pb([{t: 0, pos: [-7.8, 4.4, 12], look: [0, 3.4, 0]}, {t: 1, pos: [-9, 4.8, 13.5], look: [0, 3.4, 0]}])}>
+			<Stage cam={pb([{t: 0, pos: [-8.8, 4.7, 13.5], look: [0, 3.4, 0]}, {t: 1, pos: [-9.8, 5, 15], look: [0, 3.4, 0]}])}>
 				<Glass sec={sec} />
 			</Stage>
 			<PaperTag at={0.5} lines={{en: ['CUTAWAY', 'ENGINE LAB', 'No. 044'], id: ['BONGKAR PASANG', 'LAB MESIN', 'No. 044']}} />
