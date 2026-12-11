@@ -1,17 +1,17 @@
 {
   "strategist": "Viewers can test the trick on themselves (close one eye, then the other), which makes the mechanism stick. It turns a radar-like gadget into something human, and the close is a dare to tag a friend.",
-  "creativeDirector": "Frame 1: our car behind another, label 'Subaru EyeSight'; cut to the two glowing cameras with sight lines. Slow motion as the car ahead closes in and the two pictures drift apart. Last frame: both cars, tag No. 046. No generated model of this product yet, so per CLAUDE.md no generic vehicle carries its name: the product is named on the two cameras on the windscreen.",
+  "creativeDirector": "Frame 1: the generated Subaru Outback model as glass beside the generic car ahead, label 'Subaru Outback'; cut to the two glowing cameras with sight lines. Slow motion as the car ahead closes in and the two pictures drift apart. Last frame: both cars from the other side, tag No. 046.",
   "artDirector": "The cameras glow cyan with two HUD sight lines to the car ahead. Two small camera pictures on screen show the red car shifting; they sit above the caption band.",
   "copywriter": "Hook: 'Subaru's EyeSight judges distance the way you do: with two eyes.' Title: 'Subaru's EyeSight sees in 3D with two eyes, like you 👀'. Close (send): 'Send this to someone who says they don't need driver assists.'",
   "storyboard": [
-    "From behind our car with the car ahead in view, label Subaru EyeSight on the camera pair; cut to the two cameras, sight lines, label Two eyes",
+    "Side view: the glass Outback and the car ahead, label Subaru Outback; cut to the two cameras, sight lines, label Two eyes",
     "Cameras close, label Behind the windscreen; top view with a gap arrow, label ≈ 30 cm",
     "Far car then near car, the two pictures show a small then a big jump",
     "Top view as the gap closes, the pictures drift, label Measures the shift",
     "Slow motion: gap closes, distance line, pictures drift apart",
-    "Brake lights, labels Warning! and Brakes by itself; cut wide",
+    "Brake lights; wide side view of the Outback braking behind the car ahead, labels Warning! and Brakes by itself",
     "Both cars from the other side, paper tag No. 046"
   ],
-  "producer": "Reuses Car twice, HudLine, TimeTag. Local camera bar; the two pictures are a light HTML overlay, no 3D cost. The generic Car/Motorcycle no longer carries the product name (CLAUDE.md).",
+  "producer": "Reuses Car twice, HudLine, TimeTag. Local camera bar; the two pictures are a light HTML overlay, no 3D cost. The wide shots use the generated Subaru Outback model (public/models/subaru-outback.glb) as glass, opacity 0.55; the close shots keep the plain car so the camera pair sits exactly at the windscreen. The car ahead stays generic.",
   "intern": "Test episode for car-safety-tech. Facts from Subaru's own releases (stereo cameras, distance from the difference between images, warning and braking); the 30 cm is 'about a foot' in the sources."
 }
