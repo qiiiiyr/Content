@@ -1,0 +1,17 @@
+{
+  "strategist": "Avanza is the car most Indonesian families know, and its owners rarely hear what the engine does. Send line names the owner.",
+  "creativeDirector": "Frame 1 shows the named subject with the key part glowing and the brand label. One slow-motion moment on the payoff scene. Last frame: paper tag No. 54.",
+  "artDirector": "Act 1 the whole mechanism with the named part lit; act 2 each named part glows in turn while the rest turns see-through; act 3 the catch, then the wide shot.",
+  "copywriter": "Hook: 'A Toyota Avanza engine changes its valve timing while you drive.' Title: 'Toyota's Avanza shifts its valve timing while you drive 🤯'. Close (send): 'Send this to a friend who drives an Avanza.'",
+  "storyboard": [
+    "Cold open, label Toyota Avanza",
+    "label Dual VVT-i",
+    "label Oil turns the cam",
+    "label Computer picks timing",
+    "label Opens earlier or later, slow motion",
+    "label Lock pin at start",
+    "label "
+  ],
+  "producer": "Reuses Engine, HudLine and ringPath; only the intake/exhaust timing is shifted in code. Cheap render.",
+  "intern": "Facts limited to what Toyota Auto2000 and the Toyota NR-engine FAQ say; no claim about gain in power or fuel."
+}

@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Yamaha two-strokes pump in their own oil as you ride 🤯 #shorts",
+    "id": "Motor 2-tak Yamaha nyuntikkin oli sendiri pas kamu gas 🤯 #shorts"
+  },
+  "description": {
+    "en": "Yamaha's Autolube system, first used in 1963, keeps two-stroke oil in a separate tank and feeds it with an engine-driven pump, metered by engine speed and linked to the throttle cable, so nobody has to pre-mix oil into the petrol.",
+    "id": "Sistem Autolube Yamaha, dipakai sejak 1963, menaruh oli 2-tak di tangki terpisah dan menyalurkannya lewat pompa yang digerakkan mesin, diatur putaran mesin dan terhubung ke kabel gas, jadi oli nggak perlu dicampur manual ke bensin."
+  },
+  "hashtags": [
+    "yamaha",
+    "autolube",
+    "2tak",
+    "twostroke",
+    "motor"
+  ],
+  "sources": [
+    "https://global.yamaha-motor.com/design_technology/technology/power_source/007/",
+    "https://japan.webike.net/moto_news/?p=92988",
+    "https://en.wikipedia.org/wiki/Automatic_lubrication"
+  ],
+  "scenes": [
+    {
+      "en": "Yamaha's two-strokes *add their own oil* while you ride.",
+      "id": "Motor 2-tak Yamaha *nyampur oli sendiri* pas kamu jalan."
+    },
+    {
+      "en": "Old two-strokes needed oil mixed into the petrol by hand. Yamaha's *Autolube* does it for you.",
+      "id": "Dulu 2-tak harus dicampur oli ke bensin manual. Sistem *Autolube* Yamaha yang ngerjain."
+    },
+    {
+      "en": "The oil sits in a *separate tank*, and a small pump on the engine feeds it in.",
+      "id": "Olinya di *tangki terpisah*, dan pompa kecil di mesin yang menyalurkannya."
+    },
+    {
+      "en": "The pump runs off the engine, so it feeds *more oil* as the engine speeds up.",
+      "id": "Pompanya ikut putaran mesin, jadi makin kencang, olinya *makin banyak*."
+    },
+    {
+      "en": "A cable from the *throttle* also tells it how hard you are twisting.",
+      "id": "Kabel dari *gas* juga ngasih tahu seberapa dalam kamu memutar."
+    },
+    {
+      "en": "The oil burns with the fuel, so you only need to *top up the tank*.",
+      "id": "Olinya terbakar bareng bensin, jadi kamu cukup *isi tangki oli*."
+    },
+    {
+      "en": "Send this to someone who still misses the *smoke of a two-stroke*.",
+      "id": "Kirim ke teman yang masih kangen *asap 2-tak*."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "strategist": "The Harley sound is the most famous engine sound there is; the 315/405 numbers make the rumble a puzzle with an answer. Ends on a question that splits smooth-engine and rumble fans.",
+  "creativeDirector": "Frame 1 shows the named subject with the key part glowing and the brand label. One slow-motion moment on the payoff scene. Last frame: paper tag No. 57.",
+  "artDirector": "Act 1 the whole mechanism with the named part lit; act 2 each named part glows in turn while the rest turns see-through; act 3 the catch, then the wide shot.",
+  "copywriter": "Hook: 'A Harley-Davidson V-twin fires unevenly, and that is its sound.' Title: 'Harley's V-twin fires unevenly, and that's its sound 😳'. Close (question): 'Would you trade a smooth engine for that rumble?'",
+  "storyboard": [
+    "Cold open, label Harley-Davidson V-twin",
+    "label One crankpin",
+    "label Fires, then 315°",
+    "label Waits 405°, slow motion",
+    "label The rumble",
+    "label Shakes more",
+    "label "
+  ],
+  "producer": "Reuses EngineBank (vee 45, custom firing offsets) and Readout. Two cylinders only; cheap render.",
+  "intern": "Angles are Jalopnik's 315 and 405 for a 45 degree twin, matching the general rule from the patent text."
+}

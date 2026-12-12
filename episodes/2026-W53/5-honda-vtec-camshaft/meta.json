@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Honda's VTEC swaps to a wilder camshaft mid-rev 🤯 #shorts",
+    "id": "Honda VTEC ganti camshaft sendiri di tengah putaran mesin 🤯 #shorts"
+  },
+  "description": {
+    "en": "Honda's VTEC gives each pair of valves three cam lobes. At low revs only the outer two work. Above a set rpm, which depends on the engine, oil pressure pushes a pin that locks the rocker arms together and the high-lift cam takes over.",
+    "id": "VTEC Honda memberi tiap pasang katup tiga lobe cam. Di putaran rendah hanya dua lobe luar yang bekerja. Di atas rpm tertentu, yang beda tiap mesin, tekanan oli mendorong pin yang mengunci rocker arm dan cam angkat tinggi mengambil alih."
+  },
+  "hashtags": [
+    "honda",
+    "vtec",
+    "camshaft",
+    "mesin",
+    "mobil"
+  ],
+  "sources": [
+    "https://global.honda/en/tech/engine/car/B16A_integra_vtec/",
+    "https://hondanews.com/en-US/honda-automobiles/releases/vtec",
+    "https://www.motor1.com/features/724932/how-honda-vtec-works/"
+  ],
+  "scenes": [
+    {
+      "en": "Honda's *VTEC* swaps to a *wilder camshaft* while the engine is still running.",
+      "id": "*VTEC* Honda ganti ke *camshaft yang lebih galak* saat mesin masih jalan."
+    },
+    {
+      "en": "Each pair of valves gets *three cam lobes* and three rocker arms.",
+      "id": "Tiap pasang katup punya *tiga lobe cam* dan tiga rocker arm."
+    },
+    {
+      "en": "At low revs only the *two outer lobes* open the valves, gently.",
+      "id": "Di putaran rendah cuma *dua lobe luar* yang membuka katup, halus."
+    },
+    {
+      "en": "Past a set rpm, oil pressure pushes a *pin* through the rocker arms.",
+      "id": "Lewat rpm tertentu, tekanan oli mendorong *pin* menembus rocker arm."
+    },
+    {
+      "en": "Now all three are *locked together*, and the big middle lobe takes over.",
+      "id": "Sekarang ketiganya *terkunci*, dan lobe tengah yang besar mengambil alih."
+    },
+    {
+      "en": "The valves open *wider and longer*, so the engine breathes deeper at high revs.",
+      "id": "Katup membuka *lebih lebar dan lama*, jadi mesin bernapas lebih dalam di putaran tinggi."
+    },
+    {
+      "en": "*Smooth low revs*, or that VTEC kick: which do you pick?",
+      "id": "*Halus di putaran rendah*, atau sentakan VTEC itu: kamu pilih yang mana?"
+    }
+  ]
+}
