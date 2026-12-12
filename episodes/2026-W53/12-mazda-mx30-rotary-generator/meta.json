@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Mazda's rotary is back, and it doesn't drive the wheels 😳 #shorts",
+    "id": "Mesin rotari Mazda balik lagi, tapi nggak menggerakkan roda 😳 #shorts"
+  },
+  "description": {
+    "en": "In the Mazda MX-30 R-EV an 830cc single-rotor engine only generates electricity: an electric motor of 125 kW drives the wheels. Under hard acceleration the rotary can start and feed the motor directly, which Mazda likens to a kickdown.",
+    "id": "Di Mazda MX-30 R-EV, mesin rotari satu rotor 830cc hanya membuat listrik: motor listrik 125 kW yang menggerakkan roda. Saat akselerasi keras rotari bisa menyala dan menyuplai motor langsung, yang oleh Mazda disamakan dengan kickdown."
+  },
+  "hashtags": [
+    "mazda",
+    "mx30",
+    "rotary",
+    "wankel",
+    "mobil"
+  ],
+  "sources": [
+    "https://newsroom.mazda.com/en/publicity/release/2023/202301/230113a.html",
+    "https://goodwood.com/grr/road/news/2023/1/mazdas-new-rotary-is-the-mx-30-that-makes-the-most-sense",
+    "https://carmagazine.co.uk/car-news/first-official-pictures/mazda/mx-30-r-ev-hybrid"
+  ],
+  "scenes": [
+    {
+      "en": "Mazda brought its *rotary* back, but it no longer drives the *wheels*.",
+      "id": "Mazda menghidupkan lagi *rotari*, tapi sekarang nggak menggerakkan *roda*."
+    },
+    {
+      "en": "In the *MX-30 R-EV*, a small *830cc* single-rotor engine just makes electricity.",
+      "id": "Di *MX-30 R-EV*, mesin rotari satu rotor *830cc* kecil itu cuma membuat listrik."
+    },
+    {
+      "en": "A *125 kW* electric motor is what turns the wheels. It sits where the engine used to drive the wheels.",
+      "id": "Motor listrik *125 kW* yang memutar roda. Dulu rotari yang menggerakkan roda."
+    },
+    {
+      "en": "The rotary spins a *generator* that charges the battery.",
+      "id": "Rotari memutar *generator* yang mengisi baterai."
+    },
+    {
+      "en": "Under hard acceleration it can start and feed the motor *directly*. The rotary stays off in normal driving.",
+      "id": "Saat akselerasi keras, rotari bisa menyala dan menyuplai motor *langsung*. Rotari mati saat jalan biasa."
+    },
+    {
+      "en": "Mazda likens that to a *kickdown* in an automatic. Quiet when it can, loud when it must.",
+      "id": "Mazda menyamakannya dengan *kickdown* di mobil matik. Senyap kalau bisa, bersuara kalau perlu."
+    },
+    {
+      "en": "Send this to a friend who *misses the rotary*.",
+      "id": "Kirim ke temanmu yang *kangen rotari*."
+    }
+  ]
+}

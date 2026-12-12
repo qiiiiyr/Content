@@ -1,0 +1,17 @@
+{
+  "strategist": "A road-trip story with a surprising object (fuel from a pharmacy). Dated 1888, no product to misrepresent: the schematic is a three-wheeler, as the Patent-Motorwagen was.",
+  "creativeDirector": "Frame 1 shows the named subject with the key part glowing and the brand label. One slow-motion moment on the payoff scene. Last frame: paper tag No. 60.",
+  "artDirector": "Act 1 the whole mechanism with the named part lit; act 2 each named part glows in turn while the rest turns see-through; act 3 the catch, then the wide shot.",
+  "copywriter": "Hook: 'The first long car trip ended up at a pharmacy.' Title: 'The first long car trip needed a pharmacy for fuel 😳'. Close (send): 'Send this to someone who loves a road trip.'",
+  "storyboard": [
+    "Cold open, label Wiesloch, 1888",
+    "label Patent-Motorwagen",
+    "label Ligroin from a pharmacy, slow motion",
+    "label Leather on brake block",
+    "label First brake lining",
+    "label Chain repaired",
+    "label "
+  ],
+  "producer": "Reuses Engine, Wheel, Gear, Rod and HudLine; new local trike and pharmacy built from a few meshes. Cheap render.",
+  "intern": "Sources disagree on who repaired what and on the distance (104 to 106 km), so the copy says about 100 km and \"a smith\"; the brake lining is called \"often called the first\"."
+}

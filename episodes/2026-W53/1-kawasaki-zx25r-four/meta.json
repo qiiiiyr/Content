@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Kawasaki squeezed four cylinders into a 250cc bike 🤯 #shorts",
+    "id": "Kawasaki ZX-25R: motor 250cc tapi silindernya empat 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Kawasaki Ninja ZX-25R splits its 249cc into four small cylinders with 16 valves. Light pistons let it rev to about 17,000 rpm and its power peaks near 15,500 rpm. Kawasaki and RideApart quote slightly different redlines, so we say about.",
+    "id": "Kawasaki Ninja ZX-25R membagi 249cc jadi empat silinder kecil dengan 16 katup. Piston ringan bikin putarannya bisa sekitar 17.000 rpm dan tenaga puncak di sekitar 15.500 rpm. Kawasaki dan RideApart menyebut redline yang sedikit beda, jadi kami tulis sekitar."
+  },
+  "hashtags": [
+    "kawasaki",
+    "zx25r",
+    "ninja250",
+    "inlinefour",
+    "motor"
+  ],
+  "sources": [
+    "https://www.rideapart.com/features/427839/2020-kawasaki-zx25r-overview/",
+    "https://www.kawasaki.co.th/en/motorcycle/ninjazx25r",
+    "https://www.rideapart.com/articles/388643/kawasak-ninja-zx25r-redline-video-feature/"
+  ],
+  "scenes": [
+    {
+      "en": "A *Kawasaki ZX-25R* is only 250cc. But it has *four cylinders*.",
+      "id": "*Kawasaki ZX-25R* cuma 250cc. Tapi silindernya *empat*."
+    },
+    {
+      "en": "Most 250s use one or two. Kawasaki split the same 249cc into four small cylinders.",
+      "id": "Motor 250 biasanya satu atau dua silinder. Kawasaki bagi 249cc itu jadi empat silinder kecil."
+    },
+    {
+      "en": "Small cylinders mean *light pistons*, and light pistons can change direction *fast*.",
+      "id": "Silinder kecil berarti *piston ringan*, dan piston ringan bisa bolak-balik *cepat*."
+    },
+    {
+      "en": "That's how it spins to about *17,000 rpm*, far past most road bikes.",
+      "id": "Makanya putarannya bisa sampai sekitar *17.000 rpm*, jauh di atas kebanyakan motor jalanan."
+    },
+    {
+      "en": "Sixteen valves let all four breathe, and the power peaks high, near *15,500 rpm*.",
+      "id": "Enam belas katup mengatur napas empat silinder, dan tenaga puncaknya ada di sekitar *15.500 rpm*."
+    },
+    {
+      "en": "The catch: its power lives at the *top*, so you have to keep the revs up.",
+      "id": "Catatannya: tenaganya ada di putaran *atas*, jadi harus rajin diputar tinggi."
+    },
+    {
+      "en": "Would you take *four tiny cylinders*, or one big one?",
+      "id": "Pilih *empat silinder kecil*, atau satu yang besar?"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Honda's Super Cub shifts gears with no clutch lever 🤯 #shorts",
+    "id": "Motor bebek Honda pindah gigi tanpa tuas kopling 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Honda Super Cub uses a centrifugal clutch: weights fling outward as the engine speeds up and engage the drive, so there is no clutch lever. A linkage tied to the foot shifter frees the clutch during a gear change. Details vary by model.",
+    "id": "Honda Super Cub memakai kopling sentrifugal: bobot terlempar keluar saat mesin berputar cepat lalu menyambungkan tenaga, jadi nggak ada tuas kopling. Mekanisme yang terhubung ke pedal gigi melepas kopling saat pindah gigi. Detail beda tiap model."
+  },
+  "hashtags": [
+    "honda",
+    "supercub",
+    "kopling",
+    "bebek",
+    "motor"
+  ],
+  "sources": [
+    "https://global.honda/en/Cub/history/stories/vol1/p1.html",
+    "https://japan.webike.net/moto_news/webike-original/how-to/20210312-what-is-centrifugal-in-the-centrifugal-clutch-represented-by-super-cubmaintenance-of-mechanisms-that-allow-you-to-wait-at-traffic-lights-in-low-gear/",
+    "https://en.wikipedia.org/wiki/Honda_Super_Cub"
+  ],
+  "scenes": [
+    {
+      "en": "A *Honda Super Cub* shifts gears with *no clutch lever*.",
+      "id": "*Honda Super Cub* pindah gigi *tanpa tuas kopling*."
+    },
+    {
+      "en": "It has a *centrifugal clutch*: weights fling outward as the engine speeds up.",
+      "id": "Koplingnya *sentrifugal*: bobot terlempar keluar saat mesin makin cepat."
+    },
+    {
+      "en": "At idle the weights stay in, so the wheel is *disconnected*.",
+      "id": "Saat langsam, bobot tetap di dalam, jadi roda *terputus* dari mesin."
+    },
+    {
+      "en": "Rev it, and the weights swing out and *grip the drum*, so the bike pulls away.",
+      "id": "Gas sedikit, bobot mengayun keluar dan *mencengkeram drum*, motor pun jalan."
+    },
+    {
+      "en": "To change gear you toe the pedal, and a linkage *frees the clutch* for a moment.",
+      "id": "Buat pindah gigi kamu injak pedal, dan tuas penghubung *melepas kopling* sesaat."
+    },
+    {
+      "en": "That is why it can wait in gear at a red light *without stalling*.",
+      "id": "Makanya motornya bisa nunggu di lampu merah dalam gigi *tanpa mati*."
+    },
+    {
+      "en": "Would you miss the *clutch lever*, or never go back?",
+      "id": "Kamu bakal kangen *tuas kopling*, atau nggak mau balik lagi?"
+    }
+  ]
+}

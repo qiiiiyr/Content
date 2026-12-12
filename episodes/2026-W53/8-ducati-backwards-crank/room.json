@@ -1,0 +1,17 @@
+{
+  "strategist": "Ducati fans share engineering trivia; the \"backwards on purpose\" hook flips what people assume about engines. Send line to a Ducati fan.",
+  "creativeDirector": "Frame 1 shows the named subject with the key part glowing and the brand label. One slow-motion moment on the payoff scene. Last frame: paper tag No. 58.",
+  "artDirector": "Act 1 the whole mechanism with the named part lit; act 2 each named part glows in turn while the rest turns see-through; act 3 the catch, then the wide shot.",
+  "copywriter": "Hook: 'The Ducati Panigale V4 spins its crankshaft backwards on purpose.' Title: 'Ducati's Panigale V4 spins its crank backwards on purpose 😳'. Close (send): 'Send this to a friend who loves Ducatis.'",
+  "storyboard": [
+    "Cold open, label Ducati Panigale V4",
+    "label Opposite to wheels",
+    "label Gyroscopic pull",
+    "label Part of it cancelled, slow motion",
+    "label Front end held down",
+    "label Extra gear",
+    "label "
+  ],
+  "producer": "Reuses Wheel, Gear, Engine, HudLine and ringPath. Bike itself not drawn (no Ducati model); the part close-up opens instead. Cheap render.",
+  "intern": "Claims limited to what Ducati says (gyroscopic offset, inertial torque lowering the front end) and the Bennetts note on the extra gear. Magnitude not claimed."
+}

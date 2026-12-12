@@ -1,7 +1,7 @@
 {
   "currentTheme": "engines-inside",
   "themeSince": "2026-11-16",
-  "testTheme": "car-safety-tech",
+  "testTheme": "vehicle-history",
   "thresholds": {
     "minWeeksOnTheme": 4,
     "minTestEpisodes": 4,
@@ -14,15 +14,15 @@
   },
   "lessons": [
     "Proven on our channels: named-product Reels (W50-W51: Honda idle stop, Honda offset cylinder, Mazda Skyactiv-X, Mercedes PRE-SAFE) got 1,200-4,200 Instagram views each, against about 140 for generic mechanism topics. Keep every episode in this format: a hidden feature of a real, named product people know, brand and model in the title and in frame 1, the mechanism as the payoff. English: famous global cars and bikes. Indonesian: what Indonesians ride (Beat, Vario, Scoopy, NMAX, Avanza, Xpander, Innova). Every product claim needs 2 sources, the maker's own first.",
+    "Top posts so far flip a design choice that looks wrong, named brand first: Honda offset cylinder ('sengaja' / 'on purpose') 5,398 ID Instagram views, Yamaha NMAX no iron liner 2,099 EN, Honda oval piston 2,022 ID. Use the 'on purpose' / 'sengaja' wording or an equally odd contradiction in the hook of at least 5 of 14 episodes.",
     "Title = brand + surprising capability + one emoji (👀 🤯 😳), under 70 characters, never 'how X works' ('Honda scooters switch off their engine at every red light 🤯').",
     "Frame 1 is already moving: a cold open mid-action or the part flying together (<Engine explode>), with the hook's key number or words on screen; never a slow push-in on an empty shot.",
-    "Animation language (docs/styles.md): 2-3 shots per scene (cut: true), X-ray focus and a <Callout> on the part the narration names, one slow-motion moment with <TimeTag> on the moment the episode is about.",
     "Sends are the missing signal (0-6 shares a post even on 1,400-view Reels; Instagram says sends per reach is one of its strongest signals). Safety topics drew the most (PRE-SAFE: 6). Send lines name a person ('Send this to a friend who rides a Fazzio'); question lines are answered in one word ('yes or no?').",
     "Frame 1 names the product on screen (a Callout with brand and model on the whole vehicle) and the hook says the brand in its first three words, so the hook reads with the sound off before the viewer swipes.",
-    "Indonesian reach follows ownership: the same Reel format got 4,232 ID views for a Honda scooter and 140 for a Mazda. At least 6 of 14 episodes are on products Indonesians own (Beat, Vario, NMAX, Fazzio, Avanza, Innova); Indonesian titles lead with that name.",
     "Hook that holds (YouTube % watched): flip what the viewer believes about their own vehicle, then ask ('A diesel has no spark plugs. So what lights it?' 55-84%; 'Pressing the clutch doesn't connect anything' 60-72%). The 'X times a second' number hook held only 37-58%: use it in at most 2 of 14.",
     "Under 58 s in both languages: our longest video (56 s) was watched least (35%). Answer the hook's question by scene 4; keep the last scenes for the catch and the closing line.",
-    "English and Indonesian use different looks (strategy.json looks) so the two channels never upload the same picture: Indonesian YouTube got 7 views on 4 posts, likely treated as reused content."
+    "English and Indonesian use different looks (strategy.json looks) so the two channels never upload the same picture: Indonesian YouTube got 7 views on 4 posts, likely treated as reused content.",
+    "Ownership lifts both languages: Indonesian-owned products reached 1,700-5,400 on Instagram in EN and ID, foreign supercars 2-130 (Volvo, Nissan, Koenigsegg, Bugatti). At least 6 of 14 on Beat, Vario, NMAX, Avanza, Super Cub, ZX-25R-class bikes and cars; Indonesian titles lead with that name. No model of a product yet: open on the part close-up, never a look-alike labelled with its name."
   ],
   "goal": {
     "weeklyViews": 20000,

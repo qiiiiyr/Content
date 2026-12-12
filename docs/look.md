@@ -25,6 +25,6 @@ GitHub servers, Instagram works).
 - [x] **Multi-cylinder engines (W52, `EngineBank` in `src/stage.tsx`):** inline or V rows of cut-away cylinders on one
   crank, firing in turn, with per-cylinder shut-off (cylinder deactivation, sequential stories). Plus a generic
   `Motorcycle`. Only episodes that use them pay for the extra cylinders.
-- [ ] **Realistic sport bike:** `python3 scripts/gen3d.py sportbike "..."` when the free GPU quota allows (failed 3 Dec).
+- [x] **Realistic sport bike (W53):** `kawasaki-zx25r` generated (`public/models/kawasaki-zx25r.glb`, green sport bike with four exhaust pipes; used as glass in the ZX-25R episode). Open: a model per named product (Avanza, Super Cub, Ducati V4).
 - [ ] **Out of the workshop:** for grip, braking and speed topics, a full-bleed road or track scene with the vehicle
   already moving in frame 1, instead of the bench. Changes the series look, so propose it in the report and wait for the human's OK.

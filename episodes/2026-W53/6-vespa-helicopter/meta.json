@@ -1,0 +1,55 @@
+{
+  "theme": "vehicle-history",
+  "test": true,
+  "title": {
+    "en": "Vespa was designed by a helicopter engineer 😳 #shorts",
+    "id": "Vespa ternyata dirancang oleh insinyur helikopter 😳 #shorts"
+  },
+  "description": {
+    "en": "Piaggio's Vespa was designed by Corradino D'Ascanio, an aeronautical and helicopter engineer who did not like motorcycles. Piaggio patented it in April 1946 with a body and frame built as one stiff unit that allowed a step-through seat.",
+    "id": "Vespa Piaggio dirancang Corradino D'Ascanio, insinyur pesawat dan helikopter yang tidak suka motor. Piaggio mematenkannya April 1946 dengan bodi dan rangka satu kesatuan kaku yang memungkinkan duduk tanpa mengangkangi."
+  },
+  "hashtags": [
+    "vespa",
+    "piaggio",
+    "sejarah",
+    "skuter",
+    "desain"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Vespa",
+    "https://en.wikipedia.org/wiki/Corradino_D%27Ascanio",
+    "https://iom3.org/resource/material-marvels--the-vespa.html",
+    "https://www.hagerty.com/media/?p=133292"
+  ],
+  "scenes": [
+    {
+      "en": "The *Vespa* was designed by a *helicopter* engineer.",
+      "id": "*Vespa* dirancang oleh insinyur *helikopter*."
+    },
+    {
+      "en": "Corradino D'Ascanio *disliked motorcycles*, so he built something different. He had spent his career on *aircraft parts*, not engines for bikes.",
+      "id": "Corradino D'Ascanio *nggak suka motor*, jadi dia bikin sesuatu yang beda. Kariernya di *bagian pesawat*, bukan mesin motor."
+    },
+    {
+      "en": "His first prototype was *rejected*. He revised it, and Piaggio patented it in *1946*.",
+      "id": "Prototipe pertamanya *ditolak*. Dia revisi, dan Piaggio mematenkannya tahun *1946*."
+    },
+    {
+      "en": "The body and frame worked as *one stiff unit*, like an aircraft shell.",
+      "id": "Bodi dan rangka jadi *satu kesatuan kaku*, seperti kulit pesawat."
+    },
+    {
+      "en": "That stiffness let riders *step through* instead of swinging a leg over.",
+      "id": "Kekakuan itu bikin pengendara bisa *melangkah masuk*, bukan mengangkang."
+    },
+    {
+      "en": "Eighty years on, the shape is *still* recognisably a Vespa. Same step-through body, same shell, same *Italian* attitude.",
+      "id": "Delapan puluh tahun kemudian, bentuknya *masih* jelas Vespa. Bodi yang sama, kulit yang sama, gaya *Italia* yang sama."
+    },
+    {
+      "en": "Send this to someone who dreams of a *Vespa*.",
+      "id": "Kirim ke orang yang pengin banget punya *Vespa*."
+    }
+  ]
+}

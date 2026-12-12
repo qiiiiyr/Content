@@ -1,0 +1,17 @@
+{
+  "strategist": "VTEC is the best-known valve trick and a car-culture shorthand, so a clean mechanism story earns sends. Indonesian copy says Honda and VTEC without naming a model whose engine we cannot source.",
+  "creativeDirector": "Frame 1 shows the named subject with the key part glowing and the brand label. One slow-motion moment on the payoff scene. Last frame: paper tag No. 55.",
+  "artDirector": "Act 1 the whole mechanism with the named part lit; act 2 each named part glows in turn while the rest turns see-through; act 3 the catch, then the wide shot.",
+  "copywriter": "Hook: 'Honda's VTEC swaps to a wilder camshaft while the engine is still running.' Title: 'Honda's VTEC swaps to a wilder camshaft mid-rev 🤯'. Close (question): 'Smooth low revs, or that VTEC kick: which do you pick?'",
+  "storyboard": [
+    "Cold open, label Honda VTEC",
+    "label Three cam lobes",
+    "label Outer lobes only",
+    "label Oil pushes the pin, slow motion",
+    "label Rockers locked",
+    "label Valves open wider",
+    "label "
+  ],
+  "producer": "Reuses Engine, HudLine and ringPath; valve lift scaled in code. Cheap render.",
+  "intern": "Switch-over rpm left unstated because Honda sources vary (4,800 to about 5,000) by engine."
+}

@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Harley's V-twin fires unevenly, and that's its sound 😳 #shorts",
+    "id": "Mesin Harley nembak nggak rata, dan itu suaranya 😳 #shorts"
+  },
+  "description": {
+    "en": "A Harley-Davidson 45-degree V-twin puts both connecting rods on one crankpin, so the pistons fire about 315 degrees apart and then wait about 405 degrees. That uneven beat is the famous rumble, and the layout also shakes more.",
+    "id": "Mesin V-twin 45 derajat Harley-Davidson menaruh dua batang piston di satu crankpin, jadi piston menembak berselang sekitar 315 derajat lalu menunggu sekitar 405 derajat. Irama nggak rata itu bunyi khas Harley, dan susunannya juga lebih bergetar."
+  },
+  "hashtags": [
+    "harley",
+    "harleydavidson",
+    "vtwin",
+    "mesin",
+    "motor"
+  ],
+  "sources": [
+    "https://jalopnik.com/2110822/why-do-harley-davidson-motorcycles-have-distinct-sound/",
+    "https://www.slashgear.com/1926006/harley-davidson-motorcycle-engine-sound-explained",
+    "https://www.hagerty.com/media/?p=158334"
+  ],
+  "scenes": [
+    {
+      "en": "A *Harley-Davidson* V-twin fires *unevenly*, and that is its sound.",
+      "id": "Mesin V-twin *Harley-Davidson* nembaknya *nggak rata*, dan itu suaranya."
+    },
+    {
+      "en": "Both pistons share *one crankpin*, with the cylinders 45 degrees apart. That is the heart of the whole layout.",
+      "id": "Dua piston berbagi *satu crankpin*, silindernya terpisah 45 derajat. Itu inti dari seluruh susunannya."
+    },
+    {
+      "en": "One fires, then the other follows *315 degrees* later.",
+      "id": "Satu menembak, lalu yang lain menyusul *315 derajat* kemudian."
+    },
+    {
+      "en": "Then the engine waits *405 degrees* for the next. Short gap, long gap.",
+      "id": "Lalu mesin menunggu *405 derajat* untuk tembakan berikutnya. Jeda pendek, jeda panjang."
+    },
+    {
+      "en": "That *uneven beat* is the famous rumble. Nothing else on the road sounds quite like it.",
+      "id": "*Irama nggak rata* itulah gemuruh khasnya. Nggak ada yang bunyinya persis begitu."
+    },
+    {
+      "en": "The catch: the layout is not perfectly balanced, so it *shakes* more.",
+      "id": "Catatannya: susunannya nggak seimbang sempurna, jadi lebih *bergetar*."
+    },
+    {
+      "en": "Would you trade a *smooth engine* for that rumble?",
+      "id": "Mau tukar *mesin halus* dengan gemuruh itu?"
+    }
+  ]
+}
