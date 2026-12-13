@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Ducati's Panigale V4 spins its crank backwards on purpose 😳 #shorts",
+    "id": "Crankshaft Ducati Panigale V4 sengaja diputar terbalik 😳 #shorts"
+  },
+  "description": {
+    "en": "The Ducati Panigale V4's Desmosedici Stradale engine has a counter-rotating crankshaft, turning opposite to the wheels. Ducati says this offsets part of the wheels' gyroscopic effect and its inertial torque helps keep the front end down; it needs an extra gear to turn the drive the right way again.",
+    "id": "Mesin Desmosedici Stradale di Ducati Panigale V4 punya crankshaft berputar berlawanan arah roda. Menurut Ducati, ini mengurangi sebagian efek giroskopik roda dan torsi inersianya membantu menahan roda depan tetap turun; butuh satu gir tambahan supaya putaran kembali searah."
+  },
+  "hashtags": [
+    "ducati",
+    "panigale",
+    "v4",
+    "crankshaft",
+    "motor"
+  ],
+  "sources": [
+    "https://www.ducati.com/us/en/bikes/panigale/panigale-v4/insights",
+    "https://www.ducati.com/ww/en/company/innovation/engines/desmosedici-stradale",
+    "https://www.bennetts.co.uk/bikesocial/news-and-views/features/bikes/ducati-panigale_v4_engine_secrets"
+  ],
+  "scenes": [
+    {
+      "en": "The *Ducati Panigale V4* spins its crankshaft *backwards* on purpose.",
+      "id": "*Ducati Panigale V4* sengaja memutar crankshaft-nya *terbalik*."
+    },
+    {
+      "en": "Backwards means *opposite* to the wheels. The crank and the wheels turn in *opposite* directions.",
+      "id": "Terbalik artinya *berlawanan* dengan arah roda."
+    },
+    {
+      "en": "Spinning wheels have a *gyroscopic* pull that resists the bike changing direction.",
+      "id": "Roda yang berputar punya tarikan *giroskopik* yang menahan motor berubah arah."
+    },
+    {
+      "en": "Ducati says the reverse-spinning crank *cancels part* of it, so the bike turns in easier.",
+      "id": "Kata Ducati, crank yang berputar terbalik *meniadakan sebagian*-nya, jadi motor lebih enteng belok."
+    },
+    {
+      "en": "Under hard acceleration, the crank's torque also helps *hold the front end down*.",
+      "id": "Saat gas kencang, torsi crank juga membantu *menahan roda depan* tetap turun. Dua efek, satu poros."
+    },
+    {
+      "en": "The catch: it needs an *extra gear* so the wheels still turn the right way.",
+      "id": "Catatannya: butuh *gir tambahan* supaya roda tetap berputar ke arah yang benar."
+    },
+    {
+      "en": "Send this to a friend who *loves Ducatis*.",
+      "id": "Kirim ini ke temanmu yang *suka Ducati*."
+    }
+  ]
+}

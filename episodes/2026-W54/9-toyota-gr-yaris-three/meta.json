@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Toyota's GR Yaris makes up to 268 hp from 3 cylinders 🤯 #shorts",
+    "id": "Toyota GR Yaris: cuma 3 silinder, tenaganya sampai 268 hp 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Toyota GR Yaris uses a 1.6-litre turbocharged three-cylinder, the G16E-GTS, with direct and port injection. Output depends on market and year: 257 hp in Europe, 268 hp in Japan at launch.",
+    "id": "Toyota GR Yaris memakai mesin 1.6 liter tiga silinder turbo, G16E-GTS, dengan injeksi langsung dan port. Tenaganya tergantung pasar dan tahun: 257 hp di Eropa, 268 hp di Jepang saat rilis."
+  },
+  "hashtags": [
+    "toyota",
+    "gryaris",
+    "turbo",
+    "threecylinder",
+    "mobil"
+  ],
+  "sources": [
+    "https://media.toyota.co.uk/wp-content/uploads/sites/5/pdf/241007-GR-Yaris-Press-Pack.pdf",
+    "https://www.enginelabs.com/?p=5882",
+    "https://en.wikipedia.org/wiki/Toyota_G16E_engine"
+  ],
+  "scenes": [
+    {
+      "en": "A *Toyota GR Yaris* makes up to *268 hp* from just *three cylinders*.",
+      "id": "*Toyota GR Yaris* bisa 268 hp *dari tiga silinder* saja."
+    },
+    {
+      "en": "The engine is a *1.6 litre* turbo, small enough for a family hatchback.",
+      "id": "Mesinnya turbo *1.6 liter*, cukup kecil buat hatchback keluarga."
+    },
+    {
+      "en": "A *turbo* spins on the exhaust and packs extra air into the cylinders.",
+      "id": "*Turbo* berputar oleh gas buang dan menjejalkan udara ekstra ke silinder."
+    },
+    {
+      "en": "More air needs more fuel, so it uses *direct and port injection* together.",
+      "id": "Udara lebih banyak butuh bensin lebih banyak, jadi dipakai *injeksi langsung dan port* sekaligus."
+    },
+    {
+      "en": "Three big pistons mean *fewer parts* to push, and each one works hard.",
+      "id": "Tiga piston besar berarti *komponen lebih sedikit*, dan tiap piston kerja keras."
+    },
+    {
+      "en": "Power depends on market: *257 hp* in Europe, *268 hp* in Japan at launch.",
+      "id": "Tenaga tergantung pasar: *257 hp* di Eropa, *268 hp* di Jepang saat rilis."
+    },
+    {
+      "en": "*Three cylinders and a turbo*, or a V6: which would you take?",
+      "id": "*Tiga silinder plus turbo*, atau V6: kamu pilih yang mana?"
+    }
+  ]
+}

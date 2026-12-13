@@ -1,0 +1,55 @@
+{
+  "theme": "vehicle-history",
+  "test": true,
+  "title": {
+    "en": "The first long car trip needed a pharmacy for fuel 😳 #shorts",
+    "id": "Mobil pertama yang jalan jauh beli bensinnya di apotek 😳 #shorts"
+  },
+  "description": {
+    "en": "In August 1888 Bertha Benz drove a Benz Patent-Motorwagen about 100 km without telling her husband. Its fuel, ligroin, was sold in pharmacies, so she bought it in Wiesloch; she also had leather fixed to the wooden brake blocks, often called the first brake linings. Sources disagree on who did the repairs.",
+    "id": "Agustus 1888 Bertha Benz menyetir Benz Patent-Motorwagen sekitar 100 km tanpa memberi tahu suaminya. Bahan bakarnya, ligroin, dijual di apotek, jadi dia membelinya di Wiesloch; dia juga minta kulit dipasang di blok rem kayu, sering disebut kampas rem pertama. Sumber berbeda soal siapa yang memperbaiki."
+  },
+  "hashtags": [
+    "benz",
+    "bertha",
+    "sejarah",
+    "mobilpertama",
+    "mobil"
+  ],
+  "sources": [
+    "https://www.dpma.de/english/our_office/publications/ingeniouswomen/berthabenz_1/index.html",
+    "https://www.lindahall.org/bertha-benz/",
+    "https://en.wikipedia.org/wiki/Bertha_Benz",
+    "https://atlasobscura.com/places/stadtapotheke-wiesloch"
+  ],
+  "scenes": [
+    {
+      "en": "The first long car trip ended up at a *pharmacy*.",
+      "id": "Perjalanan jauh pertama dengan mobil mampir ke *apotek*."
+    },
+    {
+      "en": "In 1888, *Bertha Benz* drove the Patent-Motorwagen about *100 km*, without telling her husband. She even took her two sons along.",
+      "id": "Tahun 1888, *Bertha Benz* menyetir Patent-Motorwagen sekitar *100 km*, tanpa bilang suaminya. Dua anaknya pun ikut."
+    },
+    {
+      "en": "Its fuel, *ligroin*, was sold by pharmacists, so she bought it in *Wiesloch*.",
+      "id": "Bahan bakarnya, *ligroin*, dijual apoteker, jadi dia beli di *Wiesloch*."
+    },
+    {
+      "en": "When the wooden brake blocks wore down, she had *leather* fixed on.",
+      "id": "Saat blok rem kayunya aus, dia minta dipasangi *kulit*."
+    },
+    {
+      "en": "That's often called the first *brake lining*.",
+      "id": "Itu sering disebut *kampas rem* pertama."
+    },
+    {
+      "en": "A smith mended the *chain* too, and the trip proved cars could go far.",
+      "id": "Seorang pandai besi memperbaiki *rantai*, dan perjalanan itu membuktikan mobil bisa jalan jauh. Perjalanan itu terkenal sampai sekarang."
+    },
+    {
+      "en": "Send this to someone who loves a *road trip*.",
+      "id": "Kirim ke orang yang suka *road trip*."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "VW squeezed a V6 into a four-cylinder's space 🤯 #shorts",
+    "id": "VW jejalin mesin V6 ke ruang mesin 4 silinder 🤯 #shorts"
+  },
+  "description": {
+    "en": "Volkswagen's VR6 puts its two rows of cylinders only 15 degrees apart, so one cylinder head covers all six and the staggered block is barely longer than a four. That let VW mount it sideways in the 1991 Passat and Corrado.",
+    "id": "VR6 Volkswagen menaruh dua baris silindernya cuma 15 derajat, jadi satu kepala silinder menutup keenamnya dan bloknya yang zigzag hampir sependek mesin empat silinder. Makanya VW bisa memasangnya melintang di Passat dan Corrado 1991."
+  },
+  "hashtags": [
+    "volkswagen",
+    "vr6",
+    "vw",
+    "mesin",
+    "mobil"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/VR6_engine",
+    "https://jalopnik.com/volkswagens-vr6-engine-is-30-years-old-and-still-keepin-1848402145",
+    "https://www.evo.co.uk/features/20766/volkswagen-corrado-vr6-review-history-and-specs"
+  ],
+  "scenes": [
+    {
+      "en": "*Volkswagen* squeezed a V6 into the space built for a *four-cylinder*.",
+      "id": "*Volkswagen* jejalin mesin V6 ke ruang buat mesin *empat silinder*."
+    },
+    {
+      "en": "The trick is the *VR6*: its two rows of cylinders sit only *15 degrees* apart.",
+      "id": "Rahasianya *VR6*: dua baris silindernya cuma terpisah *15 derajat*."
+    },
+    {
+      "en": "So close that *one cylinder head* covers all six, just like an inline engine.",
+      "id": "Saking rapatnya, *satu kepala silinder* nutup keenamnya, kayak mesin segaris."
+    },
+    {
+      "en": "The cylinders sit in a *zigzag*, so the block is barely longer than a four.",
+      "id": "Silindernya *zigzag*, jadi bloknya hampir sependek mesin empat silinder."
+    },
+    {
+      "en": "That let VW mount it *sideways* in the 1991 Passat and Corrado, driving the front wheels.",
+      "id": "Makanya VW bisa pasang *melintang* di Passat dan Corrado 1991, buat penggerak roda depan."
+    },
+    {
+      "en": "Six cylinders fire one after another, one every *120 degrees* of the crank.",
+      "id": "Enam silinder nembak bergantian, satu tiap *120 derajat* putaran kruk as."
+    },
+    {
+      "en": "Would you pick a *VR6*, or a turbo four? Tell me below.",
+      "id": "Kamu pilih *VR6* atau turbo empat silinder? Tulis di komentar."
+    }
+  ]
+}

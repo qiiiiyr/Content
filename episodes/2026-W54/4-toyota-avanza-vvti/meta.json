@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Toyota's Avanza shifts its valve timing while you drive 🤯 #shorts",
+    "id": "Mesin Toyota Avanza geser waktu katupnya pas kamu nyetir 🤯 #shorts"
+  },
+  "description": {
+    "en": "Toyota Avanza petrol engines use Dual VVT-i: engine oil pressure turns a vane inside the camshaft gear to advance or retard the cam while the engine runs, on both intake and exhaust cams. A lock pin holds the cam at start-up.",
+    "id": "Mesin bensin Toyota Avanza memakai Dual VVT-i: tekanan oli mesin memutar baling-baling di dalam gir camshaft untuk memajukan atau memundurkan cam saat mesin hidup, di cam isap dan buang. Pin pengunci menahan cam saat start."
+  },
+  "hashtags": [
+    "toyota",
+    "avanza",
+    "vvti",
+    "camshaft",
+    "mobil"
+  ],
+  "sources": [
+    "https://auto2000.co.id/berita-dan-tips/mengenal-teknologi-canggih-dual-vvti-di-new-avanza-dan-new-veloz",
+    "https://toyota-club.net/files/faq/13-01-01_faq_nr-engine_eng.htm",
+    "https://en.wikipedia.org/wiki/VVT-i"
+  ],
+  "scenes": [
+    {
+      "en": "A *Toyota Avanza* engine changes its *valve timing* while you drive.",
+      "id": "Mesin *Toyota Avanza* bisa geser *waktu katup* sambil kamu nyetir."
+    },
+    {
+      "en": "It's called *Dual VVT-i*: both the intake and the exhaust camshaft can move.",
+      "id": "Namanya *Dual VVT-i*: camshaft isap dan buang sama-sama bisa bergeser."
+    },
+    {
+      "en": "Oil pressure turns a vane inside the camshaft gear, *twisting the cam* a few degrees.",
+      "id": "Tekanan oli memutar baling-baling di gir camshaft, *cam terputar* beberapa derajat."
+    },
+    {
+      "en": "The engine computer decides *how far*, using speed and load.",
+      "id": "Komputer mesin yang menentukan *seberapa jauh*, dari putaran dan beban. Jadi tenaga dan irit ikut diatur otomatis."
+    },
+    {
+      "en": "The valves open *earlier or later*, with no new gears or belts.",
+      "id": "Katup membuka *lebih awal atau lambat*, tanpa gir atau sabuk tambahan."
+    },
+    {
+      "en": "At start-up a *lock pin* holds the cam steady until oil pressure builds.",
+      "id": "Saat start, *pin pengunci* menahan cam sampai tekanan oli naik."
+    },
+    {
+      "en": "Send this to a friend who drives an *Avanza*.",
+      "id": "Kirim ini ke temanmu yang nyetir *Avanza*."
+    }
+  ]
+}

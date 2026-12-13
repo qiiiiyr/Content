@@ -1,0 +1,54 @@
+{
+  "theme": "vehicle-history",
+  "test": true,
+  "title": {
+    "en": "Honda's CVCC passed US emissions with no catalytic converter 🤯 #shorts",
+    "id": "Honda CVCC lolos emisi AS tanpa katalis 🤯 #shorts"
+  },
+  "description": {
+    "en": "Honda's CVCC engine added a small pre-chamber and an extra valve beside each cylinder, so a rich mixture lit first and spread flame into a leaner main charge. Honda says it met the 1970 US Clean Air Act (Muskie) limits, at the 1975 level, without a catalytic converter; it later moved to converters as limits tightened.",
+    "id": "Mesin CVCC Honda menambah pra-ruang bakar kecil dan satu katup tambahan di tiap silinder, sehingga campuran kaya menyala dulu dan menyebarkan api ke campuran utama yang lebih kurus. Menurut Honda, mesin ini memenuhi batas Clean Air Act AS (Muskie) level 1975 tanpa katalis; belakangan Honda pindah ke katalis ketika batasnya makin ketat."
+  },
+  "hashtags": [
+    "honda",
+    "cvcc",
+    "civic",
+    "emisi",
+    "sejarah"
+  ],
+  "sources": [
+    "https://global.honda/en/heritage/episodes/1972introducingthecvcc.html",
+    "https://www.designnews.com/industry/we-make-it-simple-how-honda-outsmarted-catalytic-converters",
+    "https://rosap.ntl.bts.gov/view/dot/10399/dot_10399_DS1.pdf"
+  ],
+  "scenes": [
+    {
+      "en": "In the 70s, *Honda* cleaned its exhaust *without* a catalytic converter.",
+      "id": "Di tahun 70-an, *Honda* membersihkan knalpotnya *tanpa* katalis."
+    },
+    {
+      "en": "The *CVCC* engine added a tiny *pre-chamber* beside each cylinder.",
+      "id": "Mesin *CVCC* menambah *pra-ruang bakar* kecil di samping tiap silinder."
+    },
+    {
+      "en": "An extra valve fed it a *rich* mixture of fuel and air.",
+      "id": "Katup tambahan mengisinya dengan campuran *kaya* bensin dan udara."
+    },
+    {
+      "en": "The spark lit that first, and the flame spread into a *leaner* main mixture.",
+      "id": "Busi menyalakan itu dulu, lalu api menyebar ke campuran utama yang *lebih kurus*."
+    },
+    {
+      "en": "Burning lean cut *CO, HC and NOx* inside the engine, before the exhaust.",
+      "id": "Pembakaran kurus menurunkan *CO, HC dan NOx* di dalam mesin, sebelum knalpot."
+    },
+    {
+      "en": "Honda says it met the US *1975* limits, first, with no converter.",
+      "id": "Kata Honda, mesin ini memenuhi batas AS *1975*, yang pertama, tanpa katalis."
+    },
+    {
+      "en": "Clean it *inside* the engine, or *after*? Which is smarter?",
+      "id": "Bersihkan *di dalam* mesin, atau *sesudahnya*? Mana yang lebih pintar?"
+    }
+  ]
+}

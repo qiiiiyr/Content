@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Bugatti's Veyron engine is two engines on one crankshaft 🤯 #shorts",
+    "id": "Mesin Bugatti Veyron itu dua mesin di satu poros engkol 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Bugatti Veyron's W16 is effectively two narrow VR8 blocks joined at 90 degrees on a common crankshaft, with four turbochargers, rated at 1,001 hp at 6,000 rpm. The W16 ended with the Chiron Super Sport L'Ultime in 2024.",
+    "id": "Mesin W16 Bugatti Veyron pada dasarnya dua blok VR8 sempit yang digabung 90 derajat pada satu poros engkol, dengan empat turbo, 1.001 hp pada 6.000 rpm. W16 berakhir bersama Chiron Super Sport L'Ultime tahun 2024."
+  },
+  "hashtags": [
+    "bugatti",
+    "veyron",
+    "w16",
+    "mesin",
+    "supercar"
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bugatti_W16_engine",
+    "https://www.slashgear.com/1398440/what-makes-the-bugatti-w16-engine-so-incredible/",
+    "https://www.conceptcarz.com/w6166/bugatti-16/4-veyron.aspx"
+  ],
+  "scenes": [
+    {
+      "en": "The *Bugatti Veyron* engine is basically *two engines* on one crankshaft.",
+      "id": "Mesin *Bugatti Veyron* pada dasarnya *dua mesin* di satu poros engkol."
+    },
+    {
+      "en": "Each half is a narrow *VR8*: eight cylinders in a tight, staggered block. Think of it as *two engines* sharing a spine.",
+      "id": "Tiap sisi adalah *VR8* sempit: delapan silinder dalam blok rapat yang bergeser. Bayangkan *dua mesin* berbagi satu tulang punggung."
+    },
+    {
+      "en": "Join them at *90 degrees* and you get a *W16*.",
+      "id": "Gabungkan keduanya pada *90 derajat* dan jadilah *W16*."
+    },
+    {
+      "en": "*Four turbochargers* feed all sixteen cylinders.",
+      "id": "*Empat turbo* menyuplai keenam belas silinder."
+    },
+    {
+      "en": "It made *1,001 hp* at 6,000 rpm. From just *one* crankshaft.",
+      "id": "Tenaganya *1.001 hp* pada 6.000 rpm. Dari satu poros engkol saja."
+    },
+    {
+      "en": "Bugatti ended the W16 in *2024* with the Chiron Super Sport L'Ultime. The last car to use it ended production in *May 2024*.",
+      "id": "Bugatti mengakhiri W16 tahun *2024* lewat Chiron Super Sport L'Ultime. Mobil terakhirnya berhenti diproduksi *Mei 2024*."
+    },
+    {
+      "en": "Send this to a friend who *loves big engines*.",
+      "id": "Kirim ini ke temanmu yang *suka mesin besar*."
+    }
+  ]
+}

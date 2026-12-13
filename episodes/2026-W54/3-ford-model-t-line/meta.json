@@ -1,0 +1,54 @@
+{
+  "theme": "vehicle-history",
+  "test": true,
+  "title": {
+    "en": "Ford's Model T line turned 12 hours into 93 minutes 😳 #shorts",
+    "id": "Ford Model T dulu dirakit 93 menit, bukan 12 jam 😳 #shorts"
+  },
+  "description": {
+    "en": "Before Ford's moving assembly line a Model T took about 12 hours of work to build; by 1914 a finished car came off the line every 93 minutes. The Henry Ford museum notes the two figures are not exactly like for like.",
+    "id": "Sebelum lintasan rakit bergerak Ford, satu Model T butuh sekitar 12 jam kerja; tahun 1914 satu mobil jadi keluar tiap 93 menit. Museum The Henry Ford mencatat dua angka itu tidak sepenuhnya sebanding."
+  },
+  "hashtags": [
+    "ford",
+    "modelt",
+    "assemblyline",
+    "sejarah",
+    "mobil"
+  ],
+  "sources": [
+    "https://www.thehenryford.org/collections/explore/articles/ford-methods-and-the-ford-shops",
+    "https://www.assemblymag.com/articles/91581-the-moving-assembly-line-turns-100",
+    "https://www.history.com/this-day-in-history/october-7/moving-assembly-line-at-ford"
+  ],
+  "scenes": [
+    {
+      "en": "In 1913, Ford's *Model T* took about *12 hours* to build.",
+      "id": "Tahun 1913, *Ford Model T* butuh sekitar *12 jam* buat dirakit."
+    },
+    {
+      "en": "A year later, a finished car rolled out every *93 minutes*.",
+      "id": "Setahun kemudian, satu mobil jadi tiap *93 menit*."
+    },
+    {
+      "en": "The trick wasn't faster workers. The *car moved*, and the workers stayed put.",
+      "id": "Rahasianya bukan pekerja lebih cepat. *Mobilnya* yang bergerak, pekerjanya diam. Itu *ide besarnya*: satu lintasan, banyak tangan, tiap hari."
+    },
+    {
+      "en": "The first line pulled chassis along by *rope and windlass*.",
+      "id": "Lintasan pertama menarik sasis pakai *tali dan winch*."
+    },
+    {
+      "en": "Each worker did *one small job*, over and over, as the frame passed.",
+      "id": "Tiap orang cuma ngerjain *satu tugas kecil*, berulang, saat rangka lewat."
+    },
+    {
+      "en": "The catch: the pace was set by the *line*, not by the person.",
+      "id": "Catatannya: ritmenya diatur *lintasan*, bukan orangnya."
+    },
+    {
+      "en": "Would you work the *line*, or your own workshop?",
+      "id": "Kamu mau kerja di *lintasan*, atau bengkel sendiri?"
+    }
+  ]
+}
