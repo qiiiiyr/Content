@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {Car, type CamKey, EngineBank, HudLine, Readout, Stage, pullBack, useScene} from '../../../src/stage';
+import {type CamKey, EngineBank, GlbModel, HudLine, Readout, Stage, pullBack, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -10,21 +10,29 @@ import type {SceneProps} from '../../../src/types';
 type V3 = [number, number, number];
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 2.9);
-const WHOLE: V3 = [14.4, 6.2, 19.2];
-const ENGINE_AT: V3 = [0, 3.6, 0];
+const WHOLE: V3 = [17.5, 7.2, 23];
+const ENGINE_AT: V3 = [0, 2.6, 0]; // a point on the truck for the wide-shot labels
+const TRUCK_ENGINE: V3 = [-3.4, 0.6, 0]; // the V8 under the bonnet (tune with a still)
 const V8 = {n: 8, vee: 90, scale: 0.55, spacing: 2.8} as const;
 const ALL = Array(8).fill(true);
 const HALF = [true, false, false, true, true, false, false, true];
 const ONE = (i: number) => Array.from({length: 8}, (_, k) => k === i % 8);
 
-/** No model of the Silverado yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show its V8. */
-const Truck = ({sec, active = ALL}: {sec: number; active?: boolean[]}) => <EngineBank {...V8} crank={sec * 900} sec={sec} active={active} />;
+/** The Chevrolet Silverado (generated model public/models/chevrolet-silverado.glb) as glass, with its V8 under the
+ * bonnet; the engine bank is turned to run front to back. `active` switches cylinders off. */
+const Truck = ({sec, active = ALL}: {sec: number; active?: boolean[]}) => (
+	<GlbModel url="models/chevrolet-silverado.glb" height={4.4} opacity={0.38}>
+		<group position={TRUCK_ENGINE} rotation={[0, Math.PI / 2, 0]} scale={0.6}>
+			<EngineBank {...V8} crank={sec * 900} sec={sec} active={active} />
+		</group>
+	</GlbModel>
+);
 
 const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();
 	const cam = pb([
 		{t: 0, pos: WHOLE, look: [0, 3, 0]},
-		{t: 0.45, pos: [13.1, 5.6, 17.6], look: [0, 3, 0]},
+		{t: 0.45, pos: [16, 6.6, 21.4], look: [0, 3, 0]},
 		{t: 0.48, pos: [6, 7, 7], look: [0, 2.6, 0], cut: true},
 		{t: 1, pos: [5.4, 6.6, 6.4], look: [0, 2.6, 0]},
 	]);
@@ -133,7 +141,7 @@ const Load = ({lang}: SceneProps) => {
 		{t: 0, pos: [-5.4, 6.6, 6], look: [0, 2.6, 0]},
 		{t: 0.5, pos: [-4.8, 6.2, 5.4], look: [0, 2.6, 0]},
 		{t: 0.53, pos: WHOLE, look: [0, 3, 0], cut: true},
-		{t: 1, pos: [15.7, 6.8, 20.8], look: [0, 3, 0]},
+		{t: 1, pos: [19, 7.8, 25], look: [0, 3, 0]},
 	]);
 	return (
 		<>
@@ -148,7 +156,7 @@ const Finale = () => {
 	const {sec} = useScene();
 	return (
 		<>
-			<Stage cam={pb([{t: 0, pos: [-14.4, 6.2, 19.2], look: [0, 3, 0]}, {t: 1, pos: [-16.8, 7, 22.4], look: [0, 3, 0]}])}>
+			<Stage cam={pb([{t: 0, pos: [23, 8, 25], look: [-1.5, 3, 0]}, {t: 1, pos: [25, 8.8, 28], look: [-1.5, 3, 0]}])}>
 				<Truck sec={sec} active={ONE(5)} />
 			</Stage>
 			<PaperTag at={0.5} lines={{en: ['CUTAWAY', 'ENGINE LAB', 'No. 043'], id: ['BONGKAR PASANG', 'LAB MESIN', 'No. 043']}} />
