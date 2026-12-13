@@ -1,0 +1,17 @@
+{
+  "strategist": "Beat is Indonesia’s most common scooter, and the roller is a tiny, concrete detail; the honest limit is that Honda gives no friction figure for it, so the video makes no number claim.",
+  "creativeDirector": "Frame 1 names 'Honda eSP · roller rocker' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: intake glows. Act 2: intake glows. Act 3: intake glows. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'Honda’s eSP engines put tiny rollers between the cam and the valve.' Title: 'Honda’s eSP scooter engines use tiny rollers on the valves 🤯'. Close (send): 'Send this to someone who rides a Beat and never looks at the engine.'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Honda eSP · roller rocker",
+    "Shot A orbits the mechanism, cut to a closer shot; label Rocker arm",
+    "Shot A orbits the mechanism, cut to a closer shot; label Sliding friction",
+    "Shot A orbits the mechanism, cut to a closer shot; label Roller replaces slide",
+    "Shot A orbits the mechanism, cut to a closer shot; label Less wasted power",
+    "Shot A orbits the mechanism, cut to a closer shot; label Offset cylinder",
+    "Shot A orbits the mechanism, cut to a closer shot; label Honda eSP"
+  ],
+  "producer": "Uses engine from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for eSP; every claim is from the listed sources, hedged where they differ."
+}

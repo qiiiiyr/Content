@@ -1,0 +1,54 @@
+{
+  "theme": "vehicle-history",
+  "test": true,
+  "title": {
+    "en": "Ford’s Model T had no gear lever, just three pedals 😳 #shorts",
+    "id": "Ford Model T nggak punya tuas gigi, cuma tiga pedal 😳 #shorts"
+  },
+  "description": {
+    "en": "The Ford Model T used a two-speed planetary transmission. The left pedal selected gear, the middle one reverse and the right one braked. Throttle was a hand lever on the steering column.",
+    "id": "Ford Model T memakai transmisi planetari dua kecepatan. Pedal kiri memilih gigi, tengah untuk mundur, dan kanan untuk rem. Gas ada di tuas tangan pada kolom setir."
+  },
+  "hashtags": [
+    "ford",
+    "modelt",
+    "gearbox",
+    "carhistory",
+    "mobil"
+  ],
+  "sources": [
+    "https://www.slashgear.com/1846170/ford-model-t-transmission/",
+    "https://jalopnik.com/2195295/ford-model-t-simple-yet-complicated-planetary-transmission",
+    "https://modeltcentral.com/transmission_animation.html"
+  ],
+  "scenes": [
+    {
+      "en": "The Ford *Model T* had *no gear lever*. Three pedals did everything.",
+      "id": "Ford *Model T* nggak punya *tuas gigi*. Tiga pedal mengerjakan semuanya."
+    },
+    {
+      "en": "Inside was a *planetary gearset*: a centre gear, three *planet* gears and a ring around them.",
+      "id": "Di dalamnya ada *gigi planetari*: satu gigi tengah, tiga gigi *planet* dan cincin di sekelilingnya."
+    },
+    {
+      "en": "Each pedal *clamps a band* on a different drum, and that decides what turns.",
+      "id": "Tiap pedal *menjepit pita* pada drum yang berbeda, dan itu menentukan bagian mana yang berputar."
+    },
+    {
+      "en": "Hold the *left pedal* down, and the planets orbit slowly: *low gear*, big pull.",
+      "id": "Tahan *pedal kiri*, dan planet mengorbit pelan: *gigi rendah*, tarikan besar."
+    },
+    {
+      "en": "Let it up, and the gears *lock together*. Everything turns as one: *high gear*.",
+      "id": "Lepas pedalnya, dan gigi *terkunci bersama*. Semua berputar jadi satu: *gigi tinggi*."
+    },
+    {
+      "en": "The *middle pedal* is reverse. The *right pedal* is the brake. The gas is a hand lever.",
+      "id": "*Pedal tengah* untuk mundur. *Pedal kanan* adalah rem. Gasnya tuas tangan."
+    },
+    {
+      "en": "Send this to a friend who thinks *driving a manual* is hard.",
+      "id": "Kirim ini ke temanmu yang bilang *mobil manual* itu susah."
+    }
+  ]
+}

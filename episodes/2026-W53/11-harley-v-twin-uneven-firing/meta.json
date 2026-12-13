@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Harley’s V-twin fires unevenly, and that’s the sound 🤯 #shorts",
+    "id": "V-twin Harley menyala nggak merata, itulah suaranya 🤯 #shorts"
+  },
+  "description": {
+    "en": "A Harley-Davidson 45-degree V-twin has two pistons on one crankpin, so the cylinders fire about 315 and 405 degrees apart instead of evenly. The uneven rhythm, plus short exhausts, makes the potato-potato sound.",
+    "id": "V-twin 45 derajat Harley-Davidson punya dua piston pada satu pin engkol, sehingga silinder menyala berjarak sekitar 315 dan 405 derajat, bukan merata. Ritme tak rata itu, plus knalpot pendek, menghasilkan suara potato-potato."
+  },
+  "hashtags": [
+    "harleydavidson",
+    "vtwin",
+    "enginesound",
+    "motor",
+    "cruiser"
+  ],
+  "sources": [
+    "https://jalopnik.com/2110822/why-do-harley-davidson-motorcycles-have-distinct-sound",
+    "https://www.hagerty.com/media/?p=158334",
+    "https://www.slashgear.com/1926006/harley-davidson-motorcycle-engine-sound-explained"
+  ],
+  "scenes": [
+    {
+      "en": "A *Harley-Davidson* V-twin does not fire evenly. That *is* the sound.",
+      "id": "V-twin *Harley-Davidson* nggak menyala merata. Itulah *suaranya*."
+    },
+    {
+      "en": "Two cylinders sit in a *45-degree V*. Both pistons share *one crankpin*.",
+      "id": "Dua silinder berada dalam *V 45 derajat*. Kedua piston berbagi *satu pin engkol*."
+    },
+    {
+      "en": "Because the cylinders are angled, one fires, and the other must *wait* for its turn.",
+      "id": "Karena silinder membentuk sudut, satu menyala, dan yang lain harus *menunggu*."
+    },
+    {
+      "en": "The gap is about *315°*, then about *405°*. A short beat, a long pause.",
+      "id": "Jedanya sekitar *315°*, lalu sekitar *405°*. Ketukan pendek, jeda panjang."
+    },
+    {
+      "en": "Short, open pipes carry that rhythm out as the *potato-potato* thump.",
+      "id": "Knalpot pendek dan terbuka membawa ritme itu keluar sebagai dentuman *potato-potato*."
+    },
+    {
+      "en": "The same uneven beat also *shakes* the engine, which riders call its character.",
+      "id": "Ketukan tak merata itu juga *menggetarkan* mesin, yang oleh pengendara disebut karakter."
+    },
+    {
+      "en": "That uneven thump: *love it* or *hate it*?",
+      "id": "Dentuman tak rata itu: *suka* atau *benci*?"
+    }
+  ]
+}

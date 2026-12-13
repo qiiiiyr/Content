@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Kawasaki’s ZX-25R squeezes four cylinders into 250cc 🤯 #shorts",
+    "id": "Kawasaki ZX-25R muat 4 silinder di mesin 250cc 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Kawasaki Ninja ZX-25R splits its 249cc into four small cylinders in a row. Light pistons let it redline at 17,000 rpm, with peak power high in the rev range.",
+    "id": "Kawasaki Ninja ZX-25R membagi 249cc jadi empat silinder kecil berderet. Piston ringan membuatnya sanggup berputar sampai 17.000 rpm, dengan tenaga puncak di putaran tinggi."
+  },
+  "hashtags": [
+    "kawasaki",
+    "zx25r",
+    "ninja250",
+    "enginetech",
+    "motor"
+  ],
+  "sources": [
+    "https://www.rideapart.com/news/388643/kawasak-ninja-zx25r-redline-video-feature/",
+    "https://autocarindia.com/bike-news/kawasaki-zx-25r-to-redline-at-17000rpm-415313",
+    "https://www.kawasaki.co.th/en/motorcycle/ninjazx25r"
+  ],
+  "scenes": [
+    {
+      "en": "The Kawasaki *ZX-25R* has *four cylinders*. In a 250cc engine.",
+      "id": "Kawasaki *ZX-25R* punya *empat silinder*. Di mesin 250cc."
+    },
+    {
+      "en": "Most 250s have one or two. Kawasaki split its *249cc* into four small cylinders in a row.",
+      "id": "Biasanya motor 250 cuma satu atau dua silinder. Kawasaki membagi *249cc* jadi empat silinder kecil berderet."
+    },
+    {
+      "en": "Small pistons are *light*, so they can change direction fast without straining the engine.",
+      "id": "Piston kecil itu *ringan*, jadi bisa ganti arah dengan cepat tanpa membebani mesin."
+    },
+    {
+      "en": "That is how it reaches a *17,000 rpm* redline.",
+      "id": "Makanya batas putarannya bisa sampai *17.000 rpm*."
+    },
+    {
+      "en": "The four cylinders fire in turn, so power flows *smooth* and high-pitched.",
+      "id": "Empat silinder menyala bergantian, jadi tenaga mengalir *halus* dan bersuara melengking."
+    },
+    {
+      "en": "The catch: peak power comes at *15,500 rpm*, so you keep it spinning.",
+      "id": "Konsekuensinya: tenaga puncak ada di *15.500 rpm*, jadi mesin harus terus diputar."
+    },
+    {
+      "en": "Four cylinders in a 250: *genius* or *gimmick*?",
+      "id": "Empat silinder di 250cc: *keren* atau *berlebihan*?"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "strategist": "A famous design fact with good public sources; the shared-oil downside gives the closing question a real split.",
+  "creativeDirector": "Frame 1 names 'Mini · 1959' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: whole mechanism lit. Act 2: whole mechanism lit. Act 3: whole mechanism lit. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The 1959 Mini hid its gearbox inside the engine’s oil pan.' Title: 'The 1959 Mini hid its gearbox inside the engine’s oil pan 😳'. Close (question): 'The catch? Shared oil wore the gearbox. Smart or risky?'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Mini · 1959",
+    "Shot A orbits the mechanism, cut to a closer shot; label 18 inches",
+    "Shot A orbits the mechanism, cut to a closer shot; label Engine sideways",
+    "Shot A orbits the mechanism, cut to a closer shot; label Gearbox in the sump",
+    "Shot A orbits the mechanism, cut to a closer shot; label Front-wheel drive",
+    "Shot A orbits the mechanism, cut to a closer shot; label 80% floor space",
+    "Shot A orbits the mechanism, cut to a closer shot; label Mini"
+  ],
+  "producer": "Uses transverse from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Test episode for vehicle-history. Chosen for Mini; every claim is from the listed sources, hedged where they differ."
+}

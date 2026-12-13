@@ -1,0 +1,17 @@
+{
+  "strategist": "ShiftCam is the clearest \"hidden feature\" on a superbike; the two-cam picture explains it in one image.",
+  "creativeDirector": "Frame 1 names 'BMW S 1000 RR · ShiftCam' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: intake glows. Act 2: intake glows. Act 3: intake glows. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The BMW S 1000 RR changes its camshaft while you ride.' Title: 'BMW’s S 1000 RR swaps its cam mid-ride 🤯'. Close (send): 'A cam that changes shape. Send this to a friend who loves superbikes.'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label BMW S 1000 RR · ShiftCam",
+    "Shot A orbits the mechanism, cut to a closer shot; label Two cams per valve",
+    "Shot A orbits the mechanism, cut to a closer shot; label Torque cam",
+    "Shot A orbits the mechanism, cut to a closer shot; label Cam slides over",
+    "Shot A orbits the mechanism, cut to a closer shot; label Wider, longer",
+    "Shot A orbits the mechanism, cut to a closer shot; label About 9,000 rpm",
+    "Shot A orbits the mechanism, cut to a closer shot; label BMW S 1000 RR"
+  ],
+  "producer": "Uses engine from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Chosen for S 1000 RR; every claim is from the listed sources, hedged where they differ."
+}
