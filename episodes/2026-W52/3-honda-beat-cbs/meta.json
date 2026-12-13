@@ -1,0 +1,54 @@
+{
+  "theme": "car-safety-tech",
+  "test": true,
+  "title": {
+    "en": "Honda's BeAT left brake lever also grabs the front wheel 😳 #shorts",
+    "id": "Rem kiri Honda BeAT ternyata ikut ngerem roda depan 😳 #shorts"
+  },
+  "description": {
+    "en": "On a Honda BeAT with CBS (Combi Brake System), the left lever brakes the rear drum and, through a second wire, the front disc too, so both wheels share the work. Worn rear shoes stop it sharing the force properly.",
+    "id": "Di Honda BeAT dengan CBS (Combi Brake System), tuas kiri ngerem tromol belakang dan, lewat kawat kedua, cakram depan juga, jadi dua roda sama-sama kerja. Kampas belakang yang aus bikin tekanannya nggak terbagi dengan baik."
+  },
+  "hashtags": [
+    "hondabeat",
+    "cbs",
+    "rem",
+    "motorsafety",
+    "matic"
+  ],
+  "sources": [
+    "https://oto.detik.com/motor/d-4320271/belum-ada-abs-motor-cc-kecil-honda-punya-cbs-apa-itu",
+    "https://www.autofun.co.id/berita-motor/mengenal-cara-kerja-combi-brake-system-teknologi-buat-bikers-pemula-33445",
+    "https://www.gridoto.com/read/223936281/begini-cara-kerja-rem-cbs-di-motor-matic-honda-bantu-pengendara-saat-mengerem"
+  ],
+  "scenes": [
+    {
+      "en": "On a Honda *BeAT*, the left lever doesn't just brake the back. It grabs the *front* too.",
+      "id": "Di Honda *BeAT*, tuas kiri nggak cuma ngerem belakang. Rem *depan* ikut kerja."
+    },
+    {
+      "en": "It's called *CBS*, Combi Brake System, and Honda fits it to small scooters without *ABS*.",
+      "id": "Namanya *CBS*, Combi Brake System, dipasang Honda di skutik kecil yang belum punya *ABS*."
+    },
+    {
+      "en": "Pull the left lever, and a cable tightens the *rear drum* brake, like on any scooter.",
+      "id": "Tarik tuas kiri, kabel menarik rem *tromol belakang*, sama kayak skutik lain."
+    },
+    {
+      "en": "But a *second wire* takes part of that pull to the front brake, so the *front disc* clamps too.",
+      "id": "Tapi ada *kawat kedua* yang meneruskan tarikan ke rem depan, jadi *cakram depan* ikut menjepit."
+    },
+    {
+      "en": "Both wheels share the work, so a rider who only grabs the left lever still stops *shorter*.",
+      "id": "Dua roda bekerja bareng, jadi yang cuma narik tuas kiri pun berhenti *lebih pendek*."
+    },
+    {
+      "en": "One catch: *worn rear shoes* stop CBS sharing the force properly. Check them.",
+      "id": "Satu catatan: *kampas belakang aus* bikin CBS nggak bisa membagi tekanan. Rajin dicek."
+    },
+    {
+      "en": "Left lever only, or both levers? *Which* do you pull?",
+      "id": "Cuma tuas kiri, atau dua-duanya? Kamu *yang mana*?"
+    }
+  ]
+}

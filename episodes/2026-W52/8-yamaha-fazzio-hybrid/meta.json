@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Yamaha's Fazzio is a hybrid whose boost lasts 3 seconds 😳 #shorts",
+    "id": "Yamaha Fazzio itu hybrid, tapi boost-nya cuma 3 detik 😳 #shorts"
+  },
+  "description": {
+    "en": "The Yamaha Fazzio Hybrid's Smart Motor Generator sits on the crankshaft. It starts the engine and charges the battery, and when you pull away from a stop it works as an electric motor for 3 seconds, on the normal battery. It also stops the engine at red lights.",
+    "id": "Smart Motor Generator di Yamaha Fazzio Hybrid nempel di kruk as. Dia menyalakan mesin dan ngecas aki, dan saat jalan dari diam dia jadi motor listrik selama 3 detik, pakai aki biasa. Di lampu merah dia juga bisa mematikan mesin."
+  },
+  "hashtags": [
+    "yamahafazzio",
+    "hybrid",
+    "fazzio",
+    "matic",
+    "engineering"
+  ],
+  "sources": [
+    "https://www.rideapart.com/news/562876/yamaha-fazzio-hybrid-scooter-debut-asia/",
+    "https://www.autofun.co.id/berita-motor/kupas-teknologi-yamaha-fazzio-hybrid-connected-2022-beri-bantuan-listrik-tanpa-tambahan-baterai-39746",
+    "https://www.autofun.co.id/berita-motor/mengenal-sistem-hybrid-honda-pcx-dan-yamaha-fazzio-beda-cara-sama-manfaatnya-39879"
+  ],
+  "scenes": [
+    {
+      "en": "Yamaha's *Fazzio* is a hybrid. But its electric boost lasts just *3 seconds*.",
+      "id": "Yamaha *Fazzio* itu hybrid. Tapi dorongan listriknya cuma *3 detik*."
+    },
+    {
+      "en": "On the crankshaft sits a *Smart Motor Generator*. It starts the engine and charges the battery.",
+      "id": "Di kruk as ada *Smart Motor Generator*. Dia yang menyalakan mesin dan ngecas aki."
+    },
+    {
+      "en": "Pull away from a stop, and the same part becomes an *electric motor*.",
+      "id": "Begitu kamu jalan dari diam, komponen yang sama berubah jadi *motor listrik*."
+    },
+    {
+      "en": "For *3 seconds*, it pushes the crank along with the engine: extra shove right when you start.",
+      "id": "Selama *3 detik*, dia ikut mendorong kruk as bareng mesin: tenaga ekstra pas mulai jalan."
+    },
+    {
+      "en": "There's no big hybrid battery. It runs on the scooter's *normal battery*.",
+      "id": "Nggak ada baterai hybrid besar. Dia pakai *aki biasa* bawaan motor."
+    },
+    {
+      "en": "At a red light it can also *stop the engine*, then restart it quietly when you twist the throttle.",
+      "id": "Di lampu merah dia juga bisa *mematikan mesin*, lalu menyalakan lagi dengan halus saat gas diputar."
+    },
+    {
+      "en": "Send this to a friend who rides a *Fazzio*.",
+      "id": "Kirim ini ke temanmu yang naik *Fazzio*."
+    }
+  ]
+}

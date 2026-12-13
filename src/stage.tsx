@@ -6,11 +6,12 @@ import {LOOK_ACCENT, LOOK_BG, LookContext} from './kit';
 import {applyFocus} from './focus';
 import type {Look as LookName} from './types';
 import {ThreeCanvas} from '@remotion/three';
-import {useFrame, useThree} from '@react-three/fiber';
-import {Easing, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
+import {useFrame, useLoader, useThree} from '@react-three/fiber';
+import {Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import * as THREE from 'three';
 import {RoomEnvironment} from 'three/examples/jsm/environments/RoomEnvironment.js';
 import {RoundedBoxGeometry} from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
 
 type V3 = [number, number, number];
 export type CamKey = {t: number; pos: V3; look: V3; cut?: boolean}; // t = 0..1 progress through the scene, so the move always fits the narration
@@ -825,6 +826,76 @@ export const Pulley = ({r, angle = 0, rollers, xray = false, position = [0, 0, 0
 	);
 };
 
+/** Image-to-3D models keep the photo's floor as a flat slab under the object. Finds it (a big up-facing plane in the
+ * lower part of the model) and deletes the slab's triangles, so the object stands on our own floor. */
+const removeFloor = (root: THREE.Object3D) => {
+	root.updateMatrixWorld(true);
+	root.traverse((o) => {
+		const mesh = o as THREE.Mesh;
+		const g = mesh.geometry as THREE.BufferGeometry | undefined;
+		if (!mesh.isMesh || !g?.index) return;
+		const pos = g.attributes.position, idx = g.index;
+		const v = (i: number) => new THREE.Vector3().fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+		const tris = Array.from({length: idx.count / 3}, (_, t) => {
+			const [a, b, c] = [v(idx.getX(t * 3)), v(idx.getX(t * 3 + 1)), v(idx.getX(t * 3 + 2))];
+			const n = new THREE.Vector3().crossVectors(b.clone().sub(a), c.clone().sub(a));
+			return {t, y: (a.y + b.y + c.y) / 3, top: Math.max(a.y, b.y, c.y), area: n.length() / 2, up: n.length() > 0 ? Math.abs(n.y) / n.length() : 0};
+		});
+		const lo = Math.min(...tris.map((q) => q.y)), hi = Math.max(...tris.map((q) => q.y)), H = hi - lo;
+		const flat = tris.filter((q) => q.up > 0.97 && q.y < lo + H * 0.25);
+		const bin = (q: {y: number}) => Math.floor(((q.y - lo) / H) * 100);
+		const area = new Map<number, number>();
+		for (const q of flat) area.set(bin(q), (area.get(bin(q)) ?? 0) + q.area);
+		const [peak, a] = [...area.entries()].sort((x, y) => y[1] - x[1])[0] ?? [0, 0];
+		if (a < 0.1 * tris.reduce((t, q) => t + q.area, 0)) return; // no slab: leave the model alone
+		const slab = flat.filter((q) => Math.abs(bin(q) - peak) <= 1);
+		const top = slab.reduce((t, q) => t + q.y, 0) / slab.length + H * 0.012;
+		const keep = tris.filter((q) => q.top > top).flatMap((q) => [idx.getX(q.t * 3), idx.getX(q.t * 3 + 1), idx.getX(q.t * 3 + 2)]);
+		g.setIndex(keep);
+		g.computeBoundingBox();
+	});
+};
+
+/** A generated 3D model (public/models/<name>.glb, made by scripts/gen3d.py): its photo floor removed, scaled to
+ * `height`, centred on x/z and set on the floor. `opacity` below 1 turns it into glass for x-ray shots: put an
+ * <Engine> or other part inside as children (placed in the same units, tune the position with one still). Tagged
+ * 'model' for focus.
+ * shortcut: one pose, no moving parts; the hand-built models stay for anything that must animate. */
+export const GlbModel = ({url, height = 5, opacity = 1, position = [0, 0, 0], rotation = [0, 0, 0], children}: {url: string; height?: number; opacity?: number; position?: V3; rotation?: V3; children?: ReactNode}) => {
+	// useLoader suspends until the file is in; Remotion's 3D canvas holds the frame while it does
+	const gltf = useLoader(GLTFLoader, staticFile(url));
+	const obj = useMemo(() => {
+		const root = gltf.scene.clone(true);
+		root.traverse((o) => {
+			const m = o as THREE.Mesh;
+			if (m.isMesh) m.geometry = m.geometry.clone(); // the loader's copy is shared: never edit it
+		});
+		removeFloor(root);
+		root.updateMatrixWorld(true);
+		const box = new THREE.Box3().setFromObject(root);
+		const k = height / box.getSize(new THREE.Vector3()).y;
+		const c = box.getCenter(new THREE.Vector3());
+		root.scale.setScalar(k);
+		root.position.set(-c.x * k, -box.min.y * k, -c.z * k);
+		root.traverse((o) => {
+			const m = o as THREE.Mesh;
+			if (!m.isMesh) return;
+			m.castShadow = m.receiveShadow = opacity >= 1;
+			if (opacity < 1) {
+				m.material = (m.material as THREE.MeshStandardMaterial).clone();
+				Object.assign(m.material, {transparent: true, opacity, depthWrite: false});
+			}
+		});
+		return root;
+	}, [gltf, height, opacity]);
+	return (
+		<group position={position} rotation={rotation} userData={{part: 'model'}}>
+			<primitive object={obj} />
+			{children}
+		</group>
+	);
+};
+
 /** Beads flowing along a polyline: air, fuel or exhaust. t = seconds, so the flow keeps moving whatever the scene length. */
 export const Stream = ({path, t, n = 16, color = '#9fe8f0', size = 0.1, speed = 0.8, opacity = 0.95, glow = 1}: {path: V3[]; t: number; n?: number; color?: string; size?: number; speed?: number; opacity?: number; glow?: number}) => {
 	const seg = path.length - 1;
@@ -1388,6 +1459,93 @@ export const Car = ({position = [0, 0, 0], rotation = [0, 0, 0], wheel = 0, xray
 			</group>
 			{/* the engine sits under the bonnet */}
 			<group position={[3.1, 0.9, 0]} scale={0.36}>
+				{children}
+			</group>
+		</group>
+	);
+};
+
+// ---- look upgrade (W52): multi-cylinder engines ---------------------------------------------------------------------
+/** One cylinder that is switched off: valves shut, no fire, dark cold gas. */
+const offState = (crank: number): EngineState => ({crank, gas: '#3a4150', gasGlow: 0});
+
+/**
+ * A row of cut-away cylinders on one crank (along z), or two rows in a V (`vee` = angle between the banks in degrees).
+ * `crank` = crank angle in degrees, `sec` = seconds (for the gas flow). Cylinder i fires `offsets[i]` degrees after the
+ * first (default: evenly spread over 720). `active[i] = false` shuts a cylinder (valves closed, no fire), for cylinder
+ * deactivation. Cylinders run along z: in a V, bank A (even i) leans to -x, bank B (odd i) to +x. Parts per cylinder
+ * as in <Engine>; `focus` works the same. Length along z is about n / (vee ? 2 : 1) x spacing x scale.
+ */
+export const EngineBank = ({n = 4, vee = 0, crank, sec, active, offsets, spacing = 2.8, scale = 0.6, focus, position = [0, 0, 0], valves = true}: {n?: number; vee?: number; crank: number; sec: number; active?: boolean[]; offsets?: number[]; spacing?: number; scale?: number; focus?: string[]; position?: V3; valves?: boolean}) => {
+	const per = vee ? Math.ceil(n / 2) : n;
+	return (
+		<group position={position}>
+			{Array.from({length: n}, (_, i) => {
+				const row = vee ? Math.floor(i / 2) : i;
+				const z = (row - (per - 1) / 2) * spacing * scale;
+				const lean = vee ? ((i % 2 ? -1 : 1) * vee * Math.PI) / 360 : 0;
+				const deg = crank + (offsets?.[i] ?? (i * 720) / n);
+				const s = active?.[i] === false ? offState(deg) : cycleState(deg, sec);
+				return (
+					<group key={i} position={[0, 1.2 * scale, z]} rotation={[0, 0, lean]}>
+						<group position={[0, -1.2 * scale, 0]}>
+							<Engine s={s} scale={scale} valves={valves} focus={focus} />
+						</group>
+					</group>
+				);
+			})}
+		</group>
+	);
+};
+
+/** A generic sport motorcycle with a full fairing (no maker's styling or logo), front toward +x, wheels on the floor,
+ * about 8 long and 4.6 tall. Pass the engine as children: it sits low in the middle (an <Engine scale={0.3}> fits).
+ * With xray the fairing is tinted glass so the engine shows. wheel: wheel turn in radians. Body tagged 'bike'. */
+export const Motorcycle = ({position = [0, 0, 0], rotation = [0, 0, 0], wheel = 0, xray = false, color = '#1f5e3a', children}: {position?: V3; rotation?: V3; wheel?: number; xray?: boolean; color?: string; children?: ReactNode}) => {
+	const fairing = useMemo(() => new RoundedBoxGeometry(3.4, 1.9, 1.3, 4, 0.5), []);
+	const tank = useMemo(() => new RoundedBoxGeometry(2.0, 0.9, 1.2, 4, 0.4), []);
+	const tail = useMemo(() => new RoundedBoxGeometry(2.4, 0.6, 0.9, 4, 0.25), []);
+	const paint = {color, metalness: 0.4, roughness: 0.3, clearcoat: 1, clearcoatRoughness: 0.15};
+	const skin = xray ? <meshPhysicalMaterial color={color} transparent opacity={0.3} roughness={0.15} clearcoat={1} depthWrite={false} /> : <meshPhysicalMaterial {...paint} />;
+	return (
+		<group position={position} rotation={rotation}>
+			<Wheel r={1.2} angle={-wheel} position={[2.9, 1.2, 0]} />
+			<Wheel r={1.2} angle={-wheel} position={[-2.8, 1.2, 0]} />
+			<group userData={{part: 'bike'}}>
+				{/* fork, swingarm, frame spar */}
+				<Rod from={[2.9, 1.2, 0.35]} to={[2.2, 3.9, 0.35]} r={0.1} material={mat.brass} />
+				<Rod from={[2.9, 1.2, -0.35]} to={[2.2, 3.9, -0.35]} r={0.1} material={mat.brass} />
+				<Rod from={[-2.8, 1.2, 0.3]} to={[-0.3, 1.9, 0.3]} r={0.12} material={mat.dark} />
+				<Rod from={[-2.8, 1.2, -0.3]} to={[-0.3, 1.9, -0.3]} r={0.12} material={mat.dark} />
+				<Rod from={[2.1, 3.7, 0]} to={[-0.6, 2.4, 0]} r={0.16} material={mat.steel} />
+				<mesh geometry={fairing} position={[1.6, 2.9, 0]} rotation={[0, 0, -0.35]} castShadow={!xray}>
+					{skin}
+				</mesh>
+				<mesh geometry={tank} position={[0.3, 3.6, 0]} castShadow={!xray}>
+					{skin}
+				</mesh>
+				<mesh geometry={tail} position={[-1.9, 3.5, 0]} rotation={[0, 0, 0.18]} castShadow={!xray}>
+					{skin}
+				</mesh>
+				<mesh position={[-1.0, 3.75, 0]} castShadow>
+					<boxGeometry args={[1.3, 0.25, 0.8]} />
+					<meshStandardMaterial color="#1f2124" roughness={0.7} />
+				</mesh>
+				<mesh position={[2.55, 3.6, 0]} rotation={[0, 0, -0.9]}>
+					<boxGeometry args={[0.9, 0.05, 1.0]} />
+					<meshPhysicalMaterial color="#d6ecf0" transparent opacity={0.35} roughness={0.05} depthWrite={false} />
+				</mesh>
+				<mesh position={[3.05, 2.85, 0]}>
+					<boxGeometry args={[0.12, 0.25, 0.7]} />
+					<meshStandardMaterial color="#fff6dc" emissive="#fff1c4" emissiveIntensity={1.2} />
+				</mesh>
+				<mesh position={[-3.1, 3.65, 0]}>
+					<boxGeometry args={[0.1, 0.18, 0.5]} />
+					<meshStandardMaterial color="#c0392b" emissive="#ff3b30" emissiveIntensity={1.5} />
+				</mesh>
+			</group>
+			{/* the engine sits low in the middle, under the tank */}
+			<group position={[0.2, 0.75, 0]} scale={0.3}>
 				{children}
 			</group>
 		</group>

@@ -1,0 +1,17 @@
+{
+  "strategist": "Ferrari fans expect a V8 or V12; a V6 with its turbos in the valley is both a surprise and a debate (V6 vs V8) that pulls comments.",
+  "creativeDirector": "Frame 1: the V6 with turbos in the V, label 'Ferrari 296 GTB'; cut to a top view of the V6 with two turbos nested in the V. Slow motion as the turbos spool from the short pipes. Last frame: car with tag No. 047. No generated model of this product yet, so per CLAUDE.md no generic vehicle carries its name: the product is named on the V6 with turbos in the V.",
+  "artDirector": "The banks swing open from 60 to 120 degrees on screen; turbos drop into the gap; exhaust valves glow and HUD arrows run from the inner side into the turbos.",
+  "copywriter": "Hook: 'Ferrari's 296 put its turbos where no Ferrari road car had them: inside the V.' Title: 'Ferrari's 296 hides its turbos inside the V of the engine 😳'. Close (question): 'A 120-degree V6, or a classic V8: which would you pick?'",
+  "storyboard": [
+    "The V6 with turbos in the V, label Ferrari 296 GTB; top cut on the V6 with turbos in the V, label Turbos inside the V",
+    "Front view, the banks open from 60 to 120 degrees with a readout; cut three-quarter, label V6",
+    "Turbos lowered into the gap, label Room in the middle",
+    "Exhaust valves in focus, HUD arrows from the inside into each turbo, labels Exhaust out the inside and Very short pipes",
+    "Slow motion: turbos spool, boost readout rises",
+    "Engine low three-quarter, label Compact and low; cut wide to the V6 with turbos in the V, label 120° V6",
+    "The V6 with turbos in the V from the other side, paper tag No. 047"
+  ],
+  "producer": "Uses the new EngineBank with vee=120 (6 cylinders) and two scaled Turbo models; a few more meshes than one engine, well inside the budget. The generic Car/Motorcycle no longer carries the product name (CLAUDE.md).",
+  "intern": "We say 'first Ferrari road car' as Ferrari does, not 'first car ever'. The quicker-boost line is the general reason for short exhaust paths, not a Ferrari number."
+}

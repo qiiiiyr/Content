@@ -22,5 +22,9 @@ GitHub servers, Instagram works).
   depth of field, darker foreground and a vignette on both looks, soft 2048 shadows, brushed-metal roughness and stronger
   reflections on metal parts, a soft halo on HUD lines, a cool rim light on the blueprint set. No extra render pass:
   60 frames took 45 s against 46 s before.
+- [x] **Multi-cylinder engines (W52, `EngineBank` in `src/stage.tsx`):** inline or V rows of cut-away cylinders on one
+  crank, firing in turn, with per-cylinder shut-off (cylinder deactivation, sequential stories). Plus a generic
+  `Motorcycle`. Only episodes that use them pay for the extra cylinders.
+- [ ] **Realistic sport bike:** `python3 scripts/gen3d.py sportbike "..."` when the free GPU quota allows (failed 3 Dec).
 - [ ] **Out of the workshop:** for grip, braking and speed topics, a full-bleed road or track scene with the vehicle
   already moving in frame 1, instead of the bench. Changes the series look, so propose it in the report and wait for the human's OK.

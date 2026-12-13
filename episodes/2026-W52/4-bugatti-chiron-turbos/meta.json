@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Bugatti's Chiron has four turbos and keeps two switched off 🤯 #shorts",
+    "id": "Bugatti Chiron punya empat turbo, dua sengaja dimatikan 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Bugatti Chiron's 8.0-litre W16 has four turbochargers, but it pulls away on only two so they spin up fast with no lag. The other two join at about 3,800 rpm, for strong, linear pull across the rev range.",
+    "id": "Mesin W16 8 liter Bugatti Chiron punya empat turbo, tapi jalan awal cuma pakai dua supaya cepat berputar tanpa lag. Dua lainnya ikut di sekitar 3.800 rpm, jadi tarikannya rata dari bawah sampai atas."
+  },
+  "hashtags": [
+    "bugatti",
+    "chiron",
+    "turbo",
+    "supercar",
+    "engineering"
+  ],
+  "sources": [
+    "https://newsroom.bugatti.com/press-releases/geneva-international-motor-show-2016",
+    "https://www.evo.co.uk/bugatti/chiron-coupe/19111/bugatti-chiron-review-the-ps25m-hypercar-weve-been-waiting-for",
+    "https://jalopnik.com/the-incredible-tech-in-the-new-bugatti-chiron-the-worl-1761998342"
+  ],
+  "scenes": [
+    {
+      "en": "The *Bugatti Chiron* has four turbos. At low revs, it keeps *two of them* switched off.",
+      "id": "*Bugatti Chiron* punya empat turbo. Di putaran rendah, *dua di antaranya* dimatikan."
+    },
+    {
+      "en": "Its 8-litre *W16* sends exhaust into the turbos, and they blow air back into the engine.",
+      "id": "Mesin *W16* 8 liternya mengirim gas buang ke turbo, lalu turbo meniup udara balik ke mesin."
+    },
+    {
+      "en": "But at low revs there isn't much exhaust. Shared by four turbos, they'd spin up slowly: *turbo lag*.",
+      "id": "Tapi di putaran rendah gas buangnya sedikit. Kalau dibagi ke empat turbo, putarannya lambat: *turbo lag*."
+    },
+    {
+      "en": "So it pulls away on just *two*. They get all the exhaust and spin up *fast*.",
+      "id": "Jadi jalan awal cuma pakai *dua*. Semua gas buang ke situ, turbonya cepat *berputar*."
+    },
+    {
+      "en": "At about *3,800 rpm*, the other two are switched in.",
+      "id": "Sekitar *3.800 rpm*, dua turbo lainnya ikut kerja."
+    },
+    {
+      "en": "The result, Bugatti says: *linear* pull from 2,000 rpm all the way up.",
+      "id": "Hasilnya, kata Bugatti: tarikan *rata* dari 2.000 rpm sampai atas."
+    },
+    {
+      "en": "Send this to someone who thinks *more turbos* is always better.",
+      "id": "Kirim ini ke temanmu yang yakin *makin banyak turbo* makin bagus."
+    }
+  ]
+}

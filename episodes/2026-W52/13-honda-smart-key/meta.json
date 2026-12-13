@@ -1,0 +1,54 @@
+{
+  "theme": "car-safety-tech",
+  "test": true,
+  "title": {
+    "en": "Honda's Vario 160 won't start without a secret code from its key 👀 #shorts",
+    "id": "Honda Vario 160 nggak mau nyala tanpa kode rahasia dari kuncinya 👀 #shorts"
+  },
+  "description": {
+    "en": "The Honda Smart Key on the Vario 160 and PCX 160: the Smart Control Unit shares an ID with the key and with the engine computer. Only if the key's code matches will the engine run, the immobilizer. Answer Back makes the scooter beep and flash to be found; it is not GPS.",
+    "id": "Honda Smart Key di Vario 160 dan PCX 160: Smart Control Unit menyimpan ID yang sama dengan kunci dan komputer mesin. Mesin cuma mau hidup kalau kode kuncinya cocok, itulah immobilizer. Answer Back bikin motor bunyi dan lampu sein berkedip supaya gampang dicari; bukan GPS."
+  },
+  "hashtags": [
+    "hondavario",
+    "smartkey",
+    "pcx160",
+    "antimaling",
+    "matic"
+  ],
+  "sources": [
+    "https://webom.hondamotopub.com/webom/HMEE/K3N250/html/GOG022001.html",
+    "https://www.gridoto.com/read/223255922/sekilas-mirip-ini-bedanya-remote-keyless-honda-pcx-160-dan-vario-160",
+    "https://www.autofun.co.id/berita-motor/fitur-answer-back-system-honda-ini-cara-kerja-dan-pengaturannya-483903"
+  ],
+  "scenes": [
+    {
+      "en": "Without its key nearby, a Honda *Vario 160* simply *refuses* to start.",
+      "id": "Tanpa kuncinya di dekat motor, Honda *Vario 160* *menolak* untuk hidup."
+    },
+    {
+      "en": "The *smart key* in your pocket carries a secret *ID code*.",
+      "id": "*Smart key* di sakumu menyimpan *kode ID* rahasia."
+    },
+    {
+      "en": "Turn the knob, and the scooter's *Smart Control Unit* calls out by radio. The key *answers* with its code.",
+      "id": "Putar knob-nya, *Smart Control Unit* di motor memanggil lewat radio. Kunci *menjawab* dengan kodenya."
+    },
+    {
+      "en": "Only if the code *matches* does it let the engine computer run. That's the *immobilizer*.",
+      "id": "Cuma kalau kodenya *cocok*, komputer mesin boleh jalan. Itulah *immobilizer*."
+    },
+    {
+      "en": "Wrong key, or no key? The engine *stays dead*.",
+      "id": "Kunci salah, atau nggak ada kunci? Mesin *tetap mati*."
+    },
+    {
+      "en": "Lost it in a car park? Press *Answer Back*: it beeps and flashes. It's *not GPS*, so you need to be close.",
+      "id": "Lupa parkir di mana? Pencet *Answer Back*: motor bunyi dan lampu sein berkedip. Ini *bukan GPS*, jadi harus dekat."
+    },
+    {
+      "en": "Smart key or old metal key: *which* do you trust more?",
+      "id": "Smart key atau kunci besi biasa: kamu lebih *percaya yang mana*?"
+    }
+  ]
+}

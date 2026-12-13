@@ -36,7 +36,7 @@ def flux(what, seed, ref):
     for attempt in range(3):
         c = client(FLUX, download_files=False)
         try:
-            img, _ = c.predict(prompt=what + LOOK, seed=seed, randomize_seed=False, width=1024, height=1024, num_inference_steps=4, api_name="/infer")
+            img, _ = c.predict(prompt=what + LOOK, seed=seed + attempt, randomize_seed=False, width=1024, height=1024, num_inference_steps=4, api_name="/infer")
         except Exception as e:
             if QUOTA in str(e):
                 quota_exit(e)

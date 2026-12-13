@@ -6,6 +6,9 @@ and writes next week's batch as one pull request. A human approves by merging.
 
 ## Weekly procedure (the scheduled task runs this)
 
+If the task that started you says "7 episodes" or "at most 8 searches", that text is out of date: this file wins.
+Write 14 episodes and use up to 20 searches (see step 7 and "Keep the run cheap").
+
 Let `W` = this ISO week (e.g. `2026-W47`) and `N` = the week after the newest folder in `episodes/` (normally next ISO
 week; later if an earlier run already wrote that week, so a manual run never collides with the Saturday one). The batch you
 write is for `N`. Posting goes oldest first, so batches simply queue up behind each other.
@@ -80,7 +83,7 @@ write is for `N`. Posting goes oldest first, so batches simply queue up behind e
 
 - **Facts:** check every claim with web search; cite at least 2 sources, prefer primary ones (standards bodies,
   manufacturers, universities) over blogs. If unsure, leave the claim out. A wrong fact is worse than a weak video.
-- **Narration:** 6-8 scenes, 90-150 English words in total (`npm run check` enforces the range), and under 58 seconds
+- **Narration:** 6-8 scenes, 90-150 English words in total (`npm run check` rejects over 150), and under 58 seconds
   spoken in both languages: Indonesian runs about 20% longer, so write it tighter (our 56 s video was watched least: 35%). Scene 1 is a hook
   that works in under 2 seconds: a surprising fact or question, never "In this video". Last scene ends with a short
   follow line. Indonesian must sound natural and casual (use "kamu"), not a literal translation; keep tech terms
@@ -94,9 +97,19 @@ write is for `N`. Posting goes oldest first, so batches simply queue up behind e
   with fixed seconds: scene length follows the narration. Show cause and effect (what moves, what burns, what flows), keep
   the subject in the upper two thirds (captions sit at y=1130-1390 of 1920, platform UI below) and keep the framing
   portrait (about 0.32 x distance wide at the subject). Show the vehicle, not only the part: open on or cut to the whole
-  bike or car with the part glowing inside it (`<Scooter xray>` with an `<Engine scale={0.22}>` as children), then go in.
-  Reuse the parts in `src/stage.tsx` (Engine, Gear, Wheel, Scooter, Turbo, Clutch, Differential, SparkPlug, BrakeDisc,
-  Damper, Wankel, Catalyst); build a new one there the first time you need it; `Engine` and `cycleState` show the pattern.
+  bike or car with the part glowing inside it, then go in. **The vehicle must look like the named product**: a viewer who
+  owns a Vario must recognise its shape. Each named product gets its own generated model, made once and reused:
+  `python3 scripts/gen3d.py <product-slug> "<the product's shape and colours in plain words, e.g. a sporty automatic
+  scooter with sharp angular body panels, split LED headlight, black and red, no logos>"` -> `public/models/<product-slug>.glb`
+  (look at its reference PNG before using it; the free tier makes about one a day, so do the batch's most-shown product
+  first). `models/scooter.glb` is a generic retro scooter: use it only where the episode names no product, or for a
+  retro scooter like the Scoopy. If a product has no matching model yet, never label a different-looking vehicle with
+  its name: open on the part close-up instead. Use a model as `<GlbModel url="models/<slug>.glb" height={5.5} />`, or `opacity={0.22}` as glass with the animated
+  `<group position={[0, 1.5, -1.2]} scale={0.3}><Engine .../></group>` as its children (a first guess for the engine's place: tune it with one
+  `remotion still`). The same goes for cars and big bikes: `<Car>` and the hand-built bikes are generic, so use them only where no product is named (a matching generated model, or the part close-up, otherwise). More generated models go in `public/models/` with
+  `python3 scripts/gen3d.py <name> "<what it is>"` (needs the `HF_TOKEN` variable; about one a day), and are used the same way.
+  Reuse the parts in `src/stage.tsx` (Engine, Gear, Wheel, GlbModel, Scooter, Pulley, Turbo, Clutch, Differential, SparkPlug,
+  BrakeDisc, Damper, Wankel, Catalyst); build a new one there the first time you need it; `Engine` and `cycleState` show the pattern.
   Use `colors`/materials from the kit; no images, emoji or fonts from the internet. Last scene ends on `<PaperTag>`
   (`src/Tag.tsx`), the brand's hanging tag, with the series name and episode number.
 - **Captions:** wrap the 1-3 key words of each scene in `*asterisks*` in `meta.json` (numbers, the term being defined): they
@@ -131,7 +144,8 @@ contact-sheet image and the pull request.
 
 ## Pull request
 
-Branch `review/W`, base `main`, title `Weekly review W: <decision in 5 words>`. Body, exactly this shape (the
+Branch `review/W`, base `main`, title `Weekly review W: <decision in 5 words>`. Open it with
+`gh api -X POST repos/qiiiiyr/Content/pulls -f head=review/W -f base=main -f title=... -f body=...` (the GitHub MCP tools are retired). Body, exactly this shape (the
 `apply review` workflow parses the checklist):
 
 ```

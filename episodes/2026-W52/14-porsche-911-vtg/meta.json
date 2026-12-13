@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Porsche's 911 Turbo has turbos that change shape 😳 #shorts",
+    "id": "Porsche 911 Turbo punya turbo yang bisa berubah bentuk 😳 #shorts"
+  },
+  "description": {
+    "en": "In 2006 the Porsche 911 Turbo became the first petrol production car with variable turbine geometry: guide vanes around the turbine close at low revs so the exhaust hits it faster and boost comes early, and open wide at high revs.",
+    "id": "Tahun 2006 Porsche 911 Turbo jadi mobil produksi bensin pertama dengan variable turbine geometry: sudu pengarah di sekeliling turbin menyempit di putaran rendah supaya gas buang menghantam lebih cepat dan boost datang lebih awal, lalu membuka lebar di putaran tinggi."
+  },
+  "hashtags": [
+    "porsche",
+    "porsche911",
+    "turbo",
+    "vtg",
+    "engineering"
+  ],
+  "sources": [
+    "https://newsroom.porsche.com/en/christophorus/under-pressure-10541.html",
+    "https://media.porsche.com/mediakit/911-turbo-s-models/en/911-turbo-s/history",
+    "https://www.elferspot.com/en/magazine/porsche-turbo-evolution-to-vgt"
+  ],
+  "scenes": [
+    {
+      "en": "In 2006, Porsche's *911 Turbo* did something no petrol car had: its turbos *change shape*.",
+      "id": "Tahun 2006, *Porsche 911 Turbo* melakukan hal yang belum pernah ada di mobil bensin: turbonya *berubah bentuk*."
+    },
+    {
+      "en": "Around each turbine sits a ring of small, movable *guide vanes*.",
+      "id": "Di sekeliling tiap turbin ada cincin berisi *sudu pengarah* kecil yang bisa bergerak."
+    },
+    {
+      "en": "At low revs there's little exhaust. The vanes *close up*, squeezing it through *narrow gaps*.",
+      "id": "Di putaran rendah gas buangnya sedikit. Sudunya *menyempit*, memaksa gas lewat *celah sempit*."
+    },
+    {
+      "en": "That jets the gas faster onto the turbine, so it spins up and *boosts early*.",
+      "id": "Gas jadi menyembur lebih cepat ke turbin, turbin cepat berputar dan *boost datang lebih awal*."
+    },
+    {
+      "en": "At high revs, the vanes *open wide* and let lots of exhaust through, so the engine isn't choked.",
+      "id": "Di putaran tinggi, sudunya *membuka lebar* dan gas buang lewat dengan lega, mesin nggak tercekik."
+    },
+    {
+      "en": "Diesels had this for years. Petrol exhaust runs near *1,000 degrees*, so Porsche needed parts that survive it.",
+      "id": "Mesin diesel sudah lama pakai ini. Gas buang bensin bisa hampir *1.000 derajat*, jadi Porsche butuh komponen yang tahan."
+    },
+    {
+      "en": "Send this to the *911 fan* in your group chat.",
+      "id": "Kirim ini ke *fans 911* di grup chat kamu."
+    }
+  ]
+}

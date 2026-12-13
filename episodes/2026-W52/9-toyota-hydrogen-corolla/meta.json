@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Toyota races a Corolla whose engine burns hydrogen 🤯 #shorts",
+    "id": "Toyota balapan pakai Corolla bermesin bakar hidrogen 🤯 #shorts"
+  },
+  "description": {
+    "en": "Toyota's hydrogen GR Corolla race car burns hydrogen in the GR Corolla's 1.6-litre three-cylinder turbo, injected straight into the cylinders and lit by a spark. No carbon in the fuel, so the exhaust is mostly water vapour. Since 2023 it carries liquid hydrogen.",
+    "id": "Mobil balap GR Corolla hidrogen Toyota membakar hidrogen di mesin 1.6 liter tiga silinder turbo milik GR Corolla, disemprot langsung ke silinder dan dinyalakan busi. Bahan bakarnya tanpa karbon, jadi gas buangnya kebanyakan uap air. Sejak 2023 pakai hidrogen cair."
+  },
+  "hashtags": [
+    "toyota",
+    "grcorolla",
+    "hydrogen",
+    "engine",
+    "engineering"
+  ],
+  "sources": [
+    "https://global.toyota/en/newsroom/corporate/40849748.html",
+    "https://global.toyota/en/newsroom/corporate/43550115.html",
+    "https://media.toyota.co.uk/toyota-highlights-its-multi-technology-approach-to-zero-carbon-with-hydrogen-combustion-prototype-car/"
+  ],
+  "scenes": [
+    {
+      "en": "Toyota races a *Corolla* that burns *hydrogen* in a normal piston engine. No battery, no fuel cell.",
+      "id": "Toyota balapan pakai *Corolla* yang membakar *hidrogen* di mesin piston biasa. Tanpa baterai, tanpa fuel cell."
+    },
+    {
+      "en": "It's the *GR Corolla's* 1.6-litre three-cylinder turbo, with a new *fuel system*.",
+      "id": "Mesinnya 1.6 liter tiga silinder turbo dari *GR Corolla*, dengan *sistem bahan bakar* baru."
+    },
+    {
+      "en": "Injectors spray *hydrogen gas* straight into the cylinders, at high pressure.",
+      "id": "Injektor menyemprot *gas hidrogen* langsung ke dalam silinder, dengan tekanan tinggi."
+    },
+    {
+      "en": "A *spark* lights it, and the burning gas *pushes the piston*, just like petrol does.",
+      "id": "*Busi* menyalakannya, dan gas yang terbakar *mendorong piston*, sama seperti bensin."
+    },
+    {
+      "en": "But hydrogen has *no carbon*. What comes out is mostly *water vapour*.",
+      "id": "Tapi hidrogen *nggak punya karbon*. Yang keluar kebanyakan *uap air*."
+    },
+    {
+      "en": "Since 2023 it carries *liquid hydrogen*, at minus 253 degrees, so the tank holds more.",
+      "id": "Sejak 2023 dia pakai *hidrogen cair*, suhunya minus 253 derajat, jadi tangkinya muat lebih banyak."
+    },
+    {
+      "en": "Hydrogen engine or battery car: *which* would you pick?",
+      "id": "Mesin hidrogen atau mobil listrik: kamu *pilih mana*?"
+    }
+  ]
+}

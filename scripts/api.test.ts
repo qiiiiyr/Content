@@ -11,6 +11,7 @@ import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {isAuthError} from './publish.ts';
 import {api} from './http.ts';
+import {splitReels, youtubeNumbers} from './snapshot.ts';
 
 test('competitor YouTube: handle -> uploads -> view counts (recorded response shapes)', async () => {
 	const replies: Record<string, unknown> = {
@@ -56,6 +57,11 @@ test('YouTube client secrets: common paste mistakes are repaired', () => {
 	assert.ok(isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 403: {"error":{"type":"OAuthException","code":10}}')); // permission
 	assert.ok(isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 400: {"error":{"type":"OAuthException","code":613}}')); // rate limit
 	assert.ok(!isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 400: {"error":{"type":"OAuthException","code":2207026}}')); // video format
+	assert.ok(isAuthError('PUT https://www.googleapis.com/upload/youtube/v3/videos -> 503: backendError')); // server hiccup: stay queued
+	assert.ok(isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 400: {"error":{"type":"OAuthException","code":2,"is_transient":true}}')); // Meta: retry later
+	assert.ok(!isAuthError('POST https://graph.facebook.com/v23.0/1/media -> 400: {"error":{"type":"OAuthException","code":1,"is_transient":false}}')); // unknown error: skip, never block the queue
+	assert.ok(isAuthError('Instagram processing timed out after 10 minutes'));
+	assert.ok(!isAuthError('GET https://graph.facebook.com/v23.0/1 -> 400: {"error":{"code":100}}')); // wrong parameter: the request's fault
 	assert.ok(isAuthError('POST https://graph.facebook.com/v23.0/1/media -> network error: fetch failed (other side closed)')); // retried tomorrow
 });
 
@@ -163,4 +169,34 @@ test("writers' room notes: every role filled, one storyboard line per scene", ()
 	assert.deepEqual(checkRoom(room, 3), []);
 	assert.deepEqual(checkRoom({...room, intern: ' '}, 3), ['room.json: "intern" is missing']);
 	assert.deepEqual(checkRoom({...room, storyboard: ['1']}, 3), ['room.json: "storyboard" needs one line per scene (3)']);
+});
+
+test('daily YouTube numbers ask for at most 50 videos per request', async () => {
+	Object.assign(process.env, {YT_CLIENT_ID: '1-a.apps.googleusercontent.com', YT_CLIENT_SECRET: 's', YT_REFRESH_TOKEN_EN: 'r'});
+	const asked: number[] = [];
+	const real = globalThis.fetch;
+	globalThis.fetch = (async (url: string) => {
+		if (url.includes('/token')) return new Response('{"access_token":"a"}');
+		if (url.includes('/channels')) return new Response(JSON.stringify({items: [{snippet: {title: 'C'}, statistics: {}}]}));
+		const ids = new URL(url).searchParams.get('id')!.split(',');
+		asked.push(ids.length);
+		return new Response(JSON.stringify({items: ids.map((id) => ({id, statistics: {viewCount: '1'}}))}));
+	}) as typeof fetch;
+	try {
+		const ids = Array.from({length: 120}, (_, i) => `v${i}`);
+		const r = await youtubeNumbers('en', ids);
+		assert.deepEqual(asked, [50, 50, 20]);
+		assert.equal(r.videos.size, 120);
+	} finally {
+		globalThis.fetch = real;
+	}
+});
+
+test('Instagram stats: Reels over 60 days keep their last numbers, newer or unknown ones are fetched', () => {
+	const now = Date.parse('2026-12-03T00:00:00Z');
+	const reel = (id: string, daysAgo: number) => ({id, lang: 'en' as const, platform: 'instagram' as const, mediaId: `m-${id}`, postedAt: new Date(now - daysAgo * 86_400_000).toISOString()});
+	const last = (id: string, views: number) => ({id, title: id, lang: 'en' as const, platform: 'instagram', url: '', postedAt: '', views, likes: 0, comments: 0});
+	const {fresh, old} = splitReels([reel('a', 90), reel('b', 10), reel('c', 90)], [last('a', 500), last('b', 40)], now);
+	assert.deepEqual(fresh.map((p) => p.id), ['b', 'c']); // b is young, c has no earlier numbers
+	assert.deepEqual(old.map((p) => [p.id, p.views]), [['a', 500]]); // a is counted once, from yesterday
 });

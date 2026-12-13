@@ -1,0 +1,48 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Honda's Vario has no starter motor. So what starts it? 🤯 #shorts",
+    "id": "Honda Vario nggak punya dinamo starter. Terus yang nyalain apa? 🤯 #shorts"
+  },
+  "description": {
+    "en": "Honda scooters like the Vario and BeAT eSP have no separate starter motor. The ACG, the alternator on the crankshaft, spins the engine to start it, then goes back to making electricity. No gear clashing in, so the start is silent.",
+    "id": "Skutik Honda kayak Vario dan BeAT eSP nggak punya dinamo starter terpisah. ACG, alternator di kruk as, yang muter mesin buat nyala, lalu balik lagi jadi pembangkit listrik. Nggak ada gigi yang beradu, jadi starternya senyap."
+  },
+  "hashtags": ["hondavario", "hondabeat", "acgstarter", "matic", "engineering"],
+  "sources": [
+    "https://www.honda2wheelersindia.com/about/technology/silent-start-with-acg-starter-motor",
+    "https://otomotifnet.gridoto.com/read/231070538/teknologi-honda-vario-techno-125-bag2-cara-kerja-acg-starter",
+    "https://www.gridoto.com/read/221040509/cuma-ganti-ini-starter-bletak-honda-beat-generasi-awal-bisa-hilang?page=all"
+  ],
+  "scenes": [
+    {
+      "en": "Press start on a Honda *Vario*: no grinding. That's because it has *no starter motor*.",
+      "id": "Pencet starter Honda *Vario*: nggak ada suara kasar. Soalnya dia *nggak punya dinamo starter*."
+    },
+    {
+      "en": "Older scooters used a small motor that pushed a *gear* into the engine. That clash is the *clack* you hear.",
+      "id": "Skutik lama pakai motor kecil yang nyodok *gigi* ke mesin. Benturan itulah bunyi *bletak* yang kamu dengar."
+    },
+    {
+      "en": "Honda dropped it. The job goes to the *alternator*, the part that charges your battery.",
+      "id": "Honda membuangnya. Tugasnya diambil *ACG*, bagian yang ngecas aki kamu."
+    },
+    {
+      "en": "It's a bell of *magnets* fixed to the crankshaft, spinning around copper *coils*.",
+      "id": "Isinya mangkuk *magnet* yang nempel di kruk as, berputar mengelilingi *kumparan* tembaga."
+    },
+    {
+      "en": "Press start, and the battery feeds the coils. They *pull the magnets* round, and the crank turns with them.",
+      "id": "Pencet starter, aki ngasih listrik ke kumparan. Magnetnya *ketarik muter*, kruk as ikut berputar."
+    },
+    {
+      "en": "Once the engine fires, it swaps jobs: the spinning magnets *make electricity* again.",
+      "id": "Begitu mesin nyala, tugasnya ganti: magnet yang berputar *bikin listrik* lagi."
+    },
+    {
+      "en": "No gear to clash, so it's *silent* and has fewer parts to wear. Could you hear the difference? *Yes or no*?",
+      "id": "Tanpa gigi yang beradu, jadi *senyap* dan lebih awet. Kamu bisa dengar bedanya? *Iya atau nggak*?"
+    }
+  ]
+}

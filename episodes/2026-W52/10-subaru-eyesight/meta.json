@@ -1,0 +1,54 @@
+{
+  "theme": "car-safety-tech",
+  "test": true,
+  "title": {
+    "en": "Subaru's EyeSight sees in 3D with two eyes, like you 👀 #shorts",
+    "id": "Subaru EyeSight lihat jarak pakai dua mata, persis kayak kamu 👀 #shorts"
+  },
+  "description": {
+    "en": "Subaru EyeSight uses two cameras behind the windscreen, about 30 cm apart. A near object shifts more between the two pictures than a far one; from that shift EyeSight works out the distance to the car ahead, warns you and can brake.",
+    "id": "Subaru EyeSight pakai dua kamera di balik kaca depan, jaraknya sekitar 30 cm. Benda dekat bergeser lebih jauh di antara dua gambar dibanding benda jauh; dari pergeseran itu EyeSight menghitung jarak ke mobil depan, memperingatkan, dan bisa ngerem."
+  },
+  "hashtags": [
+    "subaru",
+    "eyesight",
+    "adas",
+    "carsafety",
+    "engineering"
+  ],
+  "sources": [
+    "https://media.subaru.com/pressrelease/562/1/subaru-debuts-next-generation-eyesight-system",
+    "https://www.subaru.co.jp/en/news/archives/press/2013/13_10_02e_92140.html",
+    "https://www.brakeandfrontend.com/understanding-subarus-eyesight-system/"
+  ],
+  "scenes": [
+    {
+      "en": "Subaru's *EyeSight* judges distance the way you do: with *two eyes*.",
+      "id": "*EyeSight* milik Subaru mengukur jarak kayak kamu: pakai *dua mata*."
+    },
+    {
+      "en": "Two *cameras* sit behind the windscreen, about *30 centimetres* apart.",
+      "id": "Dua *kamera* ada di balik kaca depan, jaraknya sekitar *30 sentimeter*."
+    },
+    {
+      "en": "Try it: close one eye, then the other. Near things *jump* sideways more than far ones.",
+      "id": "Coba: tutup satu mata, lalu mata satunya. Benda dekat *melompat* lebih jauh daripada benda jauh."
+    },
+    {
+      "en": "EyeSight does the same. It measures how far the car ahead *shifts* between its two pictures.",
+      "id": "EyeSight melakukan hal yang sama. Dia mengukur seberapa jauh mobil di depan *bergeser* di dua gambarnya."
+    },
+    {
+      "en": "A big shift means *close*. A small shift means *far*. That gives the distance.",
+      "id": "Geseran besar artinya *dekat*. Geseran kecil artinya *jauh*. Dari situ ketemu jaraknya."
+    },
+    {
+      "en": "If that gap closes too fast and you don't react, it *warns* you, then can *brake* by itself.",
+      "id": "Kalau jaraknya menyempit terlalu cepat dan kamu diam saja, dia *memperingatkan*, lalu bisa *ngerem* sendiri."
+    },
+    {
+      "en": "Send this to someone who says they *don't need* driver assists.",
+      "id": "Kirim ini ke temanmu yang bilang *nggak butuh* fitur bantuan nyetir."
+    }
+  ]
+}
