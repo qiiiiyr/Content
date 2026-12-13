@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Moto Guzzi bikes lean sideways when you rev them 😳 #shorts",
+    "id": "Moto Guzzi miring sendiri tiap digas 😳 #shorts"
+  },
+  "description": {
+    "en": "The Moto Guzzi V85 TT turns its 90-degree V-twin sideways, so the crankshaft spins along the bike. Rev it at a standstill and the engine's torque reaction rocks the whole bike; the same layout lets a drive shaft turn the rear wheel.",
+    "id": "Moto Guzzi V85 TT memasang V-twin 90 derajat secara melintang, jadi kruk as berputar searah bodi motor. Gas pas diam dan reaksi torsi mesin bikin motornya goyang; susunan yang sama bikin kardan bisa langsung memutar roda belakang."
+  },
+  "hashtags": [
+    "motoguzzi",
+    "v85tt",
+    "vtwin",
+    "motor",
+    "mesin"
+  ],
+  "sources": [
+    "https://press.piaggiogroup.com/en_EN/post/show/158561/moto-guzzi-v85-tt.html",
+    "https://www.revzilla.com/common-tread/the-golden-goose-of-mandello-del-lario",
+    "https://www.thebikemarket.co.uk/advice/v-twin-engines"
+  ],
+  "scenes": [
+    {
+      "en": "Rev a *Moto Guzzi* standing still, and the whole bike *leans* sideways.",
+      "id": "Gas *Moto Guzzi* pas diam, motornya langsung *miring* ke samping."
+    },
+    {
+      "en": "The V85 TT engine is a *90-degree V-twin* turned sideways, cylinders poking out left and right.",
+      "id": "Mesin V85 TT itu *V-twin 90 derajat* yang dipasang melintang, silindernya nongol kiri dan kanan."
+    },
+    {
+      "en": "So the *crankshaft* spins along the bike, front to back, like in a car.",
+      "id": "Jadi *kruk as* muter searah bodi motor, depan ke belakang, kayak di mobil."
+    },
+    {
+      "en": "Blip the throttle and the crank speeds up, so the engine twists the other way: *torque reaction*.",
+      "id": "Gas dihentak, kruk as makin kencang, dan mesinnya memuntir ke arah sebaliknya: *reaksi torsi*."
+    },
+    {
+      "en": "That twist is the *lean* you feel between your knees.",
+      "id": "Puntiran itulah *goyangan* yang kamu rasain di lutut."
+    },
+    {
+      "en": "Bonus: the crank already points backward, so a *drive shaft* turns the rear wheel. No chain to oil.",
+      "id": "Bonusnya: kruk as udah menghadap ke belakang, jadi *kardan* langsung muter roda belakang. Nggak ada rantai."
+    },
+    {
+      "en": "Would you ride a bike that *rocks* every time you rev it?",
+      "id": "Berani naik motor yang *goyang* tiap digas?"
+    }
+  ]
+}

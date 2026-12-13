@@ -1,0 +1,17 @@
+{
+  "strategist": "Riders feel a Guzzi rock at the lights and wonder why; showing the crank spinning along the bike answers it. Ends on a question that splits riders who love character from those who want calm.",
+  "creativeDirector": "Frame 1 shows the V-twin already rocking with the Moto Guzzi V85 TT label. Slow motion on the throttle blip with the rpm readout. Last frame: paper tag No. 71.",
+  "artDirector": "Act 1 the whole engine; act 2 the cylinders, then the crank glows end-on; act 3 the twist (whole engine leans), then the drive shaft glows behind it.",
+  "copywriter": "Hook: 'Rev a Moto Guzzi standing still, and the whole bike leans sideways.' Title: 'Moto Guzzi bikes lean sideways when you rev them 😳'. Close (question): 'Would you ride a bike that rocks every time you rev it?'",
+  "storyboard": [
+    "Cold open, engine leans as it revs, label Moto Guzzi V85 TT",
+    "Front view, cylinders glow, label 90° V-twin, sideways",
+    "Crank glows, the shaft behind it, label Lengthwise crank",
+    "Throttle blip, slow motion, rpm readout, label Torque reaction",
+    "Engine leans, label The lean",
+    "Drive shaft glows behind, label Drive shaft",
+    "Wide shot, paper tag"
+  ],
+  "producer": "Reuses EngineBank (vee 90, firing 270/450) and Rod as the drive shaft; the lean is one group rotation. Cheap render.",
+  "intern": "Replaces the duplicate Harley V-twin with a different V-twin story: the layout, not the sound. Transverse 90-degree twin and shaft drive are on Piaggio's own press page."
+}

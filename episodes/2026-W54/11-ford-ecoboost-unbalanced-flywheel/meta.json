@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Ford's 1.0 EcoBoost flywheel is unbalanced, on purpose 👀 #shorts",
+    "id": "Roda gila Ford EcoBoost sengaja dibuat nggak seimbang 👀 #shorts"
+  },
+  "description": {
+    "en": "Ford's 1.0-litre EcoBoost three-cylinder has no balance shaft. Instead its flywheel and front pulley carry deliberate offset weights that counter the engine's rocking, because a balance shaft would cost efficiency.",
+    "id": "Mesin tiga silinder Ford 1.0 EcoBoost nggak pakai balance shaft. Sebagai gantinya roda gila dan puli depannya dikasih beban miring yang sengaja dibuat untuk melawan goyangan mesin, karena balance shaft bikin mesin kurang efisien."
+  },
+  "hashtags": [
+    "ford",
+    "ecoboost",
+    "mesin",
+    "mobil",
+    "threecylinder"
+  ],
+  "sources": [
+    "https://ophelia.sdsu.edu:8443/ford/12-20-2013/news-center/press-releases-detail/pr-ford-10liter-ecoboost-engine-sets-37426.html",
+    "https://wardsauto.com/ford/ford-s-3-cyl-ecoboost-delivers-the-goods",
+    "https://www.mobilityengineeringtech.com/component/content/article/41776-sae-ma-00959"
+  ],
+  "scenes": [
+    {
+      "en": "*Ford's* 1.0 EcoBoost has a flywheel that is *unbalanced*, on purpose.",
+      "id": "Roda gila *Ford* 1.0 EcoBoost itu *nggak seimbang*, dan itu sengaja."
+    },
+    {
+      "en": "It is a *three-cylinder*: one fire every 240 degrees, and the engine wants to *rock* end to end.",
+      "id": "Mesinnya *tiga silinder*: nembak tiap 240 derajat, dan mesinnya pengin *goyang* ujung ke ujung."
+    },
+    {
+      "en": "Most makers calm that with a *balance shaft*, an extra spinning weight inside the engine.",
+      "id": "Biasanya pabrikan meredamnya pakai *balance shaft*, beban ekstra yang ikut muter di dalam mesin."
+    },
+    {
+      "en": "Ford left it out. A balance shaft costs power and *fuel*.",
+      "id": "Ford nggak pakai. Balance shaft makan tenaga dan *bensin*."
+    },
+    {
+      "en": "Instead, the *flywheel* and the front pulley carry offset weights that push back against the rocking.",
+      "id": "Gantinya, *roda gila* dan puli depan dikasih beban miring yang melawan goyangan itu."
+    },
+    {
+      "en": "One litre, three cylinders, and it won *Engine of the Year* three years in a row.",
+      "id": "Satu liter, tiga silinder, dan menang *Engine of the Year* tiga tahun berturut-turut."
+    },
+    {
+      "en": "Would you trust a *three-cylinder* in your next car?",
+      "id": "Berani pakai mesin *tiga silinder* di mobil kamu berikutnya?"
+    }
+  ]
+}
