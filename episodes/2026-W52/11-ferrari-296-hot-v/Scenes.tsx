@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {Car, type CamKey, EngineBank, HudLine, Readout, Stage, Turbo, pullBack, useScene} from '../../../src/stage';
+import {type CamKey, EngineBank, GlbModel, HudLine, Readout, Stage, Turbo, pullBack, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -10,8 +10,10 @@ import type {SceneProps} from '../../../src/types';
 type V3 = [number, number, number];
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 3.4);
-const WHOLE: V3 = [14.4, 6.2, 19.2];
+const WHOLE: V3 = [17.5, 7.2, 23];
 const ENGINE_AT: V3 = [0, 3.2, 1.3];
+const CAR_ENGINE: V3 = [0, 0.4, 0]; // where the V6 sits inside the car (tune with a still)
+const CAR_AT: V3 = [0, 1.8, 0]; // a point on the car for the wide-shot labels
 const V6 = {n: 6, vee: 120, scale: 0.55, spacing: 2.8} as const;
 const TURBOS: V3[] = [[0, 2.6, 1.3], [0, 2.6, -1.3]];
 
@@ -32,19 +34,22 @@ const pipes = (g: number) => [
 	<HudLine key="b" path={[[1.4, 2.2, -1.3], [0.8, 2.5, -1.3], [0.3, 2.6, -1.3]]} grow={g} arrow r={0.05} />,
 ];
 
-/** No model of the 296 GTB yet (CLAUDE.md: never put its name on a generic vehicle), so the wide shots show its V6 with the turbos in the V. */
+/** The Ferrari 296 (generated model public/models/ferrari-296.glb) as glass, with its V6 and the two turbos inside,
+ * laid along the car (engine bank turned to run front to back). */
 const F296 = ({sec}: {sec: number}) => (
-	<>
-		<EngineBank {...V6} crank={sec * 900} sec={sec} />
-		<Pair spin={1} t={sec} />
-	</>
+	<GlbModel url="models/ferrari-296.glb" height={3.6} opacity={0.38}>
+		<group position={CAR_ENGINE} rotation={[0, Math.PI / 2, 0]} scale={0.55}>
+			<EngineBank {...V6} crank={sec * 900} sec={sec} />
+			<Pair spin={1} t={sec} />
+		</group>
+	</GlbModel>
 );
 
 const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();
 	const cam = pb([
 		{t: 0, pos: WHOLE, look: [0, 3, 0]},
-		{t: 0.45, pos: [13.1, 5.6, 17.6], look: [0, 3, 0]},
+		{t: 0.45, pos: [16, 6.6, 21.4], look: [0, 3, 0]},
 		{t: 0.48, pos: [0.5, 7.5, 6], look: [0, 2.2, 0], cut: true},
 		{t: 1, pos: [0.4, 7.1, 5.4], look: [0, 2.2, 0]},
 	]);
@@ -58,7 +63,7 @@ const Hook = ({lang}: SceneProps) => {
 					</>
 				)}
 			</Stage>
-			<Callout cam={cam} at={ENGINE_AT} label="Ferrari 296 GTB" from={0.04} to={0.45} />
+			<Callout cam={cam} at={CAR_AT} label="Ferrari 296 GTB" from={0.04} to={0.45} />
 			<Callout cam={cam} at={[0, 3.2, 1.3]} label={lang === 'id' ? 'Turbo di dalam V' : 'Turbos inside the V'} from={0.55} to={0.98} />
 		</>
 	);
@@ -155,7 +160,7 @@ const Compact = ({lang}: SceneProps) => {
 		{t: 0, pos: [6, 3.4, 6], look: [0, 2, 0]},
 		{t: 0.5, pos: [5.4, 3.3, 5.4], look: [0, 2, 0]},
 		{t: 0.53, pos: WHOLE, look: [0, 3, 0], cut: true},
-		{t: 1, pos: [15.7, 6.8, 20.8], look: [0, 3, 0]},
+		{t: 1, pos: [19, 7.8, 25], look: [0, 3, 0]},
 	]);
 	return (
 		<>
@@ -168,7 +173,7 @@ const Compact = ({lang}: SceneProps) => {
 				) : <F296 sec={sec * 1.4} />}
 			</Stage>
 			<Callout cam={cam} at={[0, 2.6, 0]} label={lang === 'id' ? 'Ringkas dan rendah' : 'Compact and low'} from={0.08} to={0.5} />
-			<Callout cam={cam} at={ENGINE_AT} label="120° V6" from={0.58} to={0.98} />
+			<Callout cam={cam} at={CAR_AT} label="120° V6" from={0.58} to={0.98} />
 		</>
 	);
 };
@@ -177,7 +182,7 @@ const Finale = () => {
 	const {sec} = useScene();
 	return (
 		<>
-			<Stage cam={pb([{t: 0, pos: [-14.4, 6.2, 19.2], look: [0, 3, 0]}, {t: 1, pos: [-16.8, 7, 22.4], look: [0, 3, 0]}])}>
+			<Stage cam={pb([{t: 0, pos: [-17.5, 7.2, 23], look: [0, 3, 0]}, {t: 1, pos: [-19.5, 8, 26], look: [0, 3, 0]}])}>
 				<F296 sec={sec} />
 			</Stage>
 			<PaperTag at={0.5} lines={{en: ['CUTAWAY', 'ENGINE LAB', 'No. 047'], id: ['BONGKAR PASANG', 'LAB MESIN', 'No. 047']}} />

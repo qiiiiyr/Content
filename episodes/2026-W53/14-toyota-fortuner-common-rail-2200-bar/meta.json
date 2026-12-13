@@ -1,0 +1,53 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Toyota Fortuner’s diesel sprays fuel at up to 2,200 bar 🤯 #shorts",
+    "id": "Diesel Toyota Fortuner semprot solar sampai 2.200 bar 🤯 #shorts"
+  },
+  "description": {
+    "en": "The 2.8-litre GD diesel in the Toyota Fortuner and Hilux uses a common rail whose pressure runs from about 350 to 2,200 bar (35 to 220 MPa). Higher pressure atomises diesel into a finer mist that burns more completely.",
+    "id": "Diesel GD 2,8 liter di Toyota Fortuner dan Hilux memakai common rail yang tekanannya berkisar sekitar 350 sampai 2.200 bar (35 sampai 220 MPa). Tekanan tinggi memecah solar jadi kabut halus yang terbakar lebih sempurna."
+  },
+  "hashtags": [
+    "toyota",
+    "fortuner",
+    "dieselcommonrail",
+    "hilux",
+    "mesin"
+  ],
+  "sources": [
+    "https://toyota-club.net/files/faq/15-10-20_faq_gd-engine_eng.htm",
+    "https://www.slideshare.net/slideshow/dokumen-tips_engine-1kd-2kd_d4d_exploded_view-ppt/278329825"
+  ],
+  "scenes": [
+    {
+      "en": "The Toyota *Fortuner* diesel sprays fuel at up to *2,200 bar*.",
+      "id": "Diesel Toyota *Fortuner* menyemprotkan solar sampai *2.200 bar*."
+    },
+    {
+      "en": "That is about *two thousand times* the pressure in a car tyre.",
+      "id": "Itu sekitar *dua ribu kali* tekanan di ban mobil."
+    },
+    {
+      "en": "A *pump* keeps the fuel at pressure in a shared pipe, the *common rail*.",
+      "id": "Sebuah *pompa* menjaga solar tetap bertekanan dalam pipa bersama, yaitu *common rail*."
+    },
+    {
+      "en": "At the right moment, each *injector* opens for a tiny instant, in *slow motion* here.",
+      "id": "Pada saat yang tepat, tiap *injektor* membuka sekejap, di sini dalam *gerak lambat*."
+    },
+    {
+      "en": "The pressure turns the diesel into a *fine mist*, so it burns *completely*.",
+      "id": "Tekanan mengubah solar jadi *kabut halus*, sehingga terbakar *sempurna*."
+    },
+    {
+      "en": "A fine mist burns cleaner, so there is *less smoke* and more *power per drop*.",
+      "id": "Kabut halus terbakar lebih bersih, jadi *asap lebih sedikit* dan *tenaga per tetes* lebih besar."
+    },
+    {
+      "en": "Send this to a friend who drives a *Fortuner* or a *Hilux*.",
+      "id": "Kirim ini ke temanmu yang bawa *Fortuner* atau *Hilux*."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Honda’s eSP scooter engines use tiny rollers on the valves 🤯 #shorts",
+    "id": "Mesin eSP Honda Beat pakai roller di bawah katup 🤯 #shorts"
+  },
+  "description": {
+    "en": "Honda lists roller rocker arms as one of the friction-reducing parts behind its eSP scooter engines, alongside the offset cylinder. A roller rolls over the cam instead of sliding, so there is less friction and wear.",
+    "id": "Honda mencantumkan rocker arm roller sebagai salah satu komponen pengurang gesekan di balik mesin skuter eSP, bersama silinder offset. Roller menggelinding di atas noken as, bukan menggeser, sehingga gesekan dan aus berkurang."
+  },
+  "hashtags": [
+    "honda",
+    "esp",
+    "beat",
+    "rockerarm",
+    "irit"
+  ],
+  "sources": [
+    "https://global.honda/en/tech/Engine_technology_eSP_plus/",
+    "https://www.honda2wheelersindia.com/about/technology/offset-cylinder-and-roller-rocker-arm",
+    "https://www.zigwheels.co.id/motovaganza/teknologinya-ada-di-honda-beat-dan-pcx-160-ini-beda-esp-dengan-esp/"
+  ],
+  "scenes": [
+    {
+      "en": "Honda’s *eSP* engines put tiny *rollers* between the cam and the valve.",
+      "id": "Mesin *eSP* Honda menaruh *roller* kecil di antara noken as dan katup."
+    },
+    {
+      "en": "The cam pushes a *rocker arm*, which presses the valve open, thousands of times a minute.",
+      "id": "Noken as menekan *rocker arm*, yang membuka katup, ribuan kali per menit."
+    },
+    {
+      "en": "On a basic arm, the cam *slides* against metal. That means *friction*, heat and wear.",
+      "id": "Pada rocker biasa, noken as *menggesek* logam. Itu berarti *gesekan*, panas dan aus."
+    },
+    {
+      "en": "Honda adds a *small roller*, so the contact *rolls* instead of scraping.",
+      "id": "Honda menambahkan *roller kecil*, jadi kontaknya *menggelinding*, bukan menggesek."
+    },
+    {
+      "en": "Less friction means less wasted power, which helps a small engine be *economical*.",
+      "id": "Gesekan lebih kecil berarti tenaga terbuang lebih sedikit, membantu mesin kecil jadi *irit*."
+    },
+    {
+      "en": "It works with the *offset cylinder*, another Honda trick to cut friction.",
+      "id": "Ia bekerja bersama *silinder offset*, trik Honda lainnya untuk mengurangi gesekan."
+    },
+    {
+      "en": "Send this to someone who rides a *Beat* and never looks at the engine.",
+      "id": "Kirim ini ke orang yang naik *Beat* dan nggak pernah lihat mesinnya."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "strategist": "Test episode for vehicle-history: Vespa is in Indonesian streets, the aircraft-factory origin is the surprise, and the monocoque claim is hedged (\"carries the load\").",
+  "creativeDirector": "Frame 1 names 'Vespa · 1946' on screen while the mechanism is already moving; the one slow-motion moment is scene 4; last frame is the mechanism with the paper tag.",
+  "artDirector": "Act 1: body glows. Act 2: body glows. Act 3: body glows. Later scenes keep one focus at a time.",
+  "copywriter": "Hook: 'The Vespa body is not a cover. It is the frame.' Title: 'Vespa’s steel body does the frame’s job 😳'. Close (send): 'A scooter born from aircraft. Send this to someone who loves Vespas.'",
+  "storyboard": [
+    "Shot A orbits the mechanism, cut to a closer shot; label Vespa · 1946",
+    "Shot A orbits the mechanism, cut to a closer shot; label Body as frame",
+    "Shot A orbits the mechanism, cut to a closer shot; label No cradle",
+    "Shot A orbits the mechanism, cut to a closer shot; label Engine on the wheel",
+    "Shot A orbits the mechanism, cut to a closer shot; label Flat floor",
+    "Shot A orbits the mechanism, cut to a closer shot; label Post-war Italy",
+    "Shot A orbits the mechanism, cut to a closer shot; label Vespa"
+  ],
+  "producer": "Uses shell from src/rigs.tsx (built on stage.tsx parts) and the new orbit camera helper. No vehicle model: no generated model exists for this product, so the product is named in the callout on the mechanism only. Cost: one rig per scene, no extra lights.",
+  "intern": "Test episode for vehicle-history. Chosen for Vespa; every claim is from the listed sources, hedged where they differ."
+}

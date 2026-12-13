@@ -1,5 +1,5 @@
 import {interpolate} from 'remotion';
-import {Car, type CamKey, HudLine, Stage, mat, pullBack, useFocus, useScene} from '../../../src/stage';
+import {Car, type CamKey, GlbModel, HudLine, Stage, mat, pullBack, useFocus, useScene} from '../../../src/stage';
 import {Callout, TimeTag, ramp} from '../../../src/Looks';
 import {PaperTag} from '../../../src/Tag';
 import type {SceneProps} from '../../../src/types';
@@ -11,7 +11,9 @@ type V3 = [number, number, number];
 const clamp = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const pb = (keys: CamKey[]) => pullBack(keys, 2.3);
 const EYES: V3[] = [[1.7, 3.9, 0.45], [1.7, 3.9, -0.45]];
-const WHOLE: V3 = [-14, 7, 8];
+const WHOLE: V3 = [-2, 8, 31];
+const CAR_H = 4.6; // height of our car, the generated Subaru Outback model
+const CAR_TURN = Math.PI / 2; // the model is generated lengthways along z: turn it so its front points to +x
 
 /** The two cameras on the windscreen. Part: cameras. */
 const Eyes = ({focus}: {focus?: string[]}) => {
@@ -33,13 +35,19 @@ const Eyes = ({focus}: {focus?: string[]}) => {
 };
 
 /** Our car and the car ahead `gap` units in front, with sight lines from both cameras when `rays` > 0. */
-const Road = ({gap, rays = 0, focus, sec}: {gap: number; rays?: number; focus?: string[]; sec: number}) => {
+/** `model` swaps our car for the generated Subaru Outback: only in wide shots, where the whole car shows; the close
+ * shots at the windscreen keep the plain car so the two cameras sit exactly where they are drawn. */
+const Road = ({gap, rays = 0, focus, sec, model = false}: {gap: number; rays?: number; focus?: string[]; sec: number; model?: boolean}) => {
 	const target: V3 = [gap - 4.6, 2.4, 0];
 	return (
 		<>
-			<Car wheel={sec * 3} color="#2c4a7a">
-				<></>
-			</Car>
+			{model ? (
+				<GlbModel url="models/subaru-outback.glb" height={CAR_H} opacity={0.55} rotation={[0, CAR_TURN, 0]} />
+			) : (
+				<Car wheel={sec * 3} color="#2c4a7a">
+					<></>
+				</Car>
+			)}
 			<Eyes focus={focus} />
 			<Car position={[gap, 0, 0]} wheel={sec * 3} color="#8a2d24">
 				<></>
@@ -70,17 +78,17 @@ const Pictures = ({shift, lang}: {shift: number; lang: 'en' | 'id'}) => {
 const Hook = ({lang}: SceneProps) => {
 	const {p, sec} = useScene();
 	const cam = pb([
-		{t: 0, pos: [-14, 7, 8], look: [7, 2, 0]},
-		{t: 0.45, pos: [-13, 6.6, 7.4], look: [7, 2, 0]},
+		{t: 0, pos: [-2, 7.4, 31], look: [0.2, 2, 0]},
+		{t: 0.45, pos: [-1, 7.2, 29.5], look: [0.2, 2, 0]},
 		{t: 0.48, pos: [0.2, 4.6, 2.4], look: [1.7, 3.9, 0], cut: true},
 		{t: 1, pos: [0.4, 4.5, 2.1], look: [1.7, 3.9, 0]},
 	]);
 	return (
 		<>
 			<Stage cam={cam}>
-				<Road gap={14} sec={sec} rays={p > 0.48 ? 1 : 0} focus={p > 0.48 ? ['cameras'] : undefined} />
+				<Road gap={14} sec={sec} rays={p > 0.48 ? 1 : 0} focus={p > 0.48 ? ['cameras'] : undefined} model={p < 0.48} />
 			</Stage>
-			<Callout cam={cam} at={[1.7, 3.9, 0]} label="Subaru EyeSight" from={0.04} to={0.45} side="right" />
+			<Callout cam={cam} at={[1.7, 3.9, 0]} label="Subaru Outback" from={0.04} to={0.45} side="left" />
 			<Callout cam={cam} at={[1.85, 3.9, 0.45]} label={lang === 'id' ? 'Dua mata' : 'Two eyes'} from={0.55} to={0.98} />
 		</>
 	);
@@ -170,13 +178,13 @@ const Brake = ({lang}: SceneProps) => {
 	const cam = pb([
 		{t: 0, pos: [-4, 5.4, 9], look: [3, 2.4, 0]},
 		{t: 0.5, pos: [-3.6, 5.2, 8.4], look: [3, 2.4, 0]},
-		{t: 0.53, pos: WHOLE, look: [6, 2, 0], cut: true},
-		{t: 1, pos: [-15, 7.4, 9], look: [6, 2, 0]},
+		{t: 0.53, pos: WHOLE, look: [0.2, 2, 0], cut: true},
+		{t: 1, pos: [0, 8.2, 33], look: [0.2, 2, 0]},
 	]);
 	return (
 		<>
 			<Stage cam={cam}>
-				<Road gap={gap} sec={sec * (1 - p * 0.8)} rays={1} />
+				<Road gap={gap} sec={sec * (1 - p * 0.8)} rays={1} model={p >= 0.53} />
 				{[-4.78].map((x) => (
 					<pointLight key={x} position={[x - 0.4, 2.3, 0]} color="#ff3b30" intensity={p > 0.4 ? 30 : 0} distance={4} />
 				))}
@@ -191,8 +199,8 @@ const Finale = () => {
 	const {sec} = useScene();
 	return (
 		<>
-			<Stage cam={pb([{t: 0, pos: [-14, 7, -8], look: [7, 2, 0]}, {t: 1, pos: [-15.5, 7.6, -9], look: [7, 2, 0]}])}>
-				<Road gap={14} sec={sec} rays={1} />
+			<Stage cam={pb([{t: 0, pos: [-2, 8, -31], look: [0.2, 2, 0]}, {t: 1, pos: [0, 8.6, -33], look: [0.2, 2, 0]}])}>
+				<Road gap={14} sec={sec} rays={1} model />
 			</Stage>
 			<PaperTag at={0.5} lines={{en: ['CUTAWAY', 'SAFETY LAB', 'No. 046'], id: ['BONGKAR PASANG', 'LAB KESELAMATAN', 'No. 046']}} />
 		</>

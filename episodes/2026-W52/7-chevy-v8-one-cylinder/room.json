@@ -1,17 +1,17 @@
 {
   "strategist": "A V8 is a symbol of excess; a V8 running on one cylinder is a contradiction people argue about. Truck and muscle-car fans will comment, which is the signal we lack.",
-  "creativeDirector": "Frame 1: the V8, label 'Chevrolet Silverado V8'; cut to the V8 with only one cylinder burning. Slow motion as the firing pattern hops between cylinders. Last frame: car with tag No. 043. No generated model of this product yet, so per CLAUDE.md no generic vehicle carries its name: the product is named on the V8.",
+  "creativeDirector": "Frame 1: the generated Chevrolet Silverado-style truck as glass with its V8 under the bonnet, label 'Chevy Silverado'; cut to the V8 with one cylinder burning. Slow motion as the firing pattern hops between cylinders. Last frame: the truck with tag No. 043.",
   "artDirector": "Working cylinders glow orange with fire; switched-off ones go dark grey. Valves glow when we name them shut, the piston when we name no fuel.",
   "copywriter": "Hook: 'The V8 in a Chevy Silverado can run on just one cylinder.' Title: 'Chevy's Silverado V8 sometimes runs on just one cylinder 🤯'. Close (question): 'Would you want a V8 that sometimes runs as a one-cylinder? Yes or no?'",
   "storyboard": [
-    "The V8, label Chevrolet Silverado V8; cut to the V8 with one cylinder lit, label Just 1 cylinder",
+    "Glass truck with its V8, label Chevy Silverado; cut to the V8 with one cylinder lit, label Just 1 cylinder",
     "Car cruising with a road arrow, label Flat road; cut to all 8 burning, label Wasteful: all 8",
     "Half the cylinders dark, label Old: 8 or 4; cut to a changing pattern, label Now: any cylinder",
     "A dark cylinder close, valves in focus, label Valves stay shut; piston in focus, label No fuel",
     "Slow motion: the single lit cylinder hops around the engine, readout 1 to 17 patterns",
-    "Cylinders light up one by one, label More load: cylinders back; cut wide to the V8",
-    "The V8 from the other side, paper tag No. 043"
+    "Cylinders light up one by one, label More load: cylinders back; cut to the glass truck, label V8",
+    "Glass truck with one cylinder lit, paper tag No. 043"
   ],
-  "producer": "Uses the new EngineBank (8 cylinders in a 90-degree V, per-cylinder shut-off): about 8 Engine models, still under the render budget at scale. Car body reused; it stands in for the truck. The generic Car/Motorcycle no longer carries the product name (CLAUDE.md).",
+  "producer": "Uses the new EngineBank (8 cylinders in a 90-degree V, per-cylinder shut-off): about 8 Engine models, still under the render budget at scale. Car body reused; it stands in for the truck. Uses the generated Silverado model (public/models/chevrolet-silverado.glb) as glass, opacity 0.38, the V8 bank turned to run front to back.",
   "intern": "Kept to GM's own wording: any cylinder, 17 patterns, rotating patterns, cylinders return under load. We used a generic body since the kit has no pickup."
 }

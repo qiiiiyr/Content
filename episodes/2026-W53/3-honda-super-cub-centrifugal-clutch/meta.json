@@ -1,0 +1,54 @@
+{
+  "theme": "vehicle-history",
+  "test": true,
+  "title": {
+    "en": "Honda’s Super Cub has no clutch lever, on purpose 😳 #shorts",
+    "id": "Honda Super Cub sengaja nggak punya tuas kopling 😳 #shorts"
+  },
+  "description": {
+    "en": "The 1958 Honda Super Cub C100 used an automatic centrifugal clutch, so riders change gear with their foot only. Spinning weights press the clutch plates together as engine speed rises.",
+    "id": "Honda Super Cub C100 tahun 1958 memakai kopling sentrifugal otomatis, jadi pengendara cukup memindah gigi dengan kaki. Bobot yang berputar menekan pelat kopling saat putaran mesin naik."
+  },
+  "hashtags": [
+    "honda",
+    "supercub",
+    "kopling",
+    "motorhistory",
+    "bebek"
+  ],
+  "sources": [
+    "https://global.honda/en/Cub/history/stories/vol1/p1.html",
+    "https://japan.webike.net/moto_news/webike-original/how-to/20210312-what-is-centrifugal-in-the-centrifugal-clutch-represented-by-super-cubmaintenance-of-mechanisms-that-allow-you-to-wait-at-traffic-lights-in-low-gear/",
+    "https://en.wikipedia.org/wiki/Centrifugal_clutch"
+  ],
+  "scenes": [
+    {
+      "en": "The Honda *Super Cub* has no clutch lever. That was the whole idea.",
+      "id": "Honda *Super Cub* nggak punya tuas kopling. Memang itu idenya."
+    },
+    {
+      "en": "Honda wanted a bike anyone could ride, so the *C100* got an *automatic clutch*.",
+      "id": "Honda ingin motor yang bisa dikendarai siapa saja, jadi *C100* diberi *kopling otomatis*."
+    },
+    {
+      "en": "Inside, *weights* spin with the engine. At idle they sit loose and nothing connects.",
+      "id": "Di dalam, *bobot* ikut berputar bersama mesin. Saat langsam mereka longgar dan tidak ada yang tersambung."
+    },
+    {
+      "en": "Rev up, and *centrifugal force* flings them outward and presses the plates together.",
+      "id": "Naikkan putaran, dan *gaya sentrifugal* melempar mereka ke luar, menekan pelat kopling."
+    },
+    {
+      "en": "Now the engine drives the wheel. Slow down, the weights drop back, and it *lets go*.",
+      "id": "Sekarang mesin menggerakkan roda. Melambat, bobot turun lagi, dan kopling *lepas*."
+    },
+    {
+      "en": "So the rider only uses a *foot* to change gear. No hand, no stalling.",
+      "id": "Jadi pengendara cukup pakai *kaki* untuk pindah gigi. Tanpa tangan, tanpa mati mesin."
+    },
+    {
+      "en": "A clutch with no lever. *Genius* or *cheating*?",
+      "id": "Kopling tanpa tuas. *Jenius* atau *curang*?"
+    }
+  ]
+}

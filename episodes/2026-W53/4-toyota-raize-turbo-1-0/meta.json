@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Toyota Raize’s 1.0 turbo out-powers its own 1.2 🤯 #shorts",
+    "id": "Toyota Raize 1.0 turbo lebih bertenaga dari 1.2-nya 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Toyota Raize 1.0 turbo makes 98 PS and 140 Nm from three cylinders, more than the naturally aspirated 1.2 at 88 PS. A turbo pushes in extra air so a small engine burns more fuel per cycle.",
+    "id": "Toyota Raize 1.0 turbo menghasilkan 98 PS dan 140 Nm dari tiga silinder, lebih besar dari Raize 1.2 non-turbo yang 88 PS. Turbo mendorong udara ekstra sehingga mesin kecil membakar lebih banyak bahan bakar per siklus."
+  },
+  "hashtags": [
+    "toyota",
+    "raize",
+    "turbo",
+    "mobilindonesia",
+    "mesin"
+  ],
+  "sources": [
+    "https://www.toyota.astra.co.id/product/all-new-raize-1.0-turbo-gtype",
+    "https://paultan.org/2021/04/30/toyota-raize-launched-in-indonesia-1-2l-na-and-1-0l-turbo-3-variants-including-gr-sport-priced-fr-rm62-5k",
+    "https://www.oto.com/en/mobil-baru/toyota/raize/spesifikasi"
+  ],
+  "scenes": [
+    {
+      "en": "The Toyota *Raize* 1.0 makes *more power* than the Raize 1.2.",
+      "id": "Toyota *Raize* 1.0 lebih *bertenaga* daripada Raize 1.2."
+    },
+    {
+      "en": "The small one makes *98 PS*. The bigger 1.2 makes *88 PS*. The difference is a *turbo*.",
+      "id": "Yang kecil menghasilkan *98 PS*. Yang 1.2 hanya *88 PS*. Bedanya ada di *turbo*."
+    },
+    {
+      "en": "Exhaust gas spins a small *turbine*, and a wheel on the same shaft *squeezes air* in.",
+      "id": "Gas buang memutar *turbin* kecil, dan kipas di poros yang sama *memampatkan udara* masuk."
+    },
+    {
+      "en": "More air means more fuel can burn in every cycle, from just *three cylinders*.",
+      "id": "Lebih banyak udara berarti lebih banyak bensin terbakar tiap siklus, dari cuma *tiga silinder*."
+    },
+    {
+      "en": "You get *140 Nm* starting from just *2,400 rpm*, right where city driving lives.",
+      "id": "Kamu dapat *140 Nm* mulai dari *2.400 rpm*, pas di putaran yang dipakai harian di kota."
+    },
+    {
+      "en": "The catch: a turbo needs *exhaust heat*, so give it a moment to cool after hard drives.",
+      "id": "Catatannya: turbo bekerja dengan *panas buang*, jadi biarkan mesin dingin sejenak setelah dipakai ngebut."
+    },
+    {
+      "en": "Small engine, big push. Send this to a friend who thinks a *1.0* is weak.",
+      "id": "Mesin kecil, dorongan besar. Kirim ini ke temanmu yang bilang mesin *1.0* itu lemah."
+    }
+  ]
+}

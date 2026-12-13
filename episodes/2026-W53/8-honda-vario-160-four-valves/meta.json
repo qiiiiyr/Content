@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Honda’s Vario 160 runs 4 valves, not 2 🤯 #shorts",
+    "id": "Honda Vario 160 pakai 4 katup, bukan 2 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Honda Vario 160 uses the liquid-cooled four-valve eSP+ engine at 156.9 cc. Two intake and two exhaust valves give more total valve area than the older two-valve 149.3 cc engine.",
+    "id": "Honda Vario 160 memakai mesin eSP+ 4 katup berpendingin cairan 156,9 cc. Dua katup hisap dan dua katup buang memberi luas bukaan total lebih besar daripada mesin 2 katup 149,3 cc yang lama."
+  },
+  "hashtags": [
+    "honda",
+    "vario160",
+    "esp",
+    "motormatic",
+    "mesin"
+  ],
+  "sources": [
+    "https://global.honda/en/tech/Engine_technology_eSP_plus/",
+    "https://hondanews.com/en-US/releases/release-28a0418eb9f96c2502c6b9941713ef46-2024-honda-adv160-features-benefits",
+    "https://www.oto.com/en/motor-baru/honda/vario-160/spesifikasi"
+  ],
+  "scenes": [
+    {
+      "en": "The Honda *Vario 160* has *four valves* on one cylinder.",
+      "id": "Honda *Vario 160* punya *empat katup* di satu silinder."
+    },
+    {
+      "en": "The older engine used just *two valves*: one in, one out.",
+      "id": "Mesin lama cuma pakai *dua katup*: satu masuk, satu buang."
+    },
+    {
+      "en": "The *eSP+* head splits that into *two intake* and *two exhaust* valves.",
+      "id": "Kepala silinder *eSP+* membaginya jadi *dua katup hisap* dan *dua katup buang*."
+    },
+    {
+      "en": "Two small valves open a *bigger total gap* than one big one, so air moves in and out *easier*.",
+      "id": "Dua katup kecil membuka celah *total lebih besar* daripada satu katup besar, jadi udara keluar masuk *lebih lancar*."
+    },
+    {
+      "en": "Honda also made the engine *liquid-cooled*, to keep the hotter, faster engine stable.",
+      "id": "Honda juga membuat mesinnya *berpendingin cairan*, supaya mesin yang lebih panas dan cepat tetap stabil."
+    },
+    {
+      "en": "Size grew from *149.3* to *156.9 cc*, and the head, not just size, does the work.",
+      "id": "Kapasitas naik dari *149,3* ke *156,9 cc*, dan kepala silinder, bukan cuma ukuran, yang bekerja."
+    },
+    {
+      "en": "Two valves or four? Send this to a friend who owns a *Vario*.",
+      "id": "Dua katup atau empat? Kirim ini ke temanmu pemilik *Vario*."
+    }
+  ]
+}

@@ -1551,3 +1551,10 @@ export const Motorcycle = ({position = [0, 0, 0], rotation = [0, 0, 0], wheel = 
 		</group>
 	);
 };
+
+/** Look upgrade (W53): a camera orbit as keys. `a0`..`a1` are angles in radians around `look` (0 = from +z, pi/2 = from
+ * +x), `h` the height, `r` the distance; add `cut: true` to start a new shot. Zero render cost. */
+export const orbit = (look: V3, r: number, h: number, a0: number, a1: number, t0 = 0, t1 = 1, cut = false): CamKey[] => {
+	const at = (a: number): V3 => [look[0] + r * Math.sin(a), h, look[2] + r * Math.cos(a)];
+	return [{t: t0, pos: at(a0), look, cut}, {t: t1, pos: at(a1), look}];
+};

@@ -1,0 +1,54 @@
+{
+  "theme": "engines-inside",
+  "test": false,
+  "title": {
+    "en": "Lexus built a digital rev counter because needles were too slow 🤯 #shorts",
+    "id": "Lexus LFA pakai tachometer digital karena jarum terlalu lambat 🤯 #shorts"
+  },
+  "description": {
+    "en": "The Lexus LFA’s V10 revs so quickly that a conventional needle could not follow, so Lexus built a TFT rev counter. Top Gear reports idle to redline in about 0.6 seconds.",
+    "id": "V10 Lexus LFA berputar begitu cepat sehingga jarum konvensional tidak bisa mengikuti, jadi Lexus membuat tachometer TFT. Top Gear melaporkan dari langsam ke redline sekitar 0,6 detik."
+  },
+  "hashtags": [
+    "lexus",
+    "lfa",
+    "v10",
+    "supercar",
+    "tachometer"
+  ],
+  "sources": [
+    "https://www.topgear.com/car-news/big-reads/archives-when-clarkson-drove-howling-v10-powered-lexus-lfa",
+    "https://mag.lexus.co.uk/a-closer-look-inside-the-lfas-v10",
+    "https://www.evo.co.uk/lexus/lfa/202607/lexus-lfa-rev-counter-art-of-speed"
+  ],
+  "scenes": [
+    {
+      "en": "The *Lexus LFA* has a digital rev counter because a *needle* was too slow.",
+      "id": "*Lexus LFA* pakai tachometer digital karena *jarum* terlalu lambat."
+    },
+    {
+      "en": "Its V10 climbs from idle to the red line in about *0.6 seconds*.",
+      "id": "Mesin V10-nya naik dari langsam ke garis merah dalam sekitar *0,6 detik*."
+    },
+    {
+      "en": "Light pistons and a light crank barely resist, so the engine *snaps* up through the revs.",
+      "id": "Piston dan poros engkol yang ringan hampir tanpa hambatan, jadi mesin *melesat* naik putarannya."
+    },
+    {
+      "en": "Here it is in *slow motion*: a real needle has weight and would *lag* behind.",
+      "id": "Ini dalam *gerak lambat*: jarum asli punya bobot dan akan *tertinggal*."
+    },
+    {
+      "en": "So Lexus drew the needle on a *TFT screen*, which can follow at once.",
+      "id": "Jadi Lexus menggambar jarumnya di layar *TFT*, yang bisa mengikuti seketika."
+    },
+    {
+      "en": "It even shows a *fading trail* at high revs, to keep the old analogue look.",
+      "id": "Layar itu bahkan menampilkan *jejak pudar* di putaran tinggi, untuk menjaga kesan analog."
+    },
+    {
+      "en": "A gauge that was too slow. *Digital* or *analogue*, which do you prefer?",
+      "id": "Alat ukur yang terlalu lambat. Kamu pilih *digital* atau *analog*?"
+    }
+  ]
+}
