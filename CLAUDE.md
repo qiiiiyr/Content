@@ -9,9 +9,10 @@ and writes next week's batch as one pull request. A human approves by merging.
 If the task that started you says "7 episodes" or "at most 8 searches", that text is out of date: this file wins.
 Write 14 episodes and use up to 20 searches (see step 7 and "Keep the run cheap").
 
-Let `W` = this ISO week (e.g. `2026-W47`) and `N` = the week after the newest folder in `episodes/` (normally next ISO
-week; later if an earlier run already wrote that week, so a manual run never collides with the Saturday one). The batch you
-write is for `N`. Posting goes oldest first, so batches simply queue up behind each other.
+Let `W` = this ISO week (e.g. `2026-W47`) and `N` = the week after the newest folder in `episodes/` on main **or on
+any unmerged `review/*` branch** (`git fetch origin`, then for each branch in `git branch -r --list 'origin/review/*' --no-merged origin/main`
+list `git ls-tree -d --name-only <branch> episodes/`). Normally that is next ISO week; later if an earlier run already wrote that week, so
+two open batches never share a week. The batch you write is for `N`. Posting goes oldest first, so batches simply queue up behind each other.
 
 1. **Read the numbers.** Open the newest `data/stats/*.json` (written Friday night by `collect.yml`). It holds
    `decision` (keep/switch, computed in code: do not redo or override the arithmetic), `followups`, `competitorHits`,
