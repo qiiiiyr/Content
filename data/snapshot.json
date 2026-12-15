@@ -1,37 +1,37 @@
 {
- "at": "2026-12-14T19:56:04.764Z",
+ "at": "2026-12-15T23:42:40.489Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
-   "followers": 26,
-   "views": 49832,
-   "posts": 47
+   "followers": 27,
+   "views": 51871,
+   "posts": 50
   },
   {
    "lang": "en",
    "platform": "instagram",
    "name": "@cutawayen",
    "followers": 8,
-   "views": 28871,
-   "posts": 53
+   "views": 30492,
+   "posts": 56
   },
   {
    "lang": "id",
    "platform": "youtube",
    "name": "CutawayID",
    "followers": 24,
-   "views": 61434,
-   "posts": 47
+   "views": 64201,
+   "posts": 49
   },
   {
    "lang": "id",
    "platform": "instagram",
    "name": "@cutawayid",
    "followers": 8,
-   "views": 30921,
-   "posts": 52
+   "views": 32276,
+   "posts": 54
   }
  ],
  "posts": [
@@ -284,7 +284,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/ahlSSvDza8Q",
    "postedAt": "2026-12-02T18:12:03.609Z",
-   "views": 1084,
+   "views": 1088,
    "likes": 17,
    "comments": 0
   },
@@ -295,7 +295,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/K0lyjj1mhJU",
    "postedAt": "2026-12-02T23:11:39.648Z",
-   "views": 1413,
+   "views": 1414,
    "likes": 38,
    "comments": 1
   },
@@ -306,7 +306,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/t7zHoV37fjI",
    "postedAt": "2026-12-03T18:11:49.584Z",
-   "views": 1299,
+   "views": 1300,
    "likes": 37,
    "comments": 0
   },
@@ -317,7 +317,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/VnwanSAhRzY",
    "postedAt": "2026-12-03T23:12:23.159Z",
-   "views": 1283,
+   "views": 1285,
    "likes": 43,
    "comments": 1
   },
@@ -339,7 +339,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/72E6Vcc3b6U",
    "postedAt": "2026-12-04T23:11:40.904Z",
-   "views": 1049,
+   "views": 1052,
    "likes": 26,
    "comments": 1
   },
@@ -350,7 +350,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/W4VbMTxHz6Y",
    "postedAt": "2026-12-05T17:29:40.880Z",
-   "views": 1151,
+   "views": 1152,
    "likes": 6,
    "comments": 1
   },
@@ -383,7 +383,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/zLLwZGleCew",
    "postedAt": "2026-12-06T23:11:44.694Z",
-   "views": 1073,
+   "views": 1076,
    "likes": 14,
    "comments": 0
   },
@@ -438,7 +438,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/ficCRHMoqqc",
    "postedAt": "2026-12-09T18:11:45.401Z",
-   "views": 1259,
+   "views": 1261,
    "likes": 29,
    "comments": 0
   },
@@ -449,7 +449,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/6JVD0vmb6lQ",
    "postedAt": "2026-12-09T23:11:44.386Z",
-   "views": 1149,
+   "views": 1153,
    "likes": 15,
    "comments": 0
   },
@@ -460,7 +460,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/e726LM9tEhk",
    "postedAt": "2026-12-10T18:12:00.509Z",
-   "views": 908,
+   "views": 910,
    "likes": 39,
    "comments": 0
   },
@@ -482,7 +482,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/tgrHF78josE",
    "postedAt": "2026-12-11T19:11:44.795Z",
-   "views": 1069,
+   "views": 1082,
    "likes": 18,
    "comments": 0
   },
@@ -493,7 +493,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/1QpFiRG6CWw",
    "postedAt": "2026-12-11T23:11:49.272Z",
-   "views": 1035,
+   "views": 1049,
    "likes": 19,
    "comments": 3
   },
@@ -504,7 +504,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/aBv3oy2z5Mg",
    "postedAt": "2026-12-12T18:11:43.330Z",
-   "views": 942,
+   "views": 965,
    "likes": 23,
    "comments": 0
   },
@@ -515,9 +515,9 @@
    "platform": "youtube",
    "url": "https://youtu.be/vRShyTMCABQ",
    "postedAt": "2026-12-12T23:12:04.360Z",
-   "views": 1708,
-   "likes": 34,
-   "comments": 9
+   "views": 1968,
+   "likes": 36,
+   "comments": 10
   },
   {
    "id": "2026-W52/8-yamaha-fazzio-hybrid",
@@ -526,8 +526,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/rOg5BvMZRT8",
    "postedAt": "2026-12-13T18:11:49.475Z",
-   "views": 363,
-   "likes": 6,
+   "views": 539,
+   "likes": 8,
    "comments": 0
   },
   {
@@ -537,7 +537,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Uma9THczXL4",
    "postedAt": "2026-12-13T23:11:47.095Z",
-   "views": 1172,
+   "views": 1202,
    "likes": 17,
    "comments": 1
   },
@@ -548,7 +548,40 @@
    "platform": "youtube",
    "url": "https://youtu.be/AiJ19NZ3rRY",
    "postedAt": "2026-12-14T18:11:45.995Z",
-   "views": 5,
+   "views": 121,
+   "likes": 4,
+   "comments": 0
+  },
+  {
+   "id": "2026-W52/11-ferrari-296-hot-v",
+   "title": "Ferrari's 296 hides its turbos inside the V of the engine 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/4-PWdcIb6Sw",
+   "postedAt": "2026-12-14T23:11:44.485Z",
+   "views": 1017,
+   "likes": 14,
+   "comments": 0
+  },
+  {
+   "id": "2026-W52/12-toyota-zenix-atkinson",
+   "title": "Toyota's Innova Zenix Hybrid wastes compression on purpose 🤯",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/PoJoNEMAZfc",
+   "postedAt": "2026-12-15T19:11:49.850Z",
+   "views": 346,
+   "likes": 9,
+   "comments": 0
+  },
+  {
+   "id": "2026-W52/13-honda-smart-key",
+   "title": "Honda's Vario 160 won't start without a secret code from its key 👀",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/LL3x2AxeN6U",
+   "postedAt": "2026-12-15T23:11:33.854Z",
+   "views": 21,
    "likes": 0,
    "comments": 0
   },
@@ -881,10 +914,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgV-xjFgHUH/",
    "postedAt": "2026-11-29T23:11:49.662Z",
-   "views": 1501,
+   "views": 1502,
    "likes": 24,
    "comments": 0,
-   "reach": 1171,
+   "reach": 1173,
    "saves": 5,
    "shares": 2
   },
@@ -1066,7 +1099,7 @@
    "views": 1542,
    "likes": 38,
    "comments": 1,
-   "reach": 1319,
+   "reach": 1320,
    "saves": 1,
    "shares": 0
   },
@@ -1161,10 +1194,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgvuuO2wG-w/",
    "postedAt": "2026-12-09T23:11:49.677Z",
-   "views": 6599,
+   "views": 6600,
    "likes": 138,
    "comments": 10,
-   "reach": 5173,
+   "reach": 5174,
    "saves": 12,
    "shares": 21
   },
@@ -1287,12 +1320,54 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg8EXXHRrgf/",
    "postedAt": "2026-12-14T18:11:50.038Z",
-   "views": 184,
+   "views": 1377,
+   "likes": 39,
+   "comments": 1,
+   "reach": 1184,
+   "saves": 2,
+   "shares": 13
+  },
+  {
+   "id": "2026-W53/3-honda-super-cub-centrifugal-clutch",
+   "title": "Honda’s Super Cub has no clutch lever, on purpose 😳",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg8mspnhL4g/",
+   "postedAt": "2026-12-14T23:11:49.996Z",
+   "views": 154,
    "likes": 4,
    "comments": 0,
-   "reach": 159,
+   "reach": 125,
    "saves": 0,
-   "shares": 7
+   "shares": 0
+  },
+  {
+   "id": "2026-W53/4-toyota-raize-turbo-1-0",
+   "title": "Toyota Raize’s 1.0 turbo out-powers its own 1.2 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg-wCX5huZo/",
+   "postedAt": "2026-12-15T19:11:54.823Z",
+   "views": 258,
+   "likes": 4,
+   "comments": 0,
+   "reach": 230,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W53/5-suzuki-ertiga-hybrid-isg",
+   "title": "Suzuki Ertiga Hybrid starts and charges with one motor 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg_Ld6bNNZB/",
+   "postedAt": "2026-12-15T23:11:37.493Z",
+   "views": 14,
+   "likes": 0,
+   "comments": 0,
+   "reach": 0,
+   "saves": 0,
+   "shares": 0
   },
   {
    "id": "2026-W47/1-four-stroke",
@@ -1598,7 +1673,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/wsFoMl-wyd4",
    "postedAt": "2026-12-05T05:11:42.609Z",
-   "views": 1127,
+   "views": 1128,
    "likes": 10,
    "comments": 0
   },
@@ -1664,7 +1739,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/j3GVGWZrG4c",
    "postedAt": "2026-12-08T05:11:53.694Z",
-   "views": 1134,
+   "views": 1135,
    "likes": 12,
    "comments": 0
   },
@@ -1697,7 +1772,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vBGlD50XO0Q",
    "postedAt": "2026-12-09T13:11:51.706Z",
-   "views": 1697,
+   "views": 1699,
    "likes": 9,
    "comments": 0
   },
@@ -1708,7 +1783,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/nsDKYvSpnPs",
    "postedAt": "2026-12-10T05:12:14.728Z",
-   "views": 2104,
+   "views": 2112,
    "likes": 16,
    "comments": 0
   },
@@ -1730,7 +1805,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/DsPjlbqkpxA",
    "postedAt": "2026-12-11T05:11:45.412Z",
-   "views": 1060,
+   "views": 1064,
    "likes": 6,
    "comments": 0
   },
@@ -1741,7 +1816,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/rU8vxzyPmy4",
    "postedAt": "2026-12-11T13:11:52.913Z",
-   "views": 1097,
+   "views": 1106,
    "likes": 11,
    "comments": 0
   },
@@ -1752,7 +1827,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/yKDJ-IRqiLw",
    "postedAt": "2026-12-12T05:11:43.811Z",
-   "views": 1158,
+   "views": 1185,
    "likes": 9,
    "comments": 0
   },
@@ -1763,7 +1838,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/azGTp8dLfZQ",
    "postedAt": "2026-12-12T13:12:10.152Z",
-   "views": 1055,
+   "views": 1058,
    "likes": 2,
    "comments": 0
   },
@@ -1774,8 +1849,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/bSWMX_aZ-5Q",
    "postedAt": "2026-12-13T05:12:09.277Z",
-   "views": 1542,
-   "likes": 21,
+   "views": 1606,
+   "likes": 22,
    "comments": 0
   },
   {
@@ -1785,7 +1860,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/CDS9jKKR8sk",
    "postedAt": "2026-12-13T13:11:44.834Z",
-   "views": 1495,
+   "views": 1611,
    "likes": 7,
    "comments": 0
   },
@@ -1796,8 +1871,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/ZYnhIMy0-VI",
    "postedAt": "2026-12-14T05:11:40.688Z",
-   "views": 1017,
-   "likes": 12,
+   "views": 1097,
+   "likes": 13,
    "comments": 0
   },
   {
@@ -1807,8 +1882,30 @@
    "platform": "youtube",
    "url": "https://youtu.be/2kazh8nRnNA",
    "postedAt": "2026-12-14T13:11:41.833Z",
-   "views": 553,
-   "likes": 2,
+   "views": 825,
+   "likes": 7,
+   "comments": 0
+  },
+  {
+   "id": "2026-W52/11-ferrari-296-hot-v",
+   "title": "Ferrari 296 nyembunyiin turbonya di dalam V mesin 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/8bndxcfqwgY",
+   "postedAt": "2026-12-15T05:11:52.313Z",
+   "views": 1139,
+   "likes": 7,
+   "comments": 0
+  },
+  {
+   "id": "2026-W52/12-toyota-zenix-atkinson",
+   "title": "Mesin Innova Zenix Hybrid sengaja 'buang' kompresi 🤯",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/dVxulyXi3Cg",
+   "postedAt": "2026-12-15T13:11:46.194Z",
+   "views": 1041,
+   "likes": 8,
    "comments": 0
   },
   {
@@ -2126,10 +2223,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgWn-vzqQb1/",
    "postedAt": "2026-11-30T05:11:50.865Z",
-   "views": 1566,
-   "likes": 32,
+   "views": 1572,
+   "likes": 33,
    "comments": 0,
-   "reach": 1178,
+   "reach": 1182,
    "saves": 3,
    "shares": 1
   },
@@ -2322,10 +2419,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgopiWJqIod/",
    "postedAt": "2026-12-07T05:11:45.993Z",
-   "views": 2046,
+   "views": 2060,
    "likes": 30,
    "comments": 0,
-   "reach": 1638,
+   "reach": 1648,
    "saves": 2,
    "shares": 3
   },
@@ -2339,7 +2436,7 @@
    "views": 1287,
    "likes": 20,
    "comments": 0,
-   "reach": 1079,
+   "reach": 1081,
    "saves": 4,
    "shares": 0
   },
@@ -2518,11 +2615,11 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg641k5REDe/",
    "postedAt": "2026-12-14T07:11:51.039Z",
-   "views": 246,
-   "likes": 8,
+   "views": 1308,
+   "likes": 33,
    "comments": 1,
-   "reach": 207,
-   "saves": 0,
+   "reach": 1108,
+   "saves": 2,
    "shares": 0
   },
   {
@@ -2532,10 +2629,38 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg7iF8npxJF/",
    "postedAt": "2026-12-14T13:11:46.356Z",
-   "views": 137,
+   "views": 138,
    "likes": 1,
    "comments": 0,
-   "reach": 107,
+   "reach": 108,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W53/2-bmw-s1000rr-shiftcam",
+   "title": "BMW S 1000 RR ganti bentuk noken as saat melaju 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg9P6NtglYq/",
+   "postedAt": "2026-12-15T05:11:56.144Z",
+   "views": 138,
+   "likes": 3,
+   "comments": 0,
+   "reach": 117,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W53/3-honda-super-cub-centrifugal-clutch",
+   "title": "Honda Super Cub sengaja nggak punya tuas kopling 😳",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/Dg-G1KrAju7/",
+   "postedAt": "2026-12-15T13:11:50.819Z",
+   "views": 134,
+   "likes": 0,
+   "comments": 0,
+   "reach": 117,
    "saves": 0,
    "shares": 0
   }
@@ -3268,6 +3393,34 @@
    "platform": "instagram",
    "followers": 8,
    "views": 30921
+  },
+  {
+   "date": "2026-12-15",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 27,
+   "views": 51871
+  },
+  {
+   "date": "2026-12-15",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 8,
+   "views": 30492
+  },
+  {
+   "date": "2026-12-15",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 24,
+   "views": 64201
+  },
+  {
+   "date": "2026-12-15",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 8,
+   "views": 32276
   }
  ]
 }
