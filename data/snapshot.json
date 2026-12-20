@@ -1,37 +1,37 @@
 {
- "at": "2026-12-19T09:34:45.672Z",
+ "at": "2026-12-20T09:41:42.563Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
-   "followers": 28,
-   "views": 57544,
-   "posts": 56
+   "followers": 29,
+   "views": 58584,
+   "posts": 58
   },
   {
    "lang": "en",
    "platform": "instagram",
    "name": "@cutawayen",
    "followers": 8,
-   "views": 33543,
-   "posts": 62
+   "views": 33857,
+   "posts": 64
   },
   {
    "lang": "id",
    "platform": "youtube",
    "name": "CutawayID",
-   "followers": 28,
-   "views": 72249,
-   "posts": 56
+   "followers": 29,
+   "views": 73834,
+   "posts": 58
   },
   {
    "lang": "id",
    "platform": "instagram",
    "name": "@cutawayid",
    "followers": 12,
-   "views": 37441,
-   "posts": 61
+   "views": 37837,
+   "posts": 63
   }
  ],
  "posts": [
@@ -86,7 +86,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/OaUr5bipHlA",
    "postedAt": "2026-11-21T19:44:43.985Z",
-   "views": 1317,
+   "views": 1316,
    "likes": 18,
    "comments": 0
   },
@@ -306,7 +306,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/t7zHoV37fjI",
    "postedAt": "2026-12-03T18:11:49.584Z",
-   "views": 1303,
+   "views": 1304,
    "likes": 37,
    "comments": 0
   },
@@ -328,7 +328,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/YVQg0N8ryyQ",
    "postedAt": "2026-12-04T17:25:48.154Z",
-   "views": 1053,
+   "views": 1054,
    "likes": 23,
    "comments": 0
   },
@@ -339,7 +339,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/72E6Vcc3b6U",
    "postedAt": "2026-12-04T23:11:40.904Z",
-   "views": 1053,
+   "views": 1055,
    "likes": 26,
    "comments": 1
   },
@@ -361,7 +361,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/nIcODtcaMrY",
    "postedAt": "2026-12-05T23:11:44.662Z",
-   "views": 1133,
+   "views": 1134,
    "likes": 18,
    "comments": 0
   },
@@ -416,7 +416,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/EkEeIWoAoZE",
    "postedAt": "2026-12-08T18:11:43.375Z",
-   "views": 1099,
+   "views": 1100,
    "likes": 20,
    "comments": 1
   },
@@ -482,7 +482,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/tgrHF78josE",
    "postedAt": "2026-12-11T19:11:44.795Z",
-   "views": 1082,
+   "views": 1083,
    "likes": 17,
    "comments": 0
   },
@@ -493,7 +493,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/1QpFiRG6CWw",
    "postedAt": "2026-12-11T23:11:49.272Z",
-   "views": 1070,
+   "views": 1071,
    "likes": 19,
    "comments": 3
   },
@@ -504,7 +504,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/aBv3oy2z5Mg",
    "postedAt": "2026-12-12T18:11:43.330Z",
-   "views": 971,
+   "views": 975,
    "likes": 23,
    "comments": 0
   },
@@ -515,7 +515,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vRShyTMCABQ",
    "postedAt": "2026-12-12T23:12:04.360Z",
-   "views": 2016,
+   "views": 2018,
    "likes": 36,
    "comments": 10
   },
@@ -526,7 +526,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/rOg5BvMZRT8",
    "postedAt": "2026-12-13T18:11:49.475Z",
-   "views": 564,
+   "views": 573,
    "likes": 8,
    "comments": 0
   },
@@ -537,7 +537,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Uma9THczXL4",
    "postedAt": "2026-12-13T23:11:47.095Z",
-   "views": 1213,
+   "views": 1214,
    "likes": 17,
    "comments": 1
   },
@@ -548,7 +548,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/AiJ19NZ3rRY",
    "postedAt": "2026-12-14T18:11:45.995Z",
-   "views": 221,
+   "views": 232,
    "likes": 5,
    "comments": 0
   },
@@ -559,7 +559,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/4-PWdcIb6Sw",
    "postedAt": "2026-12-14T23:11:44.485Z",
-   "views": 1037,
+   "views": 1040,
    "likes": 14,
    "comments": 0
   },
@@ -570,7 +570,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/PoJoNEMAZfc",
    "postedAt": "2026-12-15T19:11:49.850Z",
-   "views": 822,
+   "views": 825,
    "likes": 11,
    "comments": 0
   },
@@ -581,7 +581,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/LL3x2AxeN6U",
    "postedAt": "2026-12-15T23:11:33.854Z",
-   "views": 476,
+   "views": 478,
    "likes": 6,
    "comments": 0
   },
@@ -592,8 +592,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/2QcFidSmNm4",
    "postedAt": "2026-12-16T18:12:58.155Z",
-   "views": 1045,
-   "likes": 15,
+   "views": 1063,
+   "likes": 16,
    "comments": 2
   },
   {
@@ -603,7 +603,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/zK0FiqK3kgk",
    "postedAt": "2026-12-16T23:11:34.906Z",
-   "views": 1153,
+   "views": 1182,
    "likes": 9,
    "comments": 0
   },
@@ -614,7 +614,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/mTAvRXKx3YU",
    "postedAt": "2026-12-17T18:12:16.821Z",
-   "views": 535,
+   "views": 599,
    "likes": 7,
    "comments": 1
   },
@@ -625,7 +625,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/5aijc4ne7zo",
    "postedAt": "2026-12-17T23:11:44.587Z",
-   "views": 1270,
+   "views": 1311,
    "likes": 16,
    "comments": 0
   },
@@ -636,8 +636,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/lfs6IPs5tWA",
    "postedAt": "2026-12-18T18:12:04.599Z",
-   "views": 382,
-   "likes": 5,
+   "views": 483,
+   "likes": 9,
    "comments": 0
   },
   {
@@ -647,9 +647,31 @@
    "platform": "youtube",
    "url": "https://youtu.be/_pgx9PaJo7o",
    "postedAt": "2026-12-18T22:24:38.707Z",
-   "views": 74,
-   "likes": 0,
+   "views": 173,
+   "likes": 1,
    "comments": 0
+  },
+  {
+   "id": "2026-W53/6-ford-model-t-three-pedals",
+   "title": "Ford’s Model T had no gear lever, just three pedals 😳",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/9rZhV0YYRCM",
+   "postedAt": "2026-12-19T17:51:37.773Z",
+   "views": 273,
+   "likes": 5,
+   "comments": 0
+  },
+  {
+   "id": "2026-W53/7-toyota-d4s-two-injectors",
+   "title": "Toyota gives each cylinder two fuel injectors 🤯",
+   "lang": "en",
+   "platform": "youtube",
+   "url": "https://youtu.be/96IntkeKxg4",
+   "postedAt": "2026-12-19T23:12:08.543Z",
+   "views": 373,
+   "likes": 6,
+   "comments": 1
   },
   {
    "id": "2026-W47/1-four-stroke",
@@ -1484,7 +1506,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhEVFAQsfte/",
    "postedAt": "2026-12-17T23:11:48.320Z",
-   "views": 673,
+   "views": 674,
    "likes": 19,
    "comments": 0,
    "reach": 1194,
@@ -1498,10 +1520,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhGXlEDuvJb/",
    "postedAt": "2026-12-18T18:12:08.773Z",
-   "views": 138,
+   "views": 139,
    "likes": 0,
    "comments": 0,
-   "reach": 128,
+   "reach": 129,
    "saves": 0,
    "shares": 0
   },
@@ -1512,12 +1534,40 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhG5405sqJw/",
    "postedAt": "2026-12-18T23:11:55.238Z",
-   "views": 1478,
+   "views": 1507,
    "likes": 32,
    "comments": 0,
-   "reach": 1178,
+   "reach": 1191,
    "saves": 3,
    "shares": 1
+  },
+  {
+   "id": "2026-W53/12-honda-esp-roller-rocker",
+   "title": "Honda’s eSP scooter engines use tiny rollers on the valves 🤯",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhI6CdtI0Jq/",
+   "postedAt": "2026-12-19T17:51:42.250Z",
+   "views": 132,
+   "likes": 0,
+   "comments": 0,
+   "reach": 121,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W53/13-mini-transverse-engine-gearbox-in-sump",
+   "title": "The 1959 Mini hid its gearbox inside the engine’s oil pan 😳",
+   "lang": "en",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhJetvDvSR0/",
+   "postedAt": "2026-12-19T23:12:11.935Z",
+   "views": 151,
+   "likes": 1,
+   "comments": 0,
+   "reach": 130,
+   "saves": 0,
+   "shares": 0
   },
   {
    "id": "2026-W47/1-four-stroke",
@@ -1768,7 +1818,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jou_c4sMbwI",
    "postedAt": "2026-12-02T13:13:08.057Z",
-   "views": 3504,
+   "views": 3506,
    "likes": 40,
    "comments": 0
   },
@@ -1779,7 +1829,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jJr1-YazNoE",
    "postedAt": "2026-12-03T05:11:53.677Z",
-   "views": 3443,
+   "views": 3445,
    "likes": 62,
    "comments": 1
   },
@@ -1812,7 +1862,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/fyEFuUlsiOI",
    "postedAt": "2026-12-04T13:11:52.656Z",
-   "views": 1220,
+   "views": 1223,
    "likes": 12,
    "comments": 1
   },
@@ -1834,7 +1884,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/0AtPRFnXh10",
    "postedAt": "2026-12-05T13:11:40.497Z",
-   "views": 1251,
+   "views": 1253,
    "likes": 11,
    "comments": 0
   },
@@ -1856,7 +1906,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/TGlCbw2EGDg",
    "postedAt": "2026-12-06T13:11:41.003Z",
-   "views": 1516,
+   "views": 1517,
    "likes": 14,
    "comments": 0
   },
@@ -1911,7 +1961,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/gnKyvGDcysE",
    "postedAt": "2026-12-09T05:11:45.920Z",
-   "views": 1754,
+   "views": 1755,
    "likes": 16,
    "comments": 0
   },
@@ -1933,7 +1983,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/nsDKYvSpnPs",
    "postedAt": "2026-12-10T05:12:14.728Z",
-   "views": 2129,
+   "views": 2131,
    "likes": 16,
    "comments": 0
   },
@@ -1955,7 +2005,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/DsPjlbqkpxA",
    "postedAt": "2026-12-11T05:11:45.412Z",
-   "views": 1074,
+   "views": 1076,
    "likes": 6,
    "comments": 0
   },
@@ -1966,7 +2016,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/rU8vxzyPmy4",
    "postedAt": "2026-12-11T13:11:52.913Z",
-   "views": 1108,
+   "views": 1107,
    "likes": 11,
    "comments": 0
   },
@@ -2010,7 +2060,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/CDS9jKKR8sk",
    "postedAt": "2026-12-13T13:11:44.834Z",
-   "views": 1665,
+   "views": 1670,
    "likes": 7,
    "comments": 0
   },
@@ -2054,7 +2104,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/dVxulyXi3Cg",
    "postedAt": "2026-12-15T13:11:46.194Z",
-   "views": 1285,
+   "views": 1288,
    "likes": 12,
    "comments": 0
   },
@@ -2065,7 +2115,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/H_-OlIoyWI4",
    "postedAt": "2026-12-16T05:11:42.991Z",
-   "views": 1170,
+   "views": 1174,
    "likes": 9,
    "comments": 0
   },
@@ -2076,7 +2126,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/sR2ZA5Q1ipk",
    "postedAt": "2026-12-16T13:11:46.311Z",
-   "views": 1046,
+   "views": 1047,
    "likes": 6,
    "comments": 0
   },
@@ -2087,7 +2137,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/0erPYyvhDos",
    "postedAt": "2026-12-17T05:11:47.881Z",
-   "views": 1705,
+   "views": 1903,
    "likes": 15,
    "comments": 0
   },
@@ -2098,7 +2148,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Z33auGCRaEg",
    "postedAt": "2026-12-17T13:05:39.621Z",
-   "views": 1135,
+   "views": 1137,
    "likes": 11,
    "comments": 0
   },
@@ -2109,7 +2159,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/JMzlXpbZ4HY",
    "postedAt": "2026-12-18T05:11:54.873Z",
-   "views": 1223,
+   "views": 1251,
    "likes": 8,
    "comments": 0
   },
@@ -2120,7 +2170,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/icOgqsCKBsc",
    "postedAt": "2026-12-18T12:47:05.629Z",
-   "views": 975,
+   "views": 1058,
    "likes": 4,
    "comments": 0
   },
@@ -2131,8 +2181,30 @@
    "platform": "youtube",
    "url": "https://youtu.be/1a1VgMnGLOo",
    "postedAt": "2026-12-19T05:11:51.986Z",
-   "views": 8,
+   "views": 11,
    "likes": 0,
+   "comments": 0
+  },
+  {
+   "id": "2026-W53/6-ford-model-t-three-pedals",
+   "title": "Ford Model T nggak punya tuas gigi, cuma tiga pedal 😳",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/Xc0PswyXMnM",
+   "postedAt": "2026-12-19T13:11:44.145Z",
+   "views": 928,
+   "likes": 11,
+   "comments": 0
+  },
+  {
+   "id": "2026-W53/7-toyota-d4s-two-injectors",
+   "title": "Toyota kasih tiap silinder dua injektor bensin 🤯",
+   "lang": "id",
+   "platform": "youtube",
+   "url": "https://youtu.be/OiZY_Hb70qI",
+   "postedAt": "2026-12-20T05:12:22.018Z",
+   "views": 316,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -2450,10 +2522,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgWn-vzqQb1/",
    "postedAt": "2026-11-30T05:11:50.865Z",
-   "views": 1593,
+   "views": 1599,
    "likes": 33,
    "comments": 0,
-   "reach": 1202,
+   "reach": 1205,
    "saves": 3,
    "shares": 1
   },
@@ -2478,7 +2550,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgZMwC6hlFT/",
    "postedAt": "2026-12-01T05:11:40.501Z",
-   "views": 5403,
+   "views": 5407,
    "likes": 120,
    "comments": 2,
    "reach": 4032,
@@ -2646,10 +2718,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DgopiWJqIod/",
    "postedAt": "2026-12-07T05:11:45.993Z",
-   "views": 2102,
+   "views": 2113,
    "likes": 32,
    "comments": 0,
-   "reach": 1683,
+   "reach": 1691,
    "saves": 2,
    "shares": 3
   },
@@ -2786,10 +2858,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg1hgZ-xn8X/",
    "postedAt": "2026-12-12T05:11:47.026Z",
-   "views": 140,
+   "views": 141,
    "likes": 2,
    "comments": 0,
-   "reach": 124,
+   "reach": 125,
    "saves": 0,
    "shares": 0
   },
@@ -2800,10 +2872,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg2YfvxCk_q/",
    "postedAt": "2026-12-12T13:12:14.990Z",
-   "views": 132,
+   "views": 133,
    "likes": 1,
    "comments": 0,
-   "reach": 113,
+   "reach": 114,
    "saves": 0,
    "shares": 0
   },
@@ -2814,10 +2886,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg4GWmNKx2L/",
    "postedAt": "2026-12-13T05:12:11.965Z",
-   "views": 1514,
+   "views": 1515,
    "likes": 29,
    "comments": 1,
-   "reach": 1250,
+   "reach": 1251,
    "saves": 5,
    "shares": 1
   },
@@ -2828,10 +2900,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg49PNDz_mm/",
    "postedAt": "2026-12-13T13:11:49.589Z",
-   "views": 1263,
+   "views": 1264,
    "likes": 11,
    "comments": 0,
-   "reach": 1091,
+   "reach": 1092,
    "saves": 0,
    "shares": 0
   },
@@ -2842,10 +2914,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg641k5REDe/",
    "postedAt": "2026-12-14T07:11:51.039Z",
-   "views": 1310,
+   "views": 1312,
    "likes": 33,
    "comments": 1,
-   "reach": 1110,
+   "reach": 1112,
    "saves": 2,
    "shares": 0
   },
@@ -2856,10 +2928,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg7iF8npxJF/",
    "postedAt": "2026-12-14T13:11:46.356Z",
-   "views": 139,
+   "views": 140,
    "likes": 1,
    "comments": 0,
-   "reach": 109,
+   "reach": 110,
    "saves": 0,
    "shares": 0
   },
@@ -2870,10 +2942,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg9P6NtglYq/",
    "postedAt": "2026-12-15T05:11:56.144Z",
-   "views": 142,
+   "views": 143,
    "likes": 3,
    "comments": 0,
-   "reach": 121,
+   "reach": 123,
    "saves": 0,
    "shares": 0
   },
@@ -2884,10 +2956,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg-G1KrAju7/",
    "postedAt": "2026-12-15T13:11:50.819Z",
-   "views": 136,
+   "views": 137,
    "likes": 0,
    "comments": 0,
-   "reach": 119,
+   "reach": 120,
    "saves": 0,
    "shares": 0
   },
@@ -2898,10 +2970,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg_0sHPKRmO/",
    "postedAt": "2026-12-16T05:11:46.176Z",
-   "views": 1950,
+   "views": 1977,
    "likes": 46,
    "comments": 0,
-   "reach": 1541,
+   "reach": 1565,
    "saves": 12,
    "shares": 6
   },
@@ -2912,7 +2984,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhArsYRuRBa/",
    "postedAt": "2026-12-16T13:11:50.870Z",
-   "views": 1280,
+   "views": 1281,
    "likes": 18,
    "comments": 0,
    "reach": 1063,
@@ -2926,10 +2998,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhCZfSMJGVA/",
    "postedAt": "2026-12-17T05:11:51.850Z",
-   "views": 156,
+   "views": 157,
    "likes": 1,
    "comments": 0,
-   "reach": 156,
+   "reach": 157,
    "saves": 0,
    "shares": 0
   },
@@ -2940,10 +3012,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhDPuAST1lh/",
    "postedAt": "2026-12-17T13:05:43.846Z",
-   "views": 136,
+   "views": 137,
    "likes": 4,
    "comments": 0,
-   "reach": 125,
+   "reach": 126,
    "saves": 0,
    "shares": 0
   },
@@ -2954,10 +3026,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhE-TQ7zDUp/",
    "postedAt": "2026-12-18T05:11:58.859Z",
-   "views": 146,
+   "views": 148,
    "likes": 0,
    "comments": 0,
-   "reach": 129,
+   "reach": 131,
    "saves": 0,
    "shares": 0
   },
@@ -2968,10 +3040,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhFyY-NOFbF/",
    "postedAt": "2026-12-18T12:47:09.792Z",
-   "views": 1279,
+   "views": 1306,
    "likes": 32,
    "comments": 0,
-   "reach": 1079,
+   "reach": 1105,
    "saves": 2,
    "shares": 0
   },
@@ -2982,10 +3054,38 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhHjFzvsrEQ/",
    "postedAt": "2026-12-19T05:11:56.620Z",
-   "views": 137,
+   "views": 139,
    "likes": 1,
    "comments": 0,
-   "reach": 119,
+   "reach": 121,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W53/11-harley-v-twin-uneven-firing",
+   "title": "V-twin Harley menyala nggak merata, itulah suaranya 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhIaAUazEzY/",
+   "postedAt": "2026-12-19T13:11:47.964Z",
+   "views": 168,
+   "likes": 4,
+   "comments": 0,
+   "reach": 116,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "id": "2026-W53/12-honda-esp-roller-rocker",
+   "title": "Mesin eSP Honda Beat pakai roller di bawah katup 🤯",
+   "lang": "id",
+   "platform": "instagram",
+   "url": "https://www.instagram.com/reel/DhKH8lVqV8X/",
+   "postedAt": "2026-12-20T05:12:25.986Z",
+   "views": 137,
+   "likes": 0,
+   "comments": 0,
+   "reach": 116,
    "saves": 0,
    "shares": 0
   }
@@ -3858,6 +3958,34 @@
    "platform": "instagram",
    "followers": 12,
    "views": 37441
+  },
+  {
+   "date": "2026-12-20",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 29,
+   "views": 58584
+  },
+  {
+   "date": "2026-12-20",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 8,
+   "views": 33857
+  },
+  {
+   "date": "2026-12-20",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 29,
+   "views": 73834
+  },
+  {
+   "date": "2026-12-20",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 12,
+   "views": 37837
   }
  ]
 }
