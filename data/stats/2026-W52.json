@@ -1,0 +1,4689 @@
+{
+  "week": "2026-W52",
+  "collectedAt": "2026-12-26T01:44:20.250Z",
+  "decision": {
+    "action": "keep",
+    "reason": "current theme is holding up",
+    "currentMedian": 3419.5,
+    "nextTestTheme": "electric-vehicles"
+  },
+  "hitsByTheme": {
+    "engines-inside": 0,
+    "drivetrain": 0,
+    "grip-and-stopping": 9,
+    "electric-vehicles": 0,
+    "car-safety-tech": 10,
+    "vehicle-history": 19
+  },
+  "followups": [
+    {
+      "id": "2026-W52/7-chevy-v8-one-cylinder",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-09T23:11:49.677Z",
+      "score": 11787,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/2-honda-offset-cylinder",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-30T18:13:40.740Z",
+      "score": 10295,
+      "frozen": true
+    },
+    {
+      "id": "2026-W50/1-honda-idle-stop",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-29T18:11:51.503Z",
+      "score": 7756,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/14-honda-oval-piston",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-06T18:11:44.224Z",
+      "score": 6601,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/1-mazda-skyactiv-x",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-29T23:11:49.662Z",
+      "score": 6482,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/4-yamaha-nmax-diasil",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-01T18:15:18.597Z",
+      "score": 6016,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/3-mercedes-presafe-sound",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-11-30T23:11:40.416Z",
+      "score": 5844,
+      "frozen": true
+    }
+  ],
+  "episodes": [
+    {
+      "id": "2026-W52/7-chevy-v8-one-cylinder",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-09T23:11:49.677Z",
+      "score": 11787,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/2-honda-offset-cylinder",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-30T18:13:40.740Z",
+      "score": 10295,
+      "frozen": true
+    },
+    {
+      "id": "2026-W50/1-honda-idle-stop",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-29T18:11:51.503Z",
+      "score": 7756,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/14-honda-oval-piston",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-06T18:11:44.224Z",
+      "score": 6601,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/1-mazda-skyactiv-x",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-29T23:11:49.662Z",
+      "score": 6482,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/4-yamaha-nmax-diasil",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-01T18:15:18.597Z",
+      "score": 6016,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/3-mercedes-presafe-sound",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-11-30T23:11:40.416Z",
+      "score": 5844,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/8-yamaha-crossplane",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-03T18:11:54.169Z",
+      "score": 5713,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/6-ducati-desmo",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-02T18:12:08.125Z",
+      "score": 5120,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/12-toyota-zenix-atkinson",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-12T18:11:46.779Z",
+      "score": 4914,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/1-honda-acg-starter",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-06T23:11:48.562Z",
+      "score": 4693,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/11-harley-v-twin-uneven-firing",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-18T23:11:55.238Z",
+      "score": 4601,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/9-lexus-lfa-digital-rev-counter",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-17T23:11:48.320Z",
+      "score": 4185,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/12-subaru-boxer",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-05T17:29:44.914Z",
+      "score": 4063,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/4-toyota-raize-turbo-1-0",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-15T19:11:54.823Z",
+      "score": 4059,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/10-suspension-damper",
+      "theme": "grip-and-stopping",
+      "test": true,
+      "postedAt": "2026-11-26T23:11:48.610Z",
+      "score": 4019,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/11-nissan-vc-turbo",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-04T23:11:46.657Z",
+      "score": 3782,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/5-honda-goldwing-airbag",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-12-01T23:12:08.176Z",
+      "score": 3639,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/1-kawasaki-zx25r-four-cylinder",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-13T23:11:51.526Z",
+      "score": 3575,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/14-porsche-911-vtg",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-13T18:11:53.282Z",
+      "score": 3564,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/8-wankel",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-25T22:43:11.011Z",
+      "score": 3284,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/2-bmw-s1000rr-shiftcam",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-14T18:11:50.038Z",
+      "score": 3275,
+      "frozen": true
+    },
+    {
+      "id": "2026-W48/5-diesel",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-20T17:30:34.033Z",
+      "score": 3142,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/13-ktm-cornering-abs",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-12-05T23:11:48.871Z",
+      "score": 3114,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/13-honda-smart-key",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-12-12T23:12:07.004Z",
+      "score": 3074,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/3-honda-super-cub-centrifugal-clutch",
+      "theme": "vehicle-history",
+      "test": true,
+      "postedAt": "2026-12-14T23:11:49.996Z",
+      "score": 3046,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/5-oil-pump",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-24T17:46:25.603Z",
+      "score": 3037,
+      "frozen": true
+    },
+    {
+      "id": "2026-W48/7-two-stroke",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-21T19:44:47.645Z",
+      "score": 2924,
+      "frozen": true
+    },
+    {
+      "id": "2026-W48/4-flywheel",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-20T03:43:42.754Z",
+      "score": 2910,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/14-thermostat",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-28T23:11:43.158Z",
+      "score": 2910,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/1-v8-fires",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-23T00:15:58.160Z",
+      "score": 2907,
+      "frozen": true
+    },
+    {
+      "id": "2026-W48/3-clutch",
+      "theme": "drivetrain",
+      "test": true,
+      "postedAt": "2026-11-20T00:46:54.365Z",
+      "score": 2900,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/3-disc-brake",
+      "theme": "grip-and-stopping",
+      "test": true,
+      "postedAt": "2026-11-23T18:09:24.070Z",
+      "score": 2860,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/9-honda-vario-cvt",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-03T23:12:28.875Z",
+      "score": 2839,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/7-engine-knock",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-25T18:14:35.958Z",
+      "score": 2828,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/4-valve-timing",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-23T23:11:39.363Z",
+      "score": 2815,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/9-toyota-hydrogen-corolla",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-10T23:11:42.893Z",
+      "score": 2809,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/9-cam-ratio",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-26T18:11:58.652Z",
+      "score": 2784,
+      "frozen": true
+    },
+    {
+      "id": "2026-W47/1-four-stroke",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-17T21:41:32.609Z",
+      "score": 2738,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/11-starter-motor",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-27T18:11:55.585Z",
+      "score": 2700,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/2-injector",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-23T01:57:41.302Z",
+      "score": 2665,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/4-bugatti-chiron-turbos",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-08T18:11:47.619Z",
+      "score": 2562,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/5-yamaha-nmax-vva",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-08T23:12:26.301Z",
+      "score": 2528,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/8-yamaha-fazzio-hybrid",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-10T18:12:06.105Z",
+      "score": 2506,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/7-koenigsegg-freevalve",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-02T23:11:44.388Z",
+      "score": 2466,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/13-mini-transverse-engine-gearbox-in-sump",
+      "theme": "vehicle-history",
+      "test": true,
+      "postedAt": "2026-12-19T23:12:11.935Z",
+      "score": 2372,
+      "frozen": false
+    },
+    {
+      "id": "2026-W52/6-volvo-pedestrian-airbag",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-12-09T18:11:50.473Z",
+      "score": 2307,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/11-ferrari-296-hot-v",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-11T23:11:53.467Z",
+      "score": 2307,
+      "frozen": true
+    },
+    {
+      "id": "2026-W51/10-volvo-pretensioner",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-12-04T17:25:52.354Z",
+      "score": 2216,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/3-honda-beat-cbs",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-12-07T23:11:47.954Z",
+      "score": 2194,
+      "frozen": true
+    },
+    {
+      "id": "2026-W48/6-differential",
+      "theme": "drivetrain",
+      "test": true,
+      "postedAt": "2026-11-20T22:29:52.428Z",
+      "score": 2130,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/6-ford-model-t-three-pedals",
+      "theme": "vehicle-history",
+      "test": true,
+      "postedAt": "2026-12-16T18:13:02.799Z",
+      "score": 1945,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/8-honda-vario-160-four-valves",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-17T18:12:21.100Z",
+      "score": 1881,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/7-toyota-d4s-two-injectors",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-16T23:11:38.953Z",
+      "score": 1852,
+      "frozen": true
+    },
+    {
+      "id": "2026-W48/1-turbo",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-18T16:05:55.222Z",
+      "score": 1776,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/13-brake-fade",
+      "theme": "grip-and-stopping",
+      "test": true,
+      "postedAt": "2026-11-28T18:11:44.081Z",
+      "score": 1707,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/10-vespa-body-is-the-frame",
+      "theme": "vehicle-history",
+      "test": true,
+      "postedAt": "2026-12-18T18:12:08.773Z",
+      "score": 1651,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/12-honda-esp-roller-rocker",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-19T17:51:42.250Z",
+      "score": 1646,
+      "frozen": false
+    },
+    {
+      "id": "2026-W53/5-suzuki-ertiga-hybrid-isg",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-15T23:11:37.493Z",
+      "score": 1644,
+      "frozen": true
+    },
+    {
+      "id": "2026-W49/6-abs",
+      "theme": "grip-and-stopping",
+      "test": true,
+      "postedAt": "2026-11-24T23:11:50.912Z",
+      "score": 1584,
+      "frozen": true
+    },
+    {
+      "id": "2026-W53/14-toyota-fortuner-common-rail-2200-bar",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-20T18:12:07.430Z",
+      "score": 1570,
+      "frozen": false
+    },
+    {
+      "id": "2026-W49/12-catalytic-converter",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-27T23:11:42.769Z",
+      "score": 1542,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/10-subaru-eyesight",
+      "theme": "car-safety-tech",
+      "test": true,
+      "postedAt": "2026-12-11T19:11:48.470Z",
+      "score": 1444,
+      "frozen": true
+    },
+    {
+      "id": "2026-W52/2-kawasaki-h2-supercharger",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-12-07T18:18:58.629Z",
+      "score": 1232,
+      "frozen": true
+    },
+    {
+      "id": "2026-W48/2-spark-plug",
+      "theme": "engines-inside",
+      "test": false,
+      "postedAt": "2026-11-18T16:35:43.386Z",
+      "score": 968,
+      "frozen": true
+    }
+  ],
+  "posts": [
+    {
+      "id": "2026-W47/1-wifi",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "W5S23G1AEQY",
+      "postedAt": "2026-11-17T14:06:29.870Z",
+      "views": 0,
+      "extra": {
+        "avgViewPct": 0,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W47/1-four-stroke",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "aQAamtKxKX8",
+      "postedAt": "2026-11-18T00:24:07.767Z",
+      "views": 1279,
+      "extra": {
+        "avgViewPct": 58.41,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W47/1-four-stroke",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17982297006134585",
+      "postedAt": "2026-11-18T02:01:33.201Z",
+      "views": 207,
+      "extra": {
+        "views": 207,
+        "reach": 194,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12818
+      }
+    },
+    {
+      "id": "2026-W48/1-turbo",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18224940040337313",
+      "postedAt": "2026-11-18T16:05:55.222Z",
+      "views": 360,
+      "extra": {
+        "views": 360,
+        "reach": 322,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12188
+      }
+    },
+    {
+      "id": "2026-W48/1-turbo",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "ONY_QuSKRCU",
+      "postedAt": "2026-11-18T17:26:25.113Z",
+      "views": 1263,
+      "extra": {
+        "avgViewPct": 47.57,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W48/2-spark-plug",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18098463584158037",
+      "postedAt": "2026-11-18T19:00:37.504Z",
+      "views": 158,
+      "extra": {
+        "views": 158,
+        "reach": 151,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8497
+      }
+    },
+    {
+      "id": "2026-W48/2-spark-plug",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "8x9RM7Cztyk",
+      "postedAt": "2026-11-19T22:25:20.377Z",
+      "views": 667,
+      "extra": {
+        "avgViewPct": 36.58,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W48/3-clutch",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18150374461568545",
+      "postedAt": "2026-11-20T00:46:54.365Z",
+      "views": 175,
+      "extra": {
+        "views": 175,
+        "reach": 158,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 10201
+      }
+    },
+    {
+      "id": "2026-W48/4-flywheel",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17891697948476732",
+      "postedAt": "2026-11-20T03:43:42.754Z",
+      "views": 143,
+      "extra": {
+        "views": 143,
+        "reach": 131,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9639
+      }
+    },
+    {
+      "id": "2026-W48/3-clutch",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "UmumOXnQ0BE",
+      "postedAt": "2026-11-20T17:30:29.608Z",
+      "views": 1369,
+      "extra": {
+        "avgViewPct": 71.63,
+        "subsGained": 3
+      }
+    },
+    {
+      "id": "2026-W48/5-diesel",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17869234680680541",
+      "postedAt": "2026-11-20T17:30:34.033Z",
+      "views": 144,
+      "extra": {
+        "views": 144,
+        "reach": 119,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 16401
+      }
+    },
+    {
+      "id": "2026-W48/6-differential",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18106237829574322",
+      "postedAt": "2026-11-20T22:29:52.428Z",
+      "views": 132,
+      "extra": {
+        "views": 132,
+        "reach": 121,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8357
+      }
+    },
+    {
+      "id": "2026-W48/4-flywheel",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "OaUr5bipHlA",
+      "postedAt": "2026-11-21T19:44:43.985Z",
+      "views": 1316,
+      "extra": {
+        "avgViewPct": 45.49,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W48/7-two-stroke",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18333899143263839",
+      "postedAt": "2026-11-21T19:44:47.645Z",
+      "views": 140,
+      "extra": {
+        "views": 140,
+        "reach": 128,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 19381
+      }
+    },
+    {
+      "id": "2026-W48/5-diesel",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "pA16gKO4vCA",
+      "postedAt": "2026-11-22T21:15:15.330Z",
+      "views": 1402,
+      "extra": {
+        "avgViewPct": 54.669999999999995,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W49/1-v8-fires",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18417527875088987",
+      "postedAt": "2026-11-23T00:15:58.160Z",
+      "views": 144,
+      "extra": {
+        "views": 144,
+        "reach": 122,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11715
+      }
+    },
+    {
+      "id": "2026-W49/2-injector",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18113753867627821",
+      "postedAt": "2026-11-23T01:57:41.302Z",
+      "views": 162,
+      "extra": {
+        "views": 162,
+        "reach": 133,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11141
+      }
+    },
+    {
+      "id": "2026-W48/6-differential",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "XLX9pB5eSyU",
+      "postedAt": "2026-11-23T18:09:19.685Z",
+      "views": 722,
+      "extra": {
+        "avgViewPct": 37.31,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/3-disc-brake",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17978299545158312",
+      "postedAt": "2026-11-23T18:09:24.070Z",
+      "views": 140,
+      "extra": {
+        "views": 140,
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 10858
+      }
+    },
+    {
+      "id": "2026-W49/4-valve-timing",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18131125909884313",
+      "postedAt": "2026-11-23T23:11:39.363Z",
+      "views": 134,
+      "extra": {
+        "views": 134,
+        "reach": 120,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11477
+      }
+    },
+    {
+      "id": "2026-W48/7-two-stroke",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "xyZSwPgc8q8",
+      "postedAt": "2026-11-24T17:46:16.420Z",
+      "views": 1303,
+      "extra": {
+        "avgViewPct": 58.75,
+        "subsGained": 3
+      }
+    },
+    {
+      "id": "2026-W49/5-oil-pump",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18458354179193874",
+      "postedAt": "2026-11-24T17:46:25.603Z",
+      "views": 133,
+      "extra": {
+        "views": 133,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11075
+      }
+    },
+    {
+      "id": "2026-W49/6-abs",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18026281979927689",
+      "postedAt": "2026-11-24T23:11:50.912Z",
+      "views": 135,
+      "extra": {
+        "views": 135,
+        "reach": 130,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9292
+      }
+    },
+    {
+      "id": "2026-W49/1-v8-fires",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "fq5Cq_El0ZQ",
+      "postedAt": "2026-11-25T18:14:31.937Z",
+      "views": 1280,
+      "extra": {
+        "avgViewPct": 50.01,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W49/7-engine-knock",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18143746078625165",
+      "postedAt": "2026-11-25T18:14:35.958Z",
+      "views": 152,
+      "extra": {
+        "views": 152,
+        "reach": 131,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12266
+      }
+    },
+    {
+      "id": "2026-W49/2-injector",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "jlSsE6RVp_Y",
+      "postedAt": "2026-11-25T22:43:07.831Z",
+      "views": 1051,
+      "extra": {
+        "avgViewPct": 52.52,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/8-wankel",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17915786658585699",
+      "postedAt": "2026-11-25T22:43:11.011Z",
+      "views": 144,
+      "extra": {
+        "views": 144,
+        "reach": 122,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 77488
+      }
+    },
+    {
+      "id": "2026-W49/3-disc-brake",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "LkvBdKHJpkM",
+      "postedAt": "2026-11-26T18:11:55.025Z",
+      "views": 1253,
+      "extra": {
+        "avgViewPct": 60.29,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W49/9-cam-ratio",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18122132416961290",
+      "postedAt": "2026-11-26T18:11:58.652Z",
+      "views": 157,
+      "extra": {
+        "views": 157,
+        "reach": 137,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 10028
+      }
+    },
+    {
+      "id": "2026-W49/4-valve-timing",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "qYB8-n9eqqU",
+      "postedAt": "2026-11-26T23:11:45.114Z",
+      "views": 1267,
+      "extra": {
+        "avgViewPct": 51.5,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/10-suspension-damper",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17867158365694182",
+      "postedAt": "2026-11-26T23:11:48.610Z",
+      "views": 1192,
+      "extra": {
+        "views": 1192,
+        "reach": 1069,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 14015
+      }
+    },
+    {
+      "id": "2026-W49/5-oil-pump",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "mxtiPylZxbk",
+      "postedAt": "2026-11-27T18:11:52.178Z",
+      "views": 1275,
+      "extra": {
+        "avgViewPct": 45.28,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/11-starter-motor",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18119305028521323",
+      "postedAt": "2026-11-27T18:11:55.585Z",
+      "views": 129,
+      "extra": {
+        "views": 129,
+        "reach": 114,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11544
+      }
+    },
+    {
+      "id": "2026-W49/6-abs",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "VoTuhMC0VhU",
+      "postedAt": "2026-11-27T23:11:40.018Z",
+      "views": 12,
+      "extra": {
+        "avgViewPct": 45.71,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/12-catalytic-converter",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17958916557276526",
+      "postedAt": "2026-11-27T23:11:42.769Z",
+      "views": 130,
+      "extra": {
+        "views": 130,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8411
+      }
+    },
+    {
+      "id": "2026-W49/7-engine-knock",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "CB7ZWNi6G9o",
+      "postedAt": "2026-11-28T18:11:40.920Z",
+      "views": 1254,
+      "extra": {
+        "avgViewPct": 49.24,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W49/13-brake-fade",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18142715017726178",
+      "postedAt": "2026-11-28T18:11:44.081Z",
+      "views": 144,
+      "extra": {
+        "views": 144,
+        "reach": 127,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9097
+      }
+    },
+    {
+      "id": "2026-W49/8-wankel",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "2NQbeIsoODc",
+      "postedAt": "2026-11-28T23:11:40.169Z",
+      "views": 1370,
+      "extra": {
+        "avgViewPct": 64.2,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W49/14-thermostat",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18156977077542861",
+      "postedAt": "2026-11-28T23:11:43.158Z",
+      "views": 138,
+      "extra": {
+        "views": 138,
+        "reach": 128,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9820
+      }
+    },
+    {
+      "id": "2026-W49/9-cam-ratio",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "_3ciP8RbPw8",
+      "postedAt": "2026-11-29T18:11:46.666Z",
+      "views": 1284,
+      "extra": {
+        "avgViewPct": 51.23,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W50/1-honda-idle-stop",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17950687452367877",
+      "postedAt": "2026-11-29T18:11:51.503Z",
+      "views": 1648,
+      "extra": {
+        "views": 1648,
+        "reach": 1357,
+        "saved": 1,
+        "shares": 2,
+        "ig_reels_avg_watch_time": 17872
+      }
+    },
+    {
+      "id": "2026-W49/10-suspension-damper",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "bozqLeFhCyg",
+      "postedAt": "2026-11-29T23:11:45.115Z",
+      "views": 1289,
+      "extra": {
+        "avgViewPct": 43.7,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/1-mazda-skyactiv-x",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18092360474694978",
+      "postedAt": "2026-11-29T23:11:49.662Z",
+      "views": 1506,
+      "extra": {
+        "views": 1506,
+        "reach": 1177,
+        "saved": 5,
+        "shares": 2,
+        "ig_reels_avg_watch_time": 29337
+      }
+    },
+    {
+      "id": "2026-W49/11-starter-motor",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "B4X-Lw3h3Ig",
+      "postedAt": "2026-11-30T18:13:36.301Z",
+      "views": 1296,
+      "extra": {
+        "avgViewPct": 65.67,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W51/2-honda-offset-cylinder",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17878867227594832",
+      "postedAt": "2026-11-30T18:13:40.740Z",
+      "views": 1750,
+      "extra": {
+        "views": 1750,
+        "reach": 1483,
+        "saved": 5,
+        "shares": 4,
+        "ig_reels_avg_watch_time": 17731
+      }
+    },
+    {
+      "id": "2026-W49/12-catalytic-converter",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "XaLVVOXJIUc",
+      "postedAt": "2026-11-30T23:11:37.004Z",
+      "views": 18,
+      "extra": {
+        "avgViewPct": 56.97,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/3-mercedes-presafe-sound",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18443769625182514",
+      "postedAt": "2026-11-30T23:11:40.416Z",
+      "views": 1468,
+      "extra": {
+        "views": 1468,
+        "reach": 1229,
+        "saved": 1,
+        "shares": 7,
+        "ig_reels_avg_watch_time": 19529
+      }
+    },
+    {
+      "id": "2026-W49/13-brake-fade",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "mL2YYrtKmow",
+      "postedAt": "2026-12-01T18:15:14.846Z",
+      "views": 392,
+      "extra": {
+        "avgViewPct": 60.34,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/4-yamaha-nmax-diasil",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18080674418438445",
+      "postedAt": "2026-12-01T18:15:18.597Z",
+      "views": 2099,
+      "extra": {
+        "views": 2099,
+        "reach": 1760,
+        "saved": 4,
+        "shares": 19,
+        "ig_reels_avg_watch_time": 16712
+      }
+    },
+    {
+      "id": "2026-W49/14-thermostat",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "7vleKA3I7Cc",
+      "postedAt": "2026-12-01T23:12:03.883Z",
+      "views": 1377,
+      "extra": {
+        "avgViewPct": 40.97,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/5-honda-goldwing-airbag",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18117514715146361",
+      "postedAt": "2026-12-01T23:12:08.176Z",
+      "views": 1323,
+      "extra": {
+        "views": 1323,
+        "reach": 1086,
+        "saved": 1,
+        "shares": 2,
+        "ig_reels_avg_watch_time": 14838
+      }
+    },
+    {
+      "id": "2026-W50/1-honda-idle-stop",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "ahlSSvDza8Q",
+      "postedAt": "2026-12-02T18:12:03.609Z",
+      "views": 1097,
+      "extra": {
+        "avgViewPct": 79.31,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W51/6-ducati-desmo",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18339644668263856",
+      "postedAt": "2026-12-02T18:12:08.125Z",
+      "views": 1395,
+      "extra": {
+        "views": 1395,
+        "reach": 1164,
+        "saved": 2,
+        "shares": 3,
+        "ig_reels_avg_watch_time": 15403
+      }
+    },
+    {
+      "id": "2026-W51/1-mazda-skyactiv-x",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "K0lyjj1mhJU",
+      "postedAt": "2026-12-02T23:11:39.648Z",
+      "views": 1423,
+      "extra": {
+        "avgViewPct": 61.970000000000006,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W51/7-koenigsegg-freevalve",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17921118396520527",
+      "postedAt": "2026-12-02T23:11:44.388Z",
+      "views": 2,
+      "extra": {
+        "views": 2,
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 2191
+      }
+    },
+    {
+      "id": "2026-W51/2-honda-offset-cylinder",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "t7zHoV37fjI",
+      "postedAt": "2026-12-03T18:11:49.584Z",
+      "views": 1308,
+      "extra": {
+        "avgViewPct": 54.81,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W51/8-yamaha-crossplane",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18183370285439931",
+      "postedAt": "2026-12-03T18:11:54.169Z",
+      "views": 1474,
+      "extra": {
+        "views": 1474,
+        "reach": 1270,
+        "saved": 5,
+        "shares": 2,
+        "ig_reels_avg_watch_time": 16834
+      }
+    },
+    {
+      "id": "2026-W51/3-mercedes-presafe-sound",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "VnwanSAhRzY",
+      "postedAt": "2026-12-03T23:12:23.159Z",
+      "views": 1286,
+      "extra": {
+        "avgViewPct": 65.52,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W51/9-honda-vario-cvt",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18028551092948484",
+      "postedAt": "2026-12-03T23:12:28.875Z",
+      "views": 128,
+      "extra": {
+        "views": 128,
+        "reach": 115,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 43261
+      }
+    },
+    {
+      "id": "2026-W51/4-yamaha-nmax-diasil",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "YVQg0N8ryyQ",
+      "postedAt": "2026-12-04T17:25:48.154Z",
+      "views": 1058,
+      "extra": {
+        "avgViewPct": 49.85,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/10-volvo-pretensioner",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17952464238067397",
+      "postedAt": "2026-12-04T17:25:52.354Z",
+      "views": 124,
+      "extra": {
+        "views": 124,
+        "reach": 113,
+        "saved": 2,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8127
+      }
+    },
+    {
+      "id": "2026-W51/5-honda-goldwing-airbag",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "72E6Vcc3b6U",
+      "postedAt": "2026-12-04T23:11:40.904Z",
+      "views": 1058,
+      "extra": {
+        "avgViewPct": 51.99,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W51/11-nissan-vc-turbo",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18035310377919497",
+      "postedAt": "2026-12-04T23:11:46.657Z",
+      "views": 123,
+      "extra": {
+        "views": 123,
+        "reach": 110,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11736
+      }
+    },
+    {
+      "id": "2026-W51/6-ducati-desmo",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "W4VbMTxHz6Y",
+      "postedAt": "2026-12-05T17:29:40.880Z",
+      "views": 1154,
+      "extra": {
+        "avgViewPct": 61.18,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W51/12-subaru-boxer",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17983926828139408",
+      "postedAt": "2026-12-05T17:29:44.914Z",
+      "views": 152,
+      "extra": {
+        "views": 152,
+        "reach": 136,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11988
+      }
+    },
+    {
+      "id": "2026-W51/7-koenigsegg-freevalve",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "nIcODtcaMrY",
+      "postedAt": "2026-12-05T23:11:44.662Z",
+      "views": 1134,
+      "extra": {
+        "avgViewPct": 50.92,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/13-ktm-cornering-abs",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18118366631165587",
+      "postedAt": "2026-12-05T23:11:48.871Z",
+      "views": 147,
+      "extra": {
+        "views": 147,
+        "reach": 123,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 14757
+      }
+    },
+    {
+      "id": "2026-W51/8-yamaha-crossplane",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "vou9ty8Vdig",
+      "postedAt": "2026-12-06T18:11:39.734Z",
+      "views": 1254,
+      "extra": {
+        "avgViewPct": 60.42999999999999,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/14-honda-oval-piston",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17969134335239026",
+      "postedAt": "2026-12-06T18:11:44.224Z",
+      "views": 1542,
+      "extra": {
+        "views": 1542,
+        "reach": 1320,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 15006
+      }
+    },
+    {
+      "id": "2026-W51/9-honda-vario-cvt",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "zLLwZGleCew",
+      "postedAt": "2026-12-06T23:11:44.694Z",
+      "views": 1077,
+      "extra": {
+        "avgViewPct": 56.279999999999994,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/1-honda-acg-starter",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18347614504252224",
+      "postedAt": "2026-12-06T23:11:48.562Z",
+      "views": 131,
+      "extra": {
+        "views": 131,
+        "reach": 115,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 14768
+      }
+    },
+    {
+      "id": "2026-W51/10-volvo-pretensioner",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "3IJDB1cBja4",
+      "postedAt": "2026-12-07T18:18:54.162Z",
+      "views": 881,
+      "extra": {
+        "avgViewPct": 61.75000000000001,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/2-kawasaki-h2-supercharger",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18104680421452683",
+      "postedAt": "2026-12-07T18:18:58.629Z",
+      "views": 148,
+      "extra": {
+        "views": 148,
+        "reach": 129,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12707
+      }
+    },
+    {
+      "id": "2026-W51/11-nissan-vc-turbo",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "xZOLegbFPlg",
+      "postedAt": "2026-12-07T23:11:43.151Z",
+      "views": 1259,
+      "extra": {
+        "avgViewPct": 69.79,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/3-honda-beat-cbs",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18107118704655782",
+      "postedAt": "2026-12-07T23:11:47.954Z",
+      "views": 121,
+      "extra": {
+        "views": 121,
+        "reach": 110,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 13671
+      }
+    },
+    {
+      "id": "2026-W51/12-subaru-boxer",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "EkEeIWoAoZE",
+      "postedAt": "2026-12-08T18:11:43.375Z",
+      "views": 1101,
+      "extra": {
+        "avgViewPct": 59.47,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/4-bugatti-chiron-turbos",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18067467782554711",
+      "postedAt": "2026-12-08T18:11:47.619Z",
+      "views": 2,
+      "extra": {
+        "views": 2,
+        "reach": 1,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 21926
+      }
+    },
+    {
+      "id": "2026-W51/13-ktm-cornering-abs",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "0YMiT0YjTl8",
+      "postedAt": "2026-12-08T23:12:21.904Z",
+      "views": 1043,
+      "extra": {
+        "avgViewPct": 66.07,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/5-yamaha-nmax-vva",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18030468383838256",
+      "postedAt": "2026-12-08T23:12:26.301Z",
+      "views": 133,
+      "extra": {
+        "views": 133,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 14318
+      }
+    },
+    {
+      "id": "2026-W51/14-honda-oval-piston",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "ficCRHMoqqc",
+      "postedAt": "2026-12-09T18:11:45.401Z",
+      "views": 1266,
+      "extra": {
+        "avgViewPct": 51.31,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/6-volvo-pedestrian-airbag",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17997808556849150",
+      "postedAt": "2026-12-09T18:11:50.473Z",
+      "views": 127,
+      "extra": {
+        "views": 127,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 10208
+      }
+    },
+    {
+      "id": "2026-W52/1-honda-acg-starter",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "6JVD0vmb6lQ",
+      "postedAt": "2026-12-09T23:11:44.386Z",
+      "views": 1161,
+      "extra": {
+        "avgViewPct": 61.529999999999994,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/7-chevy-v8-one-cylinder",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17884164117554495",
+      "postedAt": "2026-12-09T23:11:49.677Z",
+      "views": 6602,
+      "extra": {
+        "views": 6602,
+        "reach": 5174,
+        "saved": 12,
+        "shares": 21,
+        "ig_reels_avg_watch_time": 20849
+      }
+    },
+    {
+      "id": "2026-W52/2-kawasaki-h2-supercharger",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "e726LM9tEhk",
+      "postedAt": "2026-12-10T18:12:00.509Z",
+      "views": 912,
+      "extra": {
+        "avgViewPct": 61.24000000000001,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/8-yamaha-fazzio-hybrid",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18424188871085598",
+      "postedAt": "2026-12-10T18:12:06.105Z",
+      "views": 141,
+      "extra": {
+        "views": 141,
+        "reach": 121,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 23585
+      }
+    },
+    {
+      "id": "2026-W52/3-honda-beat-cbs",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "dYhW-TU_Oxs",
+      "postedAt": "2026-12-10T23:11:39.386Z",
+      "views": 437,
+      "extra": {
+        "avgViewPct": 64.45,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/9-toyota-hydrogen-corolla",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18118752647603122",
+      "postedAt": "2026-12-10T23:11:42.893Z",
+      "views": 143,
+      "extra": {
+        "views": 143,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 13012
+      }
+    },
+    {
+      "id": "2026-W52/4-bugatti-chiron-turbos",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "tgrHF78josE",
+      "postedAt": "2026-12-11T19:11:44.795Z",
+      "views": 1083,
+      "extra": {
+        "avgViewPct": 85.32,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/10-subaru-eyesight",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17882341680568020",
+      "postedAt": "2026-12-11T19:11:48.470Z",
+      "views": 119,
+      "extra": {
+        "views": 119,
+        "reach": 113,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8529
+      }
+    },
+    {
+      "id": "2026-W52/5-yamaha-nmax-vva",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "1QpFiRG6CWw",
+      "postedAt": "2026-12-11T23:11:49.272Z",
+      "views": 1075,
+      "extra": {
+        "avgViewPct": 64.6,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/11-ferrari-296-hot-v",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18383252320246349",
+      "postedAt": "2026-12-11T23:11:53.467Z",
+      "views": 2,
+      "extra": {
+        "views": 2,
+        "reach": 2,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 16080
+      }
+    },
+    {
+      "id": "2026-W52/6-volvo-pedestrian-airbag",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "aBv3oy2z5Mg",
+      "postedAt": "2026-12-12T18:11:43.330Z",
+      "views": 977,
+      "extra": {
+        "avgViewPct": 54.09,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/12-toyota-zenix-atkinson",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18098625329172025",
+      "postedAt": "2026-12-12T18:11:46.779Z",
+      "views": 1261,
+      "extra": {
+        "views": 1261,
+        "reach": 1093,
+        "saved": 3,
+        "shares": 1,
+        "ig_reels_avg_watch_time": 14548
+      }
+    },
+    {
+      "id": "2026-W52/7-chevy-v8-one-cylinder",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "vRShyTMCABQ",
+      "postedAt": "2026-12-12T23:12:04.360Z",
+      "views": 2018,
+      "extra": {
+        "avgViewPct": 78.93,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/13-honda-smart-key",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18083291624729352",
+      "postedAt": "2026-12-12T23:12:07.004Z",
+      "views": 131,
+      "extra": {
+        "views": 131,
+        "reach": 114,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12023
+      }
+    },
+    {
+      "id": "2026-W52/8-yamaha-fazzio-hybrid",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "rOg5BvMZRT8",
+      "postedAt": "2026-12-13T18:11:49.475Z",
+      "views": 597,
+      "extra": {
+        "avgViewPct": 59.870000000000005,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/14-porsche-911-vtg",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17992141217878314",
+      "postedAt": "2026-12-13T18:11:53.282Z",
+      "views": 128,
+      "extra": {
+        "views": 128,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9182
+      }
+    },
+    {
+      "id": "2026-W52/9-toyota-hydrogen-corolla",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "Uma9THczXL4",
+      "postedAt": "2026-12-13T23:11:47.095Z",
+      "views": 1223,
+      "extra": {
+        "avgViewPct": 60.96,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W53/1-kawasaki-zx25r-four-cylinder",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18489635521118676",
+      "postedAt": "2026-12-13T23:11:51.526Z",
+      "views": 138,
+      "extra": {
+        "views": 138,
+        "reach": 112,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11862
+      }
+    },
+    {
+      "id": "2026-W52/10-subaru-eyesight",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "AiJ19NZ3rRY",
+      "postedAt": "2026-12-14T18:11:45.995Z",
+      "views": 256,
+      "extra": {
+        "avgViewPct": 71.81,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/2-bmw-s1000rr-shiftcam",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18397368226224009",
+      "postedAt": "2026-12-14T18:11:50.038Z",
+      "views": 1382,
+      "extra": {
+        "views": 1382,
+        "reach": 1185,
+        "saved": 2,
+        "shares": 13,
+        "ig_reels_avg_watch_time": 16197
+      }
+    },
+    {
+      "id": "2026-W52/11-ferrari-296-hot-v",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "4-PWdcIb6Sw",
+      "postedAt": "2026-12-14T23:11:44.485Z",
+      "views": 1045,
+      "extra": {
+        "avgViewPct": 65.35,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W53/3-honda-super-cub-centrifugal-clutch",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18253770070313542",
+      "postedAt": "2026-12-14T23:11:49.996Z",
+      "views": 154,
+      "extra": {
+        "views": 154,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 88132
+      }
+    },
+    {
+      "id": "2026-W52/12-toyota-zenix-atkinson",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "PoJoNEMAZfc",
+      "postedAt": "2026-12-15T19:11:49.850Z",
+      "views": 847,
+      "extra": {
+        "avgViewPct": 68.27,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/4-toyota-raize-turbo-1-0",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18102324314110455",
+      "postedAt": "2026-12-15T19:11:54.823Z",
+      "views": 326,
+      "extra": {
+        "views": 326,
+        "reach": 279,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 39249
+      }
+    },
+    {
+      "id": "2026-W52/13-honda-smart-key",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "LL3x2AxeN6U",
+      "postedAt": "2026-12-15T23:11:33.854Z",
+      "views": 492,
+      "extra": {
+        "avgViewPct": 57.52,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/5-suzuki-ertiga-hybrid-isg",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17983550118158686",
+      "postedAt": "2026-12-15T23:11:37.493Z",
+      "views": 117,
+      "extra": {
+        "views": 117,
+        "reach": 108,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 13092
+      }
+    },
+    {
+      "id": "2026-W52/14-porsche-911-vtg",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "2QcFidSmNm4",
+      "postedAt": "2026-12-16T18:12:58.155Z",
+      "views": 1068,
+      "extra": {
+        "avgViewPct": 58.660000000000004,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/6-ford-model-t-three-pedals",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18119349995157800",
+      "postedAt": "2026-12-16T18:13:02.799Z",
+      "views": 336,
+      "extra": {
+        "views": 336,
+        "reach": 287,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11286
+      }
+    },
+    {
+      "id": "2026-W53/1-kawasaki-zx25r-four-cylinder",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "zK0FiqK3kgk",
+      "postedAt": "2026-12-16T23:11:34.906Z",
+      "views": 1212,
+      "extra": {
+        "avgViewPct": 91.52,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W53/7-toyota-d4s-two-injectors",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18141665593730143",
+      "postedAt": "2026-12-16T23:11:38.953Z",
+      "views": 117,
+      "extra": {
+        "views": 117,
+        "reach": 110,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8514
+      }
+    },
+    {
+      "id": "2026-W53/2-bmw-s1000rr-shiftcam",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "mTAvRXKx3YU",
+      "postedAt": "2026-12-17T18:12:16.821Z",
+      "views": 610,
+      "extra": {
+        "avgViewPct": 45.79,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W53/8-honda-vario-160-four-valves",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18393552436238529",
+      "postedAt": "2026-12-17T18:12:21.100Z",
+      "views": 126,
+      "extra": {
+        "views": 126,
+        "reach": 111,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 7773
+      }
+    },
+    {
+      "id": "2026-W53/3-honda-super-cub-centrifugal-clutch",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "5aijc4ne7zo",
+      "postedAt": "2026-12-17T23:11:44.587Z",
+      "views": 1412,
+      "extra": {
+        "avgViewPct": 97.22,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/9-lexus-lfa-digital-rev-counter",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18085084523384728",
+      "postedAt": "2026-12-17T23:11:48.320Z",
+      "views": 674,
+      "extra": {
+        "views": 674,
+        "reach": 1194,
+        "saved": 2,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 18795
+      }
+    },
+    {
+      "id": "2026-W53/4-toyota-raize-turbo-1-0",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "lfs6IPs5tWA",
+      "postedAt": "2026-12-18T18:12:04.599Z",
+      "views": 568,
+      "extra": {
+        "avgViewPct": 61.6,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/10-vespa-body-is-the-frame",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18662328592039128",
+      "postedAt": "2026-12-18T18:12:08.773Z",
+      "views": 139,
+      "extra": {
+        "views": 139,
+        "reach": 129,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9821
+      }
+    },
+    {
+      "id": "2026-W53/5-suzuki-ertiga-hybrid-isg",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "_pgx9PaJo7o",
+      "postedAt": "2026-12-18T22:24:38.707Z",
+      "views": 220,
+      "extra": {
+        "avgViewPct": 56.13,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/11-harley-v-twin-uneven-firing",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18127950835944038",
+      "postedAt": "2026-12-18T23:11:55.238Z",
+      "views": 1507,
+      "extra": {
+        "views": 1507,
+        "reach": 1191,
+        "saved": 3,
+        "shares": 1,
+        "ig_reels_avg_watch_time": 14944
+      }
+    },
+    {
+      "id": "2026-W53/6-ford-model-t-three-pedals",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "9rZhV0YYRCM",
+      "postedAt": "2026-12-19T17:51:37.773Z",
+      "views": 432,
+      "extra": {
+        "avgViewPct": 52.5,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W53/12-honda-esp-roller-rocker",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "18107846879395599",
+      "postedAt": "2026-12-19T17:51:42.250Z",
+      "views": 132,
+      "extra": {
+        "views": 132,
+        "reach": 121,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 6303
+      }
+    },
+    {
+      "id": "2026-W53/7-toyota-d4s-two-injectors",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "96IntkeKxg4",
+      "postedAt": "2026-12-19T23:12:08.543Z",
+      "views": 612,
+      "extra": {
+        "avgViewPct": 47.73,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/13-mini-transverse-engine-gearbox-in-sump",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17939137128146968",
+      "postedAt": "2026-12-19T23:12:11.935Z",
+      "views": 151,
+      "extra": {
+        "views": 151,
+        "reach": 130,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9496
+      }
+    },
+    {
+      "id": "2026-W53/8-honda-vario-160-four-valves",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "pJOZDlz7w0s",
+      "postedAt": "2026-12-20T18:12:02.290Z",
+      "views": 459,
+      "extra": {
+        "avgViewPct": 40.73,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/14-toyota-fortuner-common-rail-2200-bar",
+      "lang": "en",
+      "platform": "instagram",
+      "mediaId": "17910726864602350",
+      "postedAt": "2026-12-20T18:12:07.430Z",
+      "views": 127,
+      "extra": {
+        "views": 127,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 6217
+      }
+    },
+    {
+      "id": "2026-W53/9-lexus-lfa-digital-rev-counter",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "dqX2WYs7SGg",
+      "postedAt": "2026-12-20T23:11:54.067Z",
+      "views": 1232,
+      "extra": {
+        "avgViewPct": 86.44,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W53/10-vespa-body-is-the-frame",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "a_-YkPwhcS0",
+      "postedAt": "2026-12-21T18:11:48.763Z",
+      "views": 293,
+      "extra": {
+        "avgViewPct": 51.24999999999999,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/11-harley-v-twin-uneven-firing",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "TkGMeIDKk20",
+      "postedAt": "2026-12-21T23:12:25.393Z",
+      "views": 1457,
+      "extra": {
+        "avgViewPct": 92.76,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W53/12-honda-esp-roller-rocker",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "bXxVna6BLfY",
+      "postedAt": "2026-12-22T18:11:50.050Z",
+      "views": 345,
+      "extra": {
+        "avgViewPct": 52.86,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/13-mini-transverse-engine-gearbox-in-sump",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "yex0K5Bb5_Y",
+      "postedAt": "2026-12-22T23:11:58.327Z",
+      "views": 1153,
+      "extra": {
+        "avgViewPct": 94.22,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/14-toyota-fortuner-common-rail-2200-bar",
+      "lang": "en",
+      "platform": "youtube",
+      "mediaId": "fYQ5B-Fv33k",
+      "postedAt": "2026-12-23T18:11:51.463Z",
+      "views": 248,
+      "extra": {
+        "avgViewPct": 48.55,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W47/1-wifi",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "1Aj3Ps24nYo",
+      "postedAt": "2026-11-17T14:12:46.096Z",
+      "views": 0,
+      "extra": {
+        "avgViewPct": 0,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W47/1-four-stroke",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18130960438905363",
+      "postedAt": "2026-11-17T21:41:32.609Z",
+      "views": 1251,
+      "extra": {
+        "views": 1251,
+        "reach": 1071,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 25958
+      }
+    },
+    {
+      "id": "2026-W47/1-four-stroke",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "Cfy8dvfsWCs",
+      "postedAt": "2026-11-18T15:26:43.169Z",
+      "views": 2,
+      "extra": {
+        "avgViewPct": 7.51,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W48/1-turbo",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18137519230598113",
+      "postedAt": "2026-11-18T16:30:57.137Z",
+      "views": 153,
+      "extra": {
+        "views": 153,
+        "reach": 132,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 14878
+      }
+    },
+    {
+      "id": "2026-W48/2-spark-plug",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18110046785367678",
+      "postedAt": "2026-11-18T16:35:43.386Z",
+      "views": 143,
+      "extra": {
+        "views": 143,
+        "reach": 133,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11146
+      }
+    },
+    {
+      "id": "2026-W48/1-turbo",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "BYWAFnOiKKI",
+      "postedAt": "2026-11-19T13:50:48.970Z",
+      "views": 3,
+      "extra": {
+        "avgViewPct": 0,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W48/3-clutch",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18084938345414404",
+      "postedAt": "2026-11-20T00:52:36.152Z",
+      "views": 140,
+      "extra": {
+        "views": 140,
+        "reach": 133,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12054
+      }
+    },
+    {
+      "id": "2026-W48/2-spark-plug",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "CPc4ZgnSVm8",
+      "postedAt": "2026-11-20T12:24:32.236Z",
+      "views": 4,
+      "extra": {
+        "avgViewPct": 7.2700000000000005,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W48/4-flywheel",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18105383096529931",
+      "postedAt": "2026-11-20T12:38:33.244Z",
+      "views": 133,
+      "extra": {
+        "views": 133,
+        "reach": 124,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9197
+      }
+    },
+    {
+      "id": "2026-W48/5-diesel",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18135446677881991",
+      "postedAt": "2026-11-21T11:43:10.476Z",
+      "views": 120,
+      "extra": {
+        "views": 120,
+        "reach": 110,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12660
+      }
+    },
+    {
+      "id": "2026-W48/3-clutch",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "U3cJvy7Mlvw",
+      "postedAt": "2026-11-21T14:40:07.365Z",
+      "views": 1231,
+      "extra": {
+        "avgViewPct": 59.53000000000001,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W48/6-differential",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18206650918377602",
+      "postedAt": "2026-11-21T14:40:12.826Z",
+      "views": 109,
+      "extra": {
+        "views": 109,
+        "reach": 105,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 3582
+      }
+    },
+    {
+      "id": "2026-W48/7-two-stroke",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17983152531068192",
+      "postedAt": "2026-11-22T07:25:54.307Z",
+      "views": 135,
+      "extra": {
+        "views": 135,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 23429
+      }
+    },
+    {
+      "id": "2026-W48/4-flywheel",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "nGP-bFscOZY",
+      "postedAt": "2026-11-22T14:36:28.716Z",
+      "views": 1352,
+      "extra": {
+        "avgViewPct": 44.72,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W49/1-v8-fires",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17999932560014588",
+      "postedAt": "2026-11-23T05:12:23.068Z",
+      "views": 132,
+      "extra": {
+        "views": 132,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11525
+      }
+    },
+    {
+      "id": "2026-W48/5-diesel",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "vLJZM9Pw8Fw",
+      "postedAt": "2026-11-23T13:17:41.526Z",
+      "views": 1507,
+      "extra": {
+        "avgViewPct": 82.68,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W49/2-injector",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18107856020531585",
+      "postedAt": "2026-11-23T13:17:45.185Z",
+      "views": 136,
+      "extra": {
+        "views": 136,
+        "reach": 126,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11179
+      }
+    },
+    {
+      "id": "2026-W49/3-disc-brake",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18349017010259443",
+      "postedAt": "2026-11-24T05:11:48.580Z",
+      "views": 122,
+      "extra": {
+        "views": 122,
+        "reach": 115,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 13032
+      }
+    },
+    {
+      "id": "2026-W48/6-differential",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "gQkbLdyj7lk",
+      "postedAt": "2026-11-24T13:20:46.793Z",
+      "views": 1356,
+      "extra": {
+        "avgViewPct": 51.800000000000004,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/4-valve-timing",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18144469576616952",
+      "postedAt": "2026-11-24T13:20:51.734Z",
+      "views": 142,
+      "extra": {
+        "views": 142,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 14736
+      }
+    },
+    {
+      "id": "2026-W49/5-oil-pump",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18117303122622205",
+      "postedAt": "2026-11-25T05:12:02.119Z",
+      "views": 130,
+      "extra": {
+        "views": 130,
+        "reach": 110,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 16282
+      }
+    },
+    {
+      "id": "2026-W48/7-two-stroke",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "cnQEtLNVzvs",
+      "postedAt": "2026-11-25T13:11:50.227Z",
+      "views": 1353,
+      "extra": {
+        "avgViewPct": 74.67,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/6-abs",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17999327976019934",
+      "postedAt": "2026-11-25T13:11:54.728Z",
+      "views": 117,
+      "extra": {
+        "views": 117,
+        "reach": 108,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 10736
+      }
+    },
+    {
+      "id": "2026-W49/1-v8-fires",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "1AVVoY0_WXU",
+      "postedAt": "2026-11-25T13:27:18.555Z",
+      "views": 1355,
+      "extra": {
+        "avgViewPct": 125.71,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W49/2-injector",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "-JeXo3cn4m4",
+      "postedAt": "2026-11-26T05:12:11.002Z",
+      "views": 1317,
+      "extra": {
+        "avgViewPct": 42.02,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/7-engine-knock",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18079413779718944",
+      "postedAt": "2026-11-26T05:12:15.007Z",
+      "views": 144,
+      "extra": {
+        "views": 144,
+        "reach": 133,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 10516
+      }
+    },
+    {
+      "id": "2026-W49/3-disc-brake",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "Fz-gReyMo4k",
+      "postedAt": "2026-11-26T13:11:49.303Z",
+      "views": 1350,
+      "extra": {
+        "avgViewPct": 49.82,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W49/8-wankel",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18129382423990745",
+      "postedAt": "2026-11-26T13:11:53.923Z",
+      "views": 179,
+      "extra": {
+        "views": 179,
+        "reach": 145,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 62608
+      }
+    },
+    {
+      "id": "2026-W49/4-valve-timing",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "Ht4yz6Wisuw",
+      "postedAt": "2026-11-27T05:11:34.752Z",
+      "views": 1282,
+      "extra": {
+        "avgViewPct": 60.01,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/9-cam-ratio",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18067853183717176",
+      "postedAt": "2026-11-27T05:11:39.665Z",
+      "views": 131,
+      "extra": {
+        "views": 131,
+        "reach": 111,
+        "saved": 0,
+        "shares": 1,
+        "ig_reels_avg_watch_time": 10437
+      }
+    },
+    {
+      "id": "2026-W49/5-oil-pump",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "asTXas7dRnY",
+      "postedAt": "2026-11-27T13:11:34.813Z",
+      "views": 1500,
+      "extra": {
+        "avgViewPct": 39.02,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/10-suspension-damper",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18099428972668537",
+      "postedAt": "2026-11-27T13:11:40.579Z",
+      "views": 135,
+      "extra": {
+        "views": 135,
+        "reach": 121,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 13452
+      }
+    },
+    {
+      "id": "2026-W49/6-abs",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "xF62JQDvPzs",
+      "postedAt": "2026-11-28T05:11:40.836Z",
+      "views": 1325,
+      "extra": {
+        "avgViewPct": 36.25,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/11-starter-motor",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18117403394168161",
+      "postedAt": "2026-11-28T05:11:44.219Z",
+      "views": 151,
+      "extra": {
+        "views": 151,
+        "reach": 134,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 15984
+      }
+    },
+    {
+      "id": "2026-W49/7-engine-knock",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "p6UOeHc2UG8",
+      "postedAt": "2026-11-28T13:12:03.913Z",
+      "views": 1284,
+      "extra": {
+        "avgViewPct": 53.290000000000006,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W49/12-catalytic-converter",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17875621956645173",
+      "postedAt": "2026-11-28T13:12:06.688Z",
+      "views": 178,
+      "extra": {
+        "views": 178,
+        "reach": 158,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11568
+      }
+    },
+    {
+      "id": "2026-W49/8-wankel",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "vTzN60jwHaU",
+      "postedAt": "2026-11-29T05:11:36.629Z",
+      "views": 1605,
+      "extra": {
+        "avgViewPct": 73.9,
+        "subsGained": 3
+      }
+    },
+    {
+      "id": "2026-W49/13-brake-fade",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18003140094049282",
+      "postedAt": "2026-11-29T05:11:40.747Z",
+      "views": 144,
+      "extra": {
+        "views": 144,
+        "reach": 131,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 13504
+      }
+    },
+    {
+      "id": "2026-W49/9-cam-ratio",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "36gOVHJX9WM",
+      "postedAt": "2026-11-29T13:12:16.621Z",
+      "views": 1238,
+      "extra": {
+        "avgViewPct": 68.9,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W49/14-thermostat",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18117382718145225",
+      "postedAt": "2026-11-29T13:12:20.994Z",
+      "views": 151,
+      "extra": {
+        "views": 151,
+        "reach": 128,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 26948
+      }
+    },
+    {
+      "id": "2026-W49/10-suspension-damper",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "jhAJxEP5HkY",
+      "postedAt": "2026-11-30T05:11:47.644Z",
+      "views": 1436,
+      "extra": {
+        "avgViewPct": 52.83,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W50/1-honda-idle-stop",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18121590400967251",
+      "postedAt": "2026-11-30T05:11:50.865Z",
+      "views": 1607,
+      "extra": {
+        "views": 1607,
+        "reach": 1212,
+        "saved": 3,
+        "shares": 1,
+        "ig_reels_avg_watch_time": 28634
+      }
+    },
+    {
+      "id": "2026-W49/11-starter-motor",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "mLsZBn27-Ag",
+      "postedAt": "2026-11-30T13:11:39.832Z",
+      "views": 1145,
+      "extra": {
+        "avgViewPct": 65.23,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/1-mazda-skyactiv-x",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18006308513809312",
+      "postedAt": "2026-11-30T13:11:43.028Z",
+      "views": 146,
+      "extra": {
+        "views": 146,
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 15175
+      }
+    },
+    {
+      "id": "2026-W49/12-catalytic-converter",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "qNfpqTJaxDI",
+      "postedAt": "2026-12-01T05:11:36.662Z",
+      "views": 1226,
+      "extra": {
+        "avgViewPct": 37.55,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/2-honda-offset-cylinder",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17919871038494113",
+      "postedAt": "2026-12-01T05:11:40.501Z",
+      "views": 5418,
+      "extra": {
+        "views": 5418,
+        "reach": 4039,
+        "saved": 21,
+        "shares": 5,
+        "ig_reels_avg_watch_time": 30331
+      }
+    },
+    {
+      "id": "2026-W49/13-brake-fade",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "4Bags3VUj7g",
+      "postedAt": "2026-12-01T13:11:39.924Z",
+      "views": 1028,
+      "extra": {
+        "avgViewPct": 46.31,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/3-mercedes-presafe-sound",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18138122272780239",
+      "postedAt": "2026-12-01T13:11:43.317Z",
+      "views": 1455,
+      "extra": {
+        "views": 1455,
+        "reach": 1194,
+        "saved": 1,
+        "shares": 1,
+        "ig_reels_avg_watch_time": 21608
+      }
+    },
+    {
+      "id": "2026-W49/14-thermostat",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "gj8O56kKf90",
+      "postedAt": "2026-12-02T05:11:44.571Z",
+      "views": 1244,
+      "extra": {
+        "avgViewPct": 71.88,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/4-yamaha-nmax-diasil",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17974698506961207",
+      "postedAt": "2026-12-02T05:11:48.589Z",
+      "views": 1669,
+      "extra": {
+        "views": 1669,
+        "reach": 1337,
+        "saved": 2,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 20857
+      }
+    },
+    {
+      "id": "2026-W50/1-honda-idle-stop",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "jou_c4sMbwI",
+      "postedAt": "2026-12-02T13:13:08.057Z",
+      "views": 3516,
+      "extra": {
+        "avgViewPct": 103.77000000000001,
+        "subsGained": 3
+      }
+    },
+    {
+      "id": "2026-W51/5-honda-goldwing-airbag",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18017324429777966",
+      "postedAt": "2026-12-02T13:13:12.172Z",
+      "views": 143,
+      "extra": {
+        "views": 143,
+        "reach": 132,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12159
+      }
+    },
+    {
+      "id": "2026-W51/1-mazda-skyactiv-x",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "jJr1-YazNoE",
+      "postedAt": "2026-12-03T05:11:53.677Z",
+      "views": 3453,
+      "extra": {
+        "avgViewPct": 79.38,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W51/6-ducati-desmo",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18126948062516720",
+      "postedAt": "2026-12-03T05:11:57.890Z",
+      "views": 1336,
+      "extra": {
+        "views": 1336,
+        "reach": 1136,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 16552
+      }
+    },
+    {
+      "id": "2026-W51/2-honda-offset-cylinder",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "Y9qYIJSjg0U",
+      "postedAt": "2026-12-03T13:11:49.036Z",
+      "views": 1854,
+      "extra": {
+        "avgViewPct": 78.39,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/7-koenigsegg-freevalve",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18222744466348838",
+      "postedAt": "2026-12-03T13:11:53.526Z",
+      "views": 150,
+      "extra": {
+        "views": 150,
+        "reach": 129,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12824
+      }
+    },
+    {
+      "id": "2026-W51/3-mercedes-presafe-sound",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "Fy8shvBywYM",
+      "postedAt": "2026-12-04T05:11:45.016Z",
+      "views": 1663,
+      "extra": {
+        "avgViewPct": 52.92,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/8-yamaha-crossplane",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18137049118771635",
+      "postedAt": "2026-12-04T05:11:48.340Z",
+      "views": 1514,
+      "extra": {
+        "views": 1514,
+        "reach": 1184,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 24148
+      }
+    },
+    {
+      "id": "2026-W51/4-yamaha-nmax-diasil",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "fyEFuUlsiOI",
+      "postedAt": "2026-12-04T13:11:52.656Z",
+      "views": 1234,
+      "extra": {
+        "avgViewPct": 80.19,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/9-honda-vario-cvt",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18184100320448820",
+      "postedAt": "2026-12-04T13:11:56.740Z",
+      "views": 143,
+      "extra": {
+        "views": 143,
+        "reach": 121,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9866
+      }
+    },
+    {
+      "id": "2026-W51/5-honda-goldwing-airbag",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "wsFoMl-wyd4",
+      "postedAt": "2026-12-05T05:11:42.609Z",
+      "views": 1133,
+      "extra": {
+        "avgViewPct": 50.95,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/10-volvo-pretensioner",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17916640260591084",
+      "postedAt": "2026-12-05T05:11:46.717Z",
+      "views": 142,
+      "extra": {
+        "views": 142,
+        "reach": 132,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12793
+      }
+    },
+    {
+      "id": "2026-W51/6-ducati-desmo",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "0AtPRFnXh10",
+      "postedAt": "2026-12-05T13:11:40.497Z",
+      "views": 1254,
+      "extra": {
+        "avgViewPct": 76.76,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/11-nissan-vc-turbo",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18657159154029648",
+      "postedAt": "2026-12-05T13:11:44.247Z",
+      "views": 1340,
+      "extra": {
+        "views": 1340,
+        "reach": 1036,
+        "saved": 5,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 20466
+      }
+    },
+    {
+      "id": "2026-W51/7-koenigsegg-freevalve",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "WV3wZ3PytTQ",
+      "postedAt": "2026-12-06T05:11:48.035Z",
+      "views": 1189,
+      "extra": {
+        "avgViewPct": 52.23,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W51/12-subaru-boxer",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18118191782162151",
+      "postedAt": "2026-12-06T05:11:52.065Z",
+      "views": 1573,
+      "extra": {
+        "views": 1573,
+        "reach": 1253,
+        "saved": 3,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 19178
+      }
+    },
+    {
+      "id": "2026-W51/8-yamaha-crossplane",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "TGlCbw2EGDg",
+      "postedAt": "2026-12-06T13:11:41.003Z",
+      "views": 1519,
+      "extra": {
+        "avgViewPct": 58.099999999999994,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W51/13-ktm-cornering-abs",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18428441506159481",
+      "postedAt": "2026-12-06T13:11:45.066Z",
+      "views": 172,
+      "extra": {
+        "views": 172,
+        "reach": 134,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 20558
+      }
+    },
+    {
+      "id": "2026-W51/9-honda-vario-cvt",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "fOfqTcXNrGM",
+      "postedAt": "2026-12-07T05:11:41.807Z",
+      "views": 1539,
+      "extra": {
+        "avgViewPct": 61.04999999999999,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W51/14-honda-oval-piston",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18136254904707258",
+      "postedAt": "2026-12-07T05:11:45.993Z",
+      "views": 2133,
+      "extra": {
+        "views": 2133,
+        "reach": 1709,
+        "saved": 2,
+        "shares": 3,
+        "ig_reels_avg_watch_time": 20794
+      }
+    },
+    {
+      "id": "2026-W51/10-volvo-pretensioner",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "Bv0TY1CmCXE",
+      "postedAt": "2026-12-07T13:11:46.320Z",
+      "views": 1094,
+      "extra": {
+        "avgViewPct": 105.61,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/1-honda-acg-starter",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18035214074863784",
+      "postedAt": "2026-12-07T13:11:51.637Z",
+      "views": 1287,
+      "extra": {
+        "views": 1287,
+        "reach": 1081,
+        "saved": 4,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 28985
+      }
+    },
+    {
+      "id": "2026-W51/11-nissan-vc-turbo",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "j3GVGWZrG4c",
+      "postedAt": "2026-12-08T05:11:53.694Z",
+      "views": 1139,
+      "extra": {
+        "avgViewPct": 55.16,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W52/2-kawasaki-h2-supercharger",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18153315796564033",
+      "postedAt": "2026-12-08T05:11:58.446Z",
+      "views": 147,
+      "extra": {
+        "views": 147,
+        "reach": 113,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 19404
+      }
+    },
+    {
+      "id": "2026-W51/12-subaru-boxer",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "NXiIDb9TRwY",
+      "postedAt": "2026-12-08T13:11:46.331Z",
+      "views": 1239,
+      "extra": {
+        "avgViewPct": 80.89,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/3-honda-beat-cbs",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18124474489971601",
+      "postedAt": "2026-12-08T13:11:51.870Z",
+      "views": 566,
+      "extra": {
+        "views": 566,
+        "reach": 489,
+        "saved": 0,
+        "shares": 1,
+        "ig_reels_avg_watch_time": 15400
+      }
+    },
+    {
+      "id": "2026-W51/13-ktm-cornering-abs",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "gnKyvGDcysE",
+      "postedAt": "2026-12-09T05:11:45.920Z",
+      "views": 1756,
+      "extra": {
+        "avgViewPct": 61.31999999999999,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/4-bugatti-chiron-turbos",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17940919290406320",
+      "postedAt": "2026-12-09T05:11:49.916Z",
+      "views": 371,
+      "extra": {
+        "views": 371,
+        "reach": 312,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 17862
+      }
+    },
+    {
+      "id": "2026-W51/14-honda-oval-piston",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "vBGlD50XO0Q",
+      "postedAt": "2026-12-09T13:11:51.706Z",
+      "views": 1701,
+      "extra": {
+        "avgViewPct": 73.67,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/5-yamaha-nmax-vva",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17982323652152961",
+      "postedAt": "2026-12-09T13:11:56.887Z",
+      "views": 147,
+      "extra": {
+        "views": 147,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 11114
+      }
+    },
+    {
+      "id": "2026-W52/1-honda-acg-starter",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "nsDKYvSpnPs",
+      "postedAt": "2026-12-10T05:12:14.728Z",
+      "views": 2150,
+      "extra": {
+        "avgViewPct": 64.49,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W52/6-volvo-pedestrian-airbag",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18156338917474203",
+      "postedAt": "2026-12-10T05:12:17.930Z",
+      "views": 149,
+      "extra": {
+        "views": 149,
+        "reach": 127,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 13767
+      }
+    },
+    {
+      "id": "2026-W52/2-kawasaki-h2-supercharger",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "MgMmeqBfXe8",
+      "postedAt": "2026-12-10T13:11:48.335Z",
+      "views": 28,
+      "extra": {
+        "avgViewPct": 48.8,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/7-chevy-v8-one-cylinder",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17960289066288730",
+      "postedAt": "2026-12-10T13:11:52.139Z",
+      "views": 1551,
+      "extra": {
+        "views": 1551,
+        "reach": 1271,
+        "saved": 4,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 19849
+      }
+    },
+    {
+      "id": "2026-W52/3-honda-beat-cbs",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "DsPjlbqkpxA",
+      "postedAt": "2026-12-11T05:11:45.412Z",
+      "views": 1082,
+      "extra": {
+        "avgViewPct": 48.4,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/8-yamaha-fazzio-hybrid",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18132416327490486",
+      "postedAt": "2026-12-11T05:11:49.651Z",
+      "views": 167,
+      "extra": {
+        "views": 167,
+        "reach": 132,
+        "saved": 1,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 17425
+      }
+    },
+    {
+      "id": "2026-W52/4-bugatti-chiron-turbos",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "rU8vxzyPmy4",
+      "postedAt": "2026-12-11T13:11:52.913Z",
+      "views": 1107,
+      "extra": {
+        "avgViewPct": 123.29,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/9-toyota-hydrogen-corolla",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18096172097229734",
+      "postedAt": "2026-12-11T13:11:57.030Z",
+      "views": 140,
+      "extra": {
+        "views": 140,
+        "reach": 124,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 15147
+      }
+    },
+    {
+      "id": "2026-W52/5-yamaha-nmax-vva",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "yKDJ-IRqiLw",
+      "postedAt": "2026-12-12T05:11:43.811Z",
+      "views": 1206,
+      "extra": {
+        "avgViewPct": 104.71999999999998,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/10-subaru-eyesight",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18125656885969144",
+      "postedAt": "2026-12-12T05:11:47.026Z",
+      "views": 141,
+      "extra": {
+        "views": 141,
+        "reach": 125,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 18528
+      }
+    },
+    {
+      "id": "2026-W52/6-volvo-pedestrian-airbag",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "azGTp8dLfZQ",
+      "postedAt": "2026-12-12T13:12:10.152Z",
+      "views": 1065,
+      "extra": {
+        "avgViewPct": 54.459999999999994,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/11-ferrari-296-hot-v",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18124197046976073",
+      "postedAt": "2026-12-12T13:12:14.990Z",
+      "views": 133,
+      "extra": {
+        "views": 133,
+        "reach": 114,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 15736
+      }
+    },
+    {
+      "id": "2026-W52/7-chevy-v8-one-cylinder",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "bSWMX_aZ-5Q",
+      "postedAt": "2026-12-13T05:12:09.277Z",
+      "views": 1618,
+      "extra": {
+        "avgViewPct": 64.47,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W52/12-toyota-zenix-atkinson",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18121732004006646",
+      "postedAt": "2026-12-13T05:12:11.965Z",
+      "views": 1515,
+      "extra": {
+        "views": 1515,
+        "reach": 1251,
+        "saved": 5,
+        "shares": 1,
+        "ig_reels_avg_watch_time": 24153
+      }
+    },
+    {
+      "id": "2026-W52/8-yamaha-fazzio-hybrid",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "CDS9jKKR8sk",
+      "postedAt": "2026-12-13T13:11:44.834Z",
+      "views": 1691,
+      "extra": {
+        "avgViewPct": 68.21,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W52/13-honda-smart-key",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18207199939328314",
+      "postedAt": "2026-12-13T13:11:49.589Z",
+      "views": 1264,
+      "extra": {
+        "views": 1264,
+        "reach": 1092,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 18256
+      }
+    },
+    {
+      "id": "2026-W52/9-toyota-hydrogen-corolla",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "ZYnhIMy0-VI",
+      "postedAt": "2026-12-14T05:11:40.688Z",
+      "views": 1329,
+      "extra": {
+        "avgViewPct": 57.78,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W52/14-porsche-911-vtg",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18254708878314129",
+      "postedAt": "2026-12-14T07:11:51.039Z",
+      "views": 1312,
+      "extra": {
+        "views": 1312,
+        "reach": 1112,
+        "saved": 2,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 21162
+      }
+    },
+    {
+      "id": "2026-W52/10-subaru-eyesight",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "2kazh8nRnNA",
+      "postedAt": "2026-12-14T13:11:41.833Z",
+      "views": 984,
+      "extra": {
+        "avgViewPct": 44.86,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/1-kawasaki-zx25r-four-cylinder",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18208739809378740",
+      "postedAt": "2026-12-14T13:11:46.356Z",
+      "views": 140,
+      "extra": {
+        "views": 140,
+        "reach": 110,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 17204
+      }
+    },
+    {
+      "id": "2026-W52/11-ferrari-296-hot-v",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "8bndxcfqwgY",
+      "postedAt": "2026-12-15T05:11:52.313Z",
+      "views": 1148,
+      "extra": {
+        "avgViewPct": 59.31000000000001,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/2-bmw-s1000rr-shiftcam",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18092867213298037",
+      "postedAt": "2026-12-15T05:11:56.144Z",
+      "views": 143,
+      "extra": {
+        "views": 143,
+        "reach": 123,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 14713
+      }
+    },
+    {
+      "id": "2026-W52/12-toyota-zenix-atkinson",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "dVxulyXi3Cg",
+      "postedAt": "2026-12-15T13:11:46.194Z",
+      "views": 1291,
+      "extra": {
+        "avgViewPct": 100.88999999999999,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/3-honda-super-cub-centrifugal-clutch",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18118022666350857",
+      "postedAt": "2026-12-15T13:11:50.819Z",
+      "views": 137,
+      "extra": {
+        "views": 137,
+        "reach": 120,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 12117
+      }
+    },
+    {
+      "id": "2026-W52/13-honda-smart-key",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "H_-OlIoyWI4",
+      "postedAt": "2026-12-16T05:11:42.991Z",
+      "views": 1187,
+      "extra": {
+        "avgViewPct": 54.730000000000004,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/4-toyota-raize-turbo-1-0",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18102254423239797",
+      "postedAt": "2026-12-16T05:11:46.176Z",
+      "views": 2010,
+      "extra": {
+        "views": 2010,
+        "reach": 1595,
+        "saved": 12,
+        "shares": 6,
+        "ig_reels_avg_watch_time": 20225
+      }
+    },
+    {
+      "id": "2026-W52/14-porsche-911-vtg",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "sR2ZA5Q1ipk",
+      "postedAt": "2026-12-16T13:11:46.311Z",
+      "views": 1056,
+      "extra": {
+        "avgViewPct": 99.33,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/5-suzuki-ertiga-hybrid-isg",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18113027681250199",
+      "postedAt": "2026-12-16T13:11:50.870Z",
+      "views": 1282,
+      "extra": {
+        "views": 1282,
+        "reach": 1063,
+        "saved": 4,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 19189
+      }
+    },
+    {
+      "id": "2026-W53/1-kawasaki-zx25r-four-cylinder",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "0erPYyvhDos",
+      "postedAt": "2026-12-17T05:11:47.881Z",
+      "views": 2085,
+      "extra": {
+        "avgViewPct": 60.199999999999996,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W53/6-ford-model-t-three-pedals",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18338681698263592",
+      "postedAt": "2026-12-17T05:11:51.850Z",
+      "views": 158,
+      "extra": {
+        "views": 158,
+        "reach": 158,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8168
+      }
+    },
+    {
+      "id": "2026-W53/2-bmw-s1000rr-shiftcam",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "Z33auGCRaEg",
+      "postedAt": "2026-12-17T13:05:39.621Z",
+      "views": 1140,
+      "extra": {
+        "avgViewPct": 57.37,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/7-toyota-d4s-two-injectors",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18230184634340726",
+      "postedAt": "2026-12-17T13:05:43.846Z",
+      "views": 138,
+      "extra": {
+        "views": 138,
+        "reach": 127,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 9700
+      }
+    },
+    {
+      "id": "2026-W53/3-honda-super-cub-centrifugal-clutch",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "JMzlXpbZ4HY",
+      "postedAt": "2026-12-18T05:11:54.873Z",
+      "views": 1343,
+      "extra": {
+        "avgViewPct": 55.87,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W53/8-honda-vario-160-four-valves",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18396058126229508",
+      "postedAt": "2026-12-18T05:11:58.859Z",
+      "views": 149,
+      "extra": {
+        "views": 149,
+        "reach": 132,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 13985
+      }
+    },
+    {
+      "id": "2026-W53/4-toyota-raize-turbo-1-0",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "icOgqsCKBsc",
+      "postedAt": "2026-12-18T12:47:05.629Z",
+      "views": 1155,
+      "extra": {
+        "avgViewPct": 72.04,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/9-lexus-lfa-digital-rev-counter",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18153022438538264",
+      "postedAt": "2026-12-18T12:47:09.792Z",
+      "views": 1309,
+      "extra": {
+        "views": 1309,
+        "reach": 1105,
+        "saved": 2,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 25459
+      }
+    },
+    {
+      "id": "2026-W53/5-suzuki-ertiga-hybrid-isg",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "1a1VgMnGLOo",
+      "postedAt": "2026-12-19T05:11:51.986Z",
+      "views": 25,
+      "extra": {
+        "avgViewPct": 49.14,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/10-vespa-body-is-the-frame",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17994954729065654",
+      "postedAt": "2026-12-19T05:11:56.620Z",
+      "views": 140,
+      "extra": {
+        "views": 140,
+        "reach": 122,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 17890
+      }
+    },
+    {
+      "id": "2026-W53/6-ford-model-t-three-pedals",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "Xc0PswyXMnM",
+      "postedAt": "2026-12-19T13:11:44.145Z",
+      "views": 1019,
+      "extra": {
+        "avgViewPct": 47.83,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/11-harley-v-twin-uneven-firing",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18110228048378957",
+      "postedAt": "2026-12-19T13:11:47.964Z",
+      "views": 171,
+      "extra": {
+        "views": 171,
+        "reach": 118,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 22566
+      }
+    },
+    {
+      "id": "2026-W53/7-toyota-d4s-two-injectors",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "OiZY_Hb70qI",
+      "postedAt": "2026-12-20T05:12:22.018Z",
+      "views": 985,
+      "extra": {
+        "avgViewPct": 49.23,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W53/12-honda-esp-roller-rocker",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17903694498682443",
+      "postedAt": "2026-12-20T05:12:25.986Z",
+      "views": 137,
+      "extra": {
+        "views": 137,
+        "reach": 117,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 14176
+      }
+    },
+    {
+      "id": "2026-W53/8-honda-vario-160-four-valves",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "uZRQEOwyng4",
+      "postedAt": "2026-12-20T13:11:49.022Z",
+      "views": 1147,
+      "extra": {
+        "avgViewPct": 47.31,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/13-mini-transverse-engine-gearbox-in-sump",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "18581795623077907",
+      "postedAt": "2026-12-20T13:11:53.659Z",
+      "views": 113,
+      "extra": {
+        "views": 113,
+        "reach": 99,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 8071
+      }
+    },
+    {
+      "id": "2026-W53/9-lexus-lfa-digital-rev-counter",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "jPLozOb-uEk",
+      "postedAt": "2026-12-21T05:11:50.838Z",
+      "views": 970,
+      "extra": {
+        "avgViewPct": 48.68,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/14-toyota-fortuner-common-rail-2200-bar",
+      "lang": "id",
+      "platform": "instagram",
+      "mediaId": "17962322907292791",
+      "postedAt": "2026-12-21T05:11:55.519Z",
+      "views": 131,
+      "extra": {
+        "views": 131,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "ig_reels_avg_watch_time": 10795
+      }
+    },
+    {
+      "id": "2026-W53/10-vespa-body-is-the-frame",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "egPGnMwaU4A",
+      "postedAt": "2026-12-21T13:11:50.362Z",
+      "views": 1079,
+      "extra": {
+        "avgViewPct": 50.029999999999994,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W53/11-harley-v-twin-uneven-firing",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "gmHPB57gRVY",
+      "postedAt": "2026-12-22T05:12:05.889Z",
+      "views": 1466,
+      "extra": {
+        "avgViewPct": 67.58,
+        "subsGained": 2
+      }
+    },
+    {
+      "id": "2026-W53/12-honda-esp-roller-rocker",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "E3pWz-7l1Mo",
+      "postedAt": "2026-12-22T13:11:51.989Z",
+      "views": 1032,
+      "extra": {
+        "avgViewPct": 71.04,
+        "subsGained": 1
+      }
+    },
+    {
+      "id": "2026-W53/13-mini-transverse-engine-gearbox-in-sump",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "n-NQfcT37UY",
+      "postedAt": "2026-12-23T05:11:46.174Z",
+      "views": 955,
+      "extra": {
+        "avgViewPct": 48.64,
+        "subsGained": 0
+      }
+    },
+    {
+      "id": "2026-W53/14-toyota-fortuner-common-rail-2200-bar",
+      "lang": "id",
+      "platform": "youtube",
+      "mediaId": "0znqm1USCe8",
+      "postedAt": "2026-12-23T13:11:39.771Z",
+      "views": 1064,
+      "extra": {
+        "avgViewPct": 99.91,
+        "subsGained": 2
+      }
+    }
+  ],
+  "competitorHits": [
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "2026 Ducati Streetfighter V2 S Review | Daily Rider",
+      "url": "https://youtu.be/b7-8EhQZR6E",
+      "views": 146322,
+      "publishedAt": "2026-12-05T13:30:21Z",
+      "likes": 2876,
+      "comments": 283,
+      "thumb": "https://i.ytimg.com/vi/b7-8EhQZR6E/maxresdefault.jpg",
+      "multiple": 80.4,
+      "engagement": 2.2
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "He paid thousands for cheat hardware VALORANT couldn't see. 💀 Then one update turned it into a paperweight.",
+      "url": "https://www.instagram.com/reel/Dg-GBBvMUHp/",
+      "views": 18836,
+      "publishedAt": "2026-12-15T13:06:01+0000",
+      "likes": 18836,
+      "comments": 357,
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/960729504_29954652137466048_824892525042548558_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=WLLoPUT8JY0Q7kNvwEQBbC5&_nc_oc=AdrwWSD4BldXSX10XvIWGH6MLLGE0eoGcjDSAN-JvuES_yNl87TzaLW9FTeiYSzU2GI&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQJVlNfSTJazLG5z9ySCAOJ2C0AX60y7En5mrJlCoaUxmJz6kT0-jTsbXZM5jKyPq6P2r6dtaazApA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXhm_1EY-dWdGObhuc2w9VMsyA-uQseKx7wxvgpYPgvXA&oe=6B3506CD",
+      "multiple": 76.6
+    },
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "Don't Let Your Motorcycle’s Suspension Destroy Itself | The Shop Manual",
+      "url": "https://youtu.be/C9-ZNs8Em78",
+      "views": 122455,
+      "publishedAt": "2026-12-19T13:30:06Z",
+      "likes": 3220,
+      "comments": 124,
+      "thumb": "https://i.ytimg.com/vi/C9-ZNs8Em78/maxresdefault.jpg",
+      "multiple": 67.3,
+      "engagement": 2.7
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "He cranked the music in this Bugatti… now put your hand on the door and feel where it's coming from. 🔊👀",
+      "url": "https://www.instagram.com/reel/DhP_ilToCx-/",
+      "views": 12999,
+      "publishedAt": "2026-12-22T11:55:23+0000",
+      "likes": 12999,
+      "comments": 37,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/958164024_1214651574572046_3537187748835291660_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=xGn8ASqwLhYQ7kNvwGE16-V&_nc_oc=Ado_oOv-ExhOX8KaQFghA7iSe0rIjVpRniTdh8edGdlFPZV5URovtd0iia5eq5cy8B8&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQLsqr7FhdtCXWpnGad-eTHAmrFKvaxVdrdIlCTelAMbyOk0LPoRCji2GgwlaL4puVkK5ngsDQOXwg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXAopCy2AQYhp2aqo5HCnB_Is90ZvryD4rBSzjhHiajLA&oe=6B34D321",
+      "multiple": 52.8
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "Watch his foot on the clutch… then follow the gear stick down to where it's supposed to connect. 🏎️👀",
+      "url": "https://www.instagram.com/reel/Dg9TmtApiUJ/",
+      "views": 11025,
+      "publishedAt": "2026-12-15T05:45:06+0000",
+      "likes": 11025,
+      "comments": 19,
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958151855_1457924449388460_4817206150945116714_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=hMWPPV1vHiUQ7kNvwEGAygb&_nc_oc=AdqAcT3cFV_GLkWhQExl0IqLcIOOrWhXSlP8VPX4vwqX5nQAgxsyWepPp-SJjtzpyrQ&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQLnpmvVf4QgEGy3QuS3x_WhkFIAq570p-EhsPeUl5XUXG1X2tT4OjV3QkwDf_qUZqTbZIa-2kdsRg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXi-HrVJgzwKcixCQdlsiauKxeGaAMsX-lHnxgyUI4rnw&oe=6B350790",
+      "multiple": 44.8
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "39 kilos. 800 horsepower. Thinner than a pizza box. ⚡🏎️ The trick is where it pushes.",
+      "url": "https://www.instagram.com/reel/Dg_oztDoYjL/",
+      "views": 10749,
+      "publishedAt": "2026-12-16T03:28:52+0000",
+      "likes": 10749,
+      "comments": 105,
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958125049_1166102422808518_3613293064524052180_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=M59x8G6BNF8Q7kNvwFr9vw-&_nc_oc=AdrdrNZIMIMw2QvqgYx73EcOSjhZQeG9ejcS06x5U03QYcb4TxZZ5Mt6grAROMT9xZU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQINrK14kIsdd30LB4RHi_8k8_OTj2eY1fCn3Hpzpn_EDu7oJC5kO9DrAyaMo0TKEhIKCimUXsO_7Q&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWQ_3D2ghzcwaS9qH2mtZDJjgEhsrjFF-nesMfykGA0uw&oe=6B34FE6D",
+      "multiple": 43.7
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "This door swings out like a normal car door… then ends up pointing at the sky. 🚪🤯",
+      "url": "https://www.instagram.com/reel/DhCb8jIz19E/",
+      "views": 9695,
+      "publishedAt": "2026-12-17T05:34:21+0000",
+      "likes": 9695,
+      "comments": 23,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/960724782_2171303666828207_4088396645310035780_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=NOT3-QqoxHUQ7kNvwFotxEi&_nc_oc=AdrVhb-Lm6_7FsuYSzwpF_MKibhgEsALk1zcQPxS2gSMUDJenB6XYQwcKjrIhHAmWB0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQK_blRR0UB4KcBZJ4HQ_QJWDBXBcHTcRTDmSvJ09-JnZeF8wB4PI3EPlsRxvsS4TVNok8byJvJMSw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXB2GYBn1p1vN47Q9EirYHayf8iDQd_-T6-I9O4gizErw&oe=6B34DD84",
+      "multiple": 39.4
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "His console thinks he's holding a controller. 🎮 He's actually aiming with a mouse.",
+      "url": "https://www.instagram.com/reel/Dg-TlX-KozD/",
+      "views": 7894,
+      "publishedAt": "2026-12-15T15:04:36+0000",
+      "likes": 7894,
+      "comments": 44,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/955797305_1645778797586824_7916337645838150844_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cI_MAymnoM8Q7kNvwGxhgaB&_nc_oc=Adr_2OGALGuI1CIvOLFZzwzyeQFmuwL3f2GNVCk-DoHw5siIJGDK1b4Ke0LtEm0k0kg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQK39o8LLwa1iOclb3aMD3FPObE10kbZatowKAcIFZTwG-zHwk19kknZRjBtRxDXJ_O1j1bjGQBx2A&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXYRkS-QQ5qAk0DattyYe3MGB-mdHjyM8Kqjsy2oIDdIQ&oe=6B34F041",
+      "multiple": 32.1
+    },
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "Best Used Motorcycles to Buy: $20k Challenge | Highside/Lowside S12E09",
+      "url": "https://youtu.be/hX6DFTb2dTo",
+      "views": 54981,
+      "publishedAt": "2026-11-28T13:30:29Z",
+      "likes": 666,
+      "comments": 176,
+      "thumb": "https://i.ytimg.com/vi/hX6DFTb2dTo/maxresdefault.jpg",
+      "multiple": 30.2,
+      "engagement": 1.5
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "He was hitting every shot in console's top lobbies… then Apex went after the console itself. 🎮🔒",
+      "url": "https://www.instagram.com/reel/DhB-pxpz2JI/",
+      "views": 4843,
+      "publishedAt": "2026-12-17T01:18:07+0000",
+      "likes": 4843,
+      "comments": 226,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/958288997_2942626482768539_7166563957256221602_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GcbZctKuWYMQ7kNvwHbmDES&_nc_oc=AdoE2sYCRPH5eMQq3onJV6M6RExqJy3CL3kBYz1lsdFbyy9ZFOHwlhT5mZkdqF47Ks0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQIAuIA_Ji6HvECbe2FUMDqJaDeScAQV_90CigBQ2g4vMtRctqr-g6EhGBJug_dPmbMWMXhz4D_YzQ&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVVfKbr1iZ-BcpdyLeLJsRS0iF078Nkuf254LhJnNktTA&oe=6B34E45D",
+      "multiple": 19.7
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "He made a new account and bought the new Call of Duty… now watch what happens when he hits play. 🔒👀",
+      "url": "https://www.instagram.com/reel/DhW5axNodQh/",
+      "views": 4430,
+      "publishedAt": "2026-12-25T04:16:41+0000",
+      "likes": 4430,
+      "comments": 173,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/961422468_1865400131451194_2939361492562001118_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=3-kJ0xmj5MUQ7kNvwEb6SFp&_nc_oc=AdoyWp7rOaolibQZDscdF7yICpQlzIPPJntlX87LhGOnv_nZt5DPFjWX_7_iQ5nvnHw&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQJ5qkIDFz5fUEM0d_W40GKwqG8EBbGbb6ZbrbbE85aU4FmUU9OFglhIRLYB8k_j5IrWRkXsVUOhHQ&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVMXmOXitXA6Ohs3jg9JONWFaYWrJCBFx7AMP-Zyx9y9g&oe=6B34F823",
+      "multiple": 18
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "One used CPU. Two owners. Only one of them cheated. 🎮🔒 Guess which one VALORANT banned.",
+      "url": "https://www.instagram.com/reel/DhRuTdeTASz/",
+      "views": 3786,
+      "publishedAt": "2026-12-23T04:03:22+0000",
+      "likes": 3786,
+      "comments": 24,
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/968996417_1491280366493567_9028274283556580705_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=e-N9mC_MhPEQ7kNvwESBHXt&_nc_oc=Adq83D9A3zVUls0WbWNaZ_YYA_QrVMy35vWh3YzERdLrRhYCOxsqhe1iOhGmS6l8USQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQJ97b95twSJ3lC8Vues7ro8zOtFjAzRtfpIa6je80ojk6raehwJ-BruiRB3LdvOZE3GczOPLK4OTw&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXFKWOz9J8gJmNgwTHZVXQvEFstuj5PXKx7eeCh_CGxWw&oe=6B34DC1D",
+      "multiple": 15.4
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "This Mercedes braces for a bump it hasn't touched yet. 🚗🤯 So how does it know what's coming?",
+      "url": "https://www.instagram.com/reel/Dg72Tn4hPN4/",
+      "views": 3800,
+      "publishedAt": "2026-12-14T16:10:16+0000",
+      "likes": 3800,
+      "comments": 14,
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/955767915_1726626285476908_8758912162107227488_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=6c6je-SSDvIQ7kNvwElfnQb&_nc_oc=Ado_30c1UsohZcxd5UMTmwLhyz48dfXjrmtHgwU9dQ9wKxUKeddsjyiPuUX8xpDEwuw&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQLb1VvA-VBI5QGfAzWsZ4PJKyyKXHl8Ln40WniZtFS9dVnIosC9H6S7MYdSWLcQNV1iQXGUWRiWpA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXhgOrxUoqkvNJCs_ns3g2GA3HqMcsypt6izstybXIBxg&oe=6B34F24D",
+      "multiple": 15.4
+    },
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "An EV Engineer on What's Really Holding Electric Motorcycles Back | Highside/Lowside S12E10",
+      "url": "https://youtu.be/mj7KTNKJBZs",
+      "views": 23844,
+      "publishedAt": "2026-12-11T13:30:06Z",
+      "likes": 263,
+      "comments": 48,
+      "thumb": "https://i.ytimg.com/vi/mj7KTNKJBZs/maxresdefault.jpg",
+      "multiple": 13.1,
+      "engagement": 1.3
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "New BYD Ti 7: Why Land Rover is in trouble…",
+      "url": "https://youtu.be/vX8BUxl7VsI",
+      "views": 4570669,
+      "publishedAt": "2026-12-17T18:12:21Z",
+      "likes": 28934,
+      "comments": 3607,
+      "thumb": "https://i.ytimg.com/vi/vX8BUxl7VsI/maxresdefault.jpg",
+      "multiple": 13,
+      "engagement": 0.7
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "The new BMW 3 Series is a sports car killer",
+      "url": "https://youtu.be/W0VnIjQmscw",
+      "views": 3924780,
+      "publishedAt": "2026-12-19T09:04:06Z",
+      "likes": 41136,
+      "comments": 4048,
+      "thumb": "https://i.ytimg.com/vi/W0VnIjQmscw/maxresdefault.jpg",
+      "multiple": 11.1,
+      "engagement": 1.2
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "Nissan is coming for BMW with the new Skyline",
+      "url": "https://youtu.be/kmO6WyOkgHw",
+      "views": 3679202,
+      "publishedAt": "2026-12-14T19:36:41Z",
+      "likes": 36295,
+      "comments": 5281,
+      "thumb": "https://i.ytimg.com/vi/kmO6WyOkgHw/maxresdefault.jpg",
+      "multiple": 10.4,
+      "engagement": 1.1
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "This 1965 Thunderbird's taillights sweep like an arrow… with zero computer chips. 🚗👀 So what's counting the bulbs?",
+      "url": "https://www.instagram.com/reel/Dg-iOCYNmBp/",
+      "views": 2458,
+      "publishedAt": "2026-12-15T17:12:19+0000",
+      "likes": 2458,
+      "comments": 15,
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/960691623_1872211484092730_4754636897714868863_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=GPwhxC1VLcYQ7kNvwGBjtrP&_nc_oc=AdoYJ83jZdgCrdV_Dtl3tGrmG5ztp_xPbbU5WyPxZ7IW7_B3XTURIo481N1aucID7Xo&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQIumGfNjbctFTgDJ6gP42U10wt0NxUPxcOeR_CQoEiuG_MxU0ORzQt4j_5qSLXLGewpnNth3m7oEA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVTz9B36GyHSQUvg9Uzk0xdi7wKncpmLgoQMhKaewEvKw&oe=6B3500F4",
+      "multiple": 10
+    },
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "2026 Zero XE vs. Zero XE w/ Sirris Suspension | Circuit Test",
+      "url": "https://youtu.be/4lHvHw-d1zc",
+      "views": 17679,
+      "publishedAt": "2026-12-12T13:30:02Z",
+      "likes": 162,
+      "comments": 25,
+      "thumb": "https://i.ytimg.com/vi/4lHvHw-d1zc/maxresdefault.jpg",
+      "multiple": 9.7,
+      "engagement": 1.1
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "His flashbang went off… now watch what his monitor does to it. 💥👀",
+      "url": "https://www.instagram.com/reel/DhKJn-TN0kX/",
+      "views": 2347,
+      "publishedAt": "2026-12-20T05:28:07+0000",
+      "likes": 2347,
+      "comments": 20,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/961433747_1179245371489012_3560815683021550075_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=-O_UkbqEVCEQ7kNvwFWB4fL&_nc_oc=AdrFG-gPC4VSnna6d0mcnKVuI6uIZnYQQ0n9bxAZZTCvHcbWFG-m_bz1Rz91VUbR2r4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQIQj5Li6XoGHlWxQLWDqeT0n19Px9BPxaGjAsJp-elnelNVOYmIx2eJPOlJKL8_eVz5Nudu75Th7w&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQWCnB8qQad6uAzVamQ6zp6zysk9X5T4Z2sLwKjfHlJTXA&oe=6B34D74B",
+      "multiple": 9.5
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "I drove the LONGEST range EVs until they DIED!",
+      "url": "https://youtu.be/FhSdU1MFUps",
+      "views": 2905002,
+      "publishedAt": "2026-12-03T14:14:01Z",
+      "likes": 29759,
+      "comments": 3772,
+      "thumb": "https://i.ytimg.com/vi/FhSdU1MFUps/maxresdefault.jpg",
+      "multiple": 8.2,
+      "engagement": 1.2
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "Ineos went to a different postcode 😂",
+      "url": "https://youtu.be/baPYjTuw6Q4",
+      "views": 2852579,
+      "publishedAt": "2026-12-01T19:04:21Z",
+      "likes": 38555,
+      "comments": 341,
+      "thumb": "https://i.ytimg.com/vi/baPYjTuw6Q4/maxresdefault.jpg",
+      "multiple": 8.1,
+      "engagement": 1.4
+    },
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "Holiday Update From Us At Highside/Lowside",
+      "url": "https://youtu.be/ObWi-DihN7Y",
+      "views": 13797,
+      "publishedAt": "2026-12-24T13:30:15Z",
+      "likes": 313,
+      "comments": 26,
+      "thumb": "https://i.ytimg.com/vi/ObWi-DihN7Y/maxresdefault.jpg",
+      "multiple": 7.6,
+      "engagement": 2.5
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "He made a brand new account on his modded PS4 and hit start… now watch what Apex does to the console. 🎮🔒",
+      "url": "https://www.instagram.com/reel/DhUG3xEzCiI/",
+      "views": 1849,
+      "publishedAt": "2026-12-24T02:16:15+0000",
+      "likes": 1849,
+      "comments": 22,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/961464879_1777887343309956_3178398130449964215_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gIAIZbDqANoQ7kNvwFbfs31&_nc_oc=Adq1iuoNcpH6jkK4hUepvEhI4oKljyae0lRdiabk-BFgCMTwbDVXdyz2VQck5DBTwI4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQIkbsPR582u7H6IvkaC5PwWiFcFkZ0kTAdj1kMsmLlisBPCKJ8xFYwixtUJ714nTQU3D4xJMs7RLA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQW_18ODOXFc5MpV72nPn4Cgr3TC8Cotgs2CbwkkIMIhWA&oe=6B34E47D",
+      "multiple": 7.5
+    },
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "Alpinestars Bionic Action v3 Jacket Review",
+      "url": "https://youtu.be/X3o2xB5UXqI",
+      "views": 13484,
+      "publishedAt": "2026-12-01T13:30:01Z",
+      "likes": 59,
+      "comments": 10,
+      "thumb": "https://i.ytimg.com/vi/X3o2xB5UXqI/maxresdefault.jpg",
+      "multiple": 7.4,
+      "engagement": 0.5
+    },
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "Street & Steel Mission Cargo 2 CE Riding Pants Review",
+      "url": "https://youtu.be/iVDBFr9p2eU",
+      "views": 11972,
+      "publishedAt": "2026-12-21T13:30:16Z",
+      "likes": 85,
+      "comments": 5,
+      "thumb": "https://i.ytimg.com/vi/iVDBFr9p2eU/maxresdefault.jpg",
+      "multiple": 6.6,
+      "engagement": 0.8
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@Donut",
+      "title": "Our Tiny Fake GTR has Arrived",
+      "url": "https://youtu.be/wGVoO3e7Wl0",
+      "views": 2207894,
+      "publishedAt": "2026-12-01T16:00:06Z",
+      "likes": 20107,
+      "comments": 940,
+      "thumb": "https://i.ytimg.com/vi/wGVoO3e7Wl0/maxresdefault.jpg",
+      "multiple": 4.7,
+      "engagement": 1
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "Dacia Bigster: it’s HUGE and CHEAP! But there’s a problem…",
+      "url": "https://youtu.be/j7mu0fFI488",
+      "views": 1611475,
+      "publishedAt": "2026-11-30T12:08:45Z",
+      "likes": 12949,
+      "comments": 1328,
+      "thumb": "https://i.ytimg.com/vi/j7mu0fFI488/maxresdefault.jpg",
+      "multiple": 4.6,
+      "engagement": 0.9
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "Bugatti Chiron SS vs Koenigsegg Jesko Absolut! 😱🔥",
+      "url": "https://youtu.be/4T2jPR_Rp7k",
+      "views": 1514247,
+      "publishedAt": "2026-12-02T19:04:12Z",
+      "likes": 27159,
+      "comments": 560,
+      "thumb": "https://i.ytimg.com/vi/4T2jPR_Rp7k/maxresdefault.jpg",
+      "multiple": 4.3,
+      "engagement": 1.8
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "This wheel holds up a 1,500 hp hypercar… and he just tossed it in the air with one hand. 🛞🤯",
+      "url": "https://www.instagram.com/reel/DhHQpHnhh60/",
+      "views": 1023,
+      "publishedAt": "2026-12-19T02:32:01+0000",
+      "likes": 1023,
+      "comments": 2,
+      "thumb": "https://scontent-iad3-2.cdninstagram.com/v/t51.71878-15/958163198_30198867243051227_4596094006923331704_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=gc8LHF9QKdEQ7kNvwG43_LA&_nc_oc=AdpCtb2QYzEJJOtg61U4R76fumEVcWplfQCKpWEVL7kvOd_xSSAPhcuTN3pSuojEly4&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQKzh9agfDQHQuqYO1pSKUmw5oyCcACkGn-oMDuG1OAchmVSotvyvYhIUVAw8lv6dEDdRQJlrV4f4Q&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQW2BCA1_SJBoEtclYZ9USau7_nYZ1OUAGh4IVXQRhSw5w&oe=6B34FFAD",
+      "multiple": 4.2
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "Ferrari 296 Speciale v Lambo Temerario DRAG RACE",
+      "url": "https://youtu.be/clO94BTbJ00",
+      "views": 1483155,
+      "publishedAt": "2026-11-28T09:04:02Z",
+      "likes": 22882,
+      "comments": 1778,
+      "thumb": "https://i.ytimg.com/vi/clO94BTbJ00/maxresdefault.jpg",
+      "multiple": 4.2,
+      "engagement": 1.7
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "He barely taps the throttle in this Porsche… now look at what the turbo is already doing. 🏎️👀",
+      "url": "https://www.instagram.com/reel/DhUnutVRrh4/",
+      "views": 975,
+      "publishedAt": "2026-12-24T07:03:25+0000",
+      "likes": 975,
+      "comments": 7,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/960654926_29758579787141554_1295554863592359236_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=rz0Wtkns7D4Q7kNvwEgMIRr&_nc_oc=Adq8XfMEMa67tjkcvNnUgaxjbC2dBabaeekIxyfnP0gX-9opm8S7w2IyYj7vEWNcG_E&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQK0ANOeFRAIIM6dV577ZoRT3M7NLhYeDHnXgRJOXFMAOOH2jiq0EUbAcHJRfDPyQ7pUldRhyoJpvA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQXdTe3nMbBq3kBumTsuPdf_Wy197TG9nMFA_aAQ_RImFw&oe=6B34E958",
+      "multiple": 4
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "Omoda 7 Review: It Went Horribly Wrong...",
+      "url": "https://youtu.be/_TXyPUzoNyA",
+      "views": 1337734,
+      "publishedAt": "2026-12-09T11:05:46Z",
+      "likes": 11791,
+      "comments": 1267,
+      "thumb": "https://i.ytimg.com/vi/_TXyPUzoNyA/maxresdefault.jpg",
+      "multiple": 3.8,
+      "engagement": 1
+    },
+    {
+      "theme": "car-safety-tech",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@carwow",
+      "title": "Hellcat Redeye v Tuned Corvette & Camaro DRAG RACE",
+      "url": "https://youtu.be/gcninPQ50-w",
+      "views": 1306803,
+      "publishedAt": "2026-12-05T09:04:38Z",
+      "likes": 23312,
+      "comments": 2314,
+      "thumb": "https://i.ytimg.com/vi/gcninPQ50-w/maxresdefault.jpg",
+      "multiple": 3.7,
+      "engagement": 2
+    },
+    {
+      "theme": "grip-and-stopping",
+      "platform": "youtube",
+      "lang": "en",
+      "account": "@RevZilla",
+      "title": "Christmas Tree shopping in the snow!",
+      "url": "https://youtu.be/aiXUcGEnjcA",
+      "views": 6458,
+      "publishedAt": "2026-12-24T23:00:32Z",
+      "likes": 101,
+      "comments": 2,
+      "thumb": "https://i.ytimg.com/vi/aiXUcGEnjcA/maxresdefault.jpg",
+      "multiple": 3.6,
+      "engagement": 1.6
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "Two rear wheels. Three shock absorbers. 🏎️🤯 The third one doesn't belong to either wheel.",
+      "url": "https://www.instagram.com/reel/DhEvd7IhIFZ/",
+      "views": 825,
+      "publishedAt": "2026-12-18T03:03:11+0000",
+      "likes": 825,
+      "comments": 2,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/955452840_1650197366851844_3053123532394091742_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=P1k78CSYWNAQ7kNvwH_cJ7B&_nc_oc=AdriZrCBjYDP3TFjCa4RI6_P28db6VdhOjduJkqIn_TilQUb0ya6dM58ocpaUyF-w7Y&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQKHI0IZVv2o8vF8M53ygenLFBCgGs7Os7QgKH_YSrHD1DdvUnkSHqdDKYbL-iw9TbHXOpcXId_FSA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQVYA7bZ5eEf-WXqy80PpgV4O_smlbff8wDnVd-7PXVexA&oe=6B34EAD6",
+      "multiple": 3.4
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "Seventh gear to fourth. Zero gears in between. 🏎️⚙️ The trick is seven clutches.",
+      "url": "https://www.instagram.com/reel/DhSn_VQB5e8/",
+      "views": 776,
+      "publishedAt": "2026-12-23T12:27:22+0000",
+      "likes": 776,
+      "comments": 2,
+      "thumb": "https://scontent-iad3-1.cdninstagram.com/v/t51.71878-15/966276410_1867258231259274_5428145138422937066_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MEtLmhZ-cYoQ7kNvwFfUC5l&_nc_oc=Adrd-eEa1RvbrEIME396yNtHBpJ8SoS5Nc_f5Wf_ljICAbGVBqhewmR6sEiXlOmaBMY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQJJNikpzNrxUUUuvAI496TF_q3vDfliFO6zxIICa9JfD7xzxdWlwG-BqnJnlwJSc8bKlnVV-jr43Q&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQUXQqqUUU9MRoa2FKEthYHzBsoVGBHdYGWkN0TbgB5WXg&oe=6B3501F7",
+      "multiple": 3.2
+    },
+    {
+      "theme": "vehicle-history",
+      "platform": "instagram",
+      "lang": "en",
+      "account": "scroll.engineer",
+      "title": "No new car has pop-up headlights… but they were never banned. 👀🚗 So what killed them?",
+      "url": "https://www.instagram.com/reel/DhA4rjIzv1L/",
+      "views": 780,
+      "publishedAt": "2026-12-16T15:06:41+0000",
+      "likes": 780,
+      "comments": 13,
+      "thumb": "https://scontent-iad6-1.cdninstagram.com/v/t51.71878-15/958219100_1156239534077435_1982114618956341511_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=kjMukHjonagQ7kNvwGkDmWO&_nc_oc=AdoMur-E2FzSjhoXu1_QuOV7MErWod4X7NBfvrcarkIyAOq3H2D35-YDc6V1HFzl6DM&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=vt_Ec9HYONJvdYiUvXwDMw&_nc_tpa=Q5bMBQJor0CEmOZ6RRwXPUPWIgPpBKjV4utvLSvFhZersz7JclEnKZnFWP0u1Gt124As9K165bEiGxf2LA&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQV8sG-wpGPa2D8bHzMXfdNUcvmi9k5cvwJuHKaCh0wUKw&oe=6B350AE5",
+      "multiple": 3.2
+    }
+  ],
+  "unresolvedCompetitors": []
+}
