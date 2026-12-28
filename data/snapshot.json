@@ -1,12 +1,12 @@
 {
- "at": "2026-12-27T10:40:02.362Z",
+ "at": "2026-12-28T12:12:26.070Z",
  "channels": [
   {
    "lang": "en",
    "platform": "youtube",
    "name": "CutawayEN",
    "followers": 32,
-   "views": 65043,
+   "views": 65105,
    "posts": 65
   },
   {
@@ -22,7 +22,7 @@
    "platform": "youtube",
    "name": "CutawayID",
    "followers": 36,
-   "views": 83254,
+   "views": 83304,
    "posts": 65
   },
   {
@@ -30,7 +30,7 @@
    "platform": "instagram",
    "name": "@cutawayid",
    "followers": 12,
-   "views": 38166,
+   "views": 38169,
    "posts": 65
   }
  ],
@@ -141,7 +141,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jlSsE6RVp_Y",
    "postedAt": "2026-11-25T22:43:07.831Z",
-   "views": 1051,
+   "views": 1052,
    "likes": 8,
    "comments": 0
   },
@@ -218,7 +218,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/_3ciP8RbPw8",
    "postedAt": "2026-11-29T18:11:46.666Z",
-   "views": 1284,
+   "views": 1286,
    "likes": 15,
    "comments": 0
   },
@@ -306,7 +306,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/t7zHoV37fjI",
    "postedAt": "2026-12-03T18:11:49.584Z",
-   "views": 1309,
+   "views": 1311,
    "likes": 37,
    "comments": 0
   },
@@ -339,7 +339,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/72E6Vcc3b6U",
    "postedAt": "2026-12-04T23:11:40.904Z",
-   "views": 1060,
+   "views": 1061,
    "likes": 26,
    "comments": 1
   },
@@ -394,7 +394,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/3IJDB1cBja4",
    "postedAt": "2026-12-07T18:18:54.162Z",
-   "views": 881,
+   "views": 882,
    "likes": 4,
    "comments": 0
   },
@@ -427,7 +427,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/0YMiT0YjTl8",
    "postedAt": "2026-12-08T23:12:21.904Z",
-   "views": 1050,
+   "views": 1052,
    "likes": 18,
    "comments": 0
   },
@@ -449,7 +449,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/6JVD0vmb6lQ",
    "postedAt": "2026-12-09T23:11:44.386Z",
-   "views": 1163,
+   "views": 1165,
    "likes": 16,
    "comments": 0
   },
@@ -493,7 +493,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/1QpFiRG6CWw",
    "postedAt": "2026-12-11T23:11:49.272Z",
-   "views": 1076,
+   "views": 1077,
    "likes": 19,
    "comments": 3
   },
@@ -526,7 +526,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/rOg5BvMZRT8",
    "postedAt": "2026-12-13T18:11:49.475Z",
-   "views": 613,
+   "views": 619,
    "likes": 8,
    "comments": 0
   },
@@ -548,8 +548,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/AiJ19NZ3rRY",
    "postedAt": "2026-12-14T18:11:45.995Z",
-   "views": 286,
-   "likes": 5,
+   "views": 294,
+   "likes": 6,
    "comments": 0
   },
   {
@@ -559,7 +559,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/4-PWdcIb6Sw",
    "postedAt": "2026-12-14T23:11:44.485Z",
-   "views": 1046,
+   "views": 1049,
    "likes": 15,
    "comments": 0
   },
@@ -581,7 +581,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/LL3x2AxeN6U",
    "postedAt": "2026-12-15T23:11:33.854Z",
-   "views": 495,
+   "views": 496,
    "likes": 6,
    "comments": 0
   },
@@ -603,8 +603,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/zK0FiqK3kgk",
    "postedAt": "2026-12-16T23:11:34.906Z",
-   "views": 1222,
-   "likes": 9,
+   "views": 1223,
+   "likes": 10,
    "comments": 0
   },
   {
@@ -625,7 +625,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/5aijc4ne7zo",
    "postedAt": "2026-12-17T23:11:44.587Z",
-   "views": 1448,
+   "views": 1451,
    "likes": 16,
    "comments": 0
   },
@@ -636,7 +636,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/lfs6IPs5tWA",
    "postedAt": "2026-12-18T18:12:04.599Z",
-   "views": 593,
+   "views": 595,
    "likes": 9,
    "comments": 0
   },
@@ -647,7 +647,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/_pgx9PaJo7o",
    "postedAt": "2026-12-18T22:24:38.707Z",
-   "views": 227,
+   "views": 228,
    "likes": 1,
    "comments": 0
   },
@@ -680,7 +680,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/pJOZDlz7w0s",
    "postedAt": "2026-12-20T18:12:02.290Z",
-   "views": 466,
+   "views": 471,
    "likes": 5,
    "comments": 0
   },
@@ -702,7 +702,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/a_-YkPwhcS0",
    "postedAt": "2026-12-21T18:11:48.763Z",
-   "views": 296,
+   "views": 297,
    "likes": 3,
    "comments": 0
   },
@@ -713,7 +713,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/TkGMeIDKk20",
    "postedAt": "2026-12-21T23:12:25.393Z",
-   "views": 1525,
+   "views": 1533,
    "likes": 31,
    "comments": 1
   },
@@ -724,7 +724,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/bXxVna6BLfY",
    "postedAt": "2026-12-22T18:11:50.050Z",
-   "views": 367,
+   "views": 372,
    "likes": 5,
    "comments": 0
   },
@@ -735,7 +735,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/yex0K5Bb5_Y",
    "postedAt": "2026-12-22T23:11:58.327Z",
-   "views": 1215,
+   "views": 1217,
    "likes": 10,
    "comments": 0
   },
@@ -746,7 +746,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/fYQ5B-Fv33k",
    "postedAt": "2026-12-23T18:11:51.463Z",
-   "views": 364,
+   "views": 368,
    "likes": 3,
    "comments": 0
   },
@@ -1909,7 +1909,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jou_c4sMbwI",
    "postedAt": "2026-12-02T13:13:08.057Z",
-   "views": 3528,
+   "views": 3530,
    "likes": 40,
    "comments": 0
   },
@@ -1920,7 +1920,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jJr1-YazNoE",
    "postedAt": "2026-12-03T05:11:53.677Z",
-   "views": 3460,
+   "views": 3466,
    "likes": 63,
    "comments": 1
   },
@@ -1964,7 +1964,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/wsFoMl-wyd4",
    "postedAt": "2026-12-05T05:11:42.609Z",
-   "views": 1133,
+   "views": 1134,
    "likes": 10,
    "comments": 0
   },
@@ -2063,7 +2063,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/vBGlD50XO0Q",
    "postedAt": "2026-12-09T13:11:51.706Z",
-   "views": 1702,
+   "views": 1703,
    "likes": 9,
    "comments": 0
   },
@@ -2096,7 +2096,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/DsPjlbqkpxA",
    "postedAt": "2026-12-11T05:11:45.412Z",
-   "views": 1086,
+   "views": 1088,
    "likes": 6,
    "comments": 0
   },
@@ -2140,8 +2140,8 @@
    "platform": "youtube",
    "url": "https://youtu.be/bSWMX_aZ-5Q",
    "postedAt": "2026-12-13T05:12:09.277Z",
-   "views": 1619,
-   "likes": 22,
+   "views": 1625,
+   "likes": 23,
    "comments": 0
   },
   {
@@ -2151,7 +2151,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/CDS9jKKR8sk",
    "postedAt": "2026-12-13T13:11:44.834Z",
-   "views": 1716,
+   "views": 1726,
    "likes": 8,
    "comments": 0
   },
@@ -2206,7 +2206,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/H_-OlIoyWI4",
    "postedAt": "2026-12-16T05:11:42.991Z",
-   "views": 1191,
+   "views": 1192,
    "likes": 9,
    "comments": 0
   },
@@ -2239,7 +2239,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/Z33auGCRaEg",
    "postedAt": "2026-12-17T13:05:39.621Z",
-   "views": 1141,
+   "views": 1144,
    "likes": 11,
    "comments": 0
   },
@@ -2261,7 +2261,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/icOgqsCKBsc",
    "postedAt": "2026-12-18T12:47:05.629Z",
-   "views": 1186,
+   "views": 1189,
    "likes": 5,
    "comments": 0
   },
@@ -2294,7 +2294,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/OiZY_Hb70qI",
    "postedAt": "2026-12-20T05:12:22.018Z",
-   "views": 985,
+   "views": 987,
    "likes": 2,
    "comments": 0
   },
@@ -2316,7 +2316,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/jPLozOb-uEk",
    "postedAt": "2026-12-21T05:11:50.838Z",
-   "views": 974,
+   "views": 976,
    "likes": 4,
    "comments": 0
   },
@@ -2338,7 +2338,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/gmHPB57gRVY",
    "postedAt": "2026-12-22T05:12:05.889Z",
-   "views": 1626,
+   "views": 1632,
    "likes": 11,
    "comments": 0
   },
@@ -2349,7 +2349,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/E3pWz-7l1Mo",
    "postedAt": "2026-12-22T13:11:51.989Z",
-   "views": 1042,
+   "views": 1045,
    "likes": 4,
    "comments": 0
   },
@@ -2371,7 +2371,7 @@
    "platform": "youtube",
    "url": "https://youtu.be/0znqm1USCe8",
    "postedAt": "2026-12-23T13:11:39.771Z",
-   "views": 1144,
+   "views": 1146,
    "likes": 7,
    "comments": 0
   },
@@ -3138,7 +3138,7 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/Dg_0sHPKRmO/",
    "postedAt": "2026-12-16T05:11:46.176Z",
-   "views": 2010,
+   "views": 2012,
    "likes": 46,
    "comments": 0,
    "reach": 1595,
@@ -3208,10 +3208,10 @@
    "platform": "instagram",
    "url": "https://www.instagram.com/reel/DhFyY-NOFbF/",
    "postedAt": "2026-12-18T12:47:09.792Z",
-   "views": 1309,
+   "views": 1310,
    "likes": 32,
    "comments": 0,
-   "reach": 1105,
+   "reach": 1107,
    "saves": 2,
    "shares": 0
   },
@@ -4378,6 +4378,34 @@
    "platform": "instagram",
    "followers": 12,
    "views": 38166
+  },
+  {
+   "date": "2026-12-28",
+   "lang": "en",
+   "platform": "youtube",
+   "followers": 32,
+   "views": 65105
+  },
+  {
+   "date": "2026-12-28",
+   "lang": "en",
+   "platform": "instagram",
+   "followers": 8,
+   "views": 33989
+  },
+  {
+   "date": "2026-12-28",
+   "lang": "id",
+   "platform": "youtube",
+   "followers": 36,
+   "views": 83304
+  },
+  {
+   "date": "2026-12-28",
+   "lang": "id",
+   "platform": "instagram",
+   "followers": 12,
+   "views": 38169
   }
  ]
 }
